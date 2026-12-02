@@ -1,170 +1,170 @@
-# HN Digest — December 1, 2026
+# HN Digest — December 2, 2026
 
-## 1. [Amazon Ergo: A fast, cost-effective open-weights model](https://news.ycombinator.com/item?id=50718402) (↑584, 💬261)
-**Article:** Amazon introduced Ergo, an open-weights agentic reasoning model for software engineering and agentic workflows, claiming strong coding benchmark results and top performance among U.S. open-weights models. It is offered on Bedrock with low token pricing, high throughput on Trainium3, zero data retention, and a custom open-weights license.
+## 1. [NSA advises immediate transition to post-quantum cryptography](https://news.ycombinator.com/item?id=50730738) (↑1307, 💬758)
+**Article:** The article content was unavailable. The title and linked press-release context indicate the NSA is urging an immediate transition to post-quantum cryptography, citing recent AI-related cryptographic discoveries alongside long-standing quantum concerns.
 
-**Comments:** Commenters are impressed by the speed, low cost, and open weights, calling it a compelling option for agentic workloads. Skeptics question benchmark comparisons, the license’s model-as-a-service restriction, missing tool-calling on OpenRouter, and Amazon’s data/training incentives.
+**Comments:** Commenters debate whether this signals a practical break: many read the language as urgency to migrate rather than confirmation that RSA/ECDSA is broken, while others speculate about undisclosed classical or quantum advances. Practical concerns dominate—hardware roots of trust, embedded devices, Android/OpenSSH support, and how a normal sysadmin should configure hybrids. Some are skeptical that PQC helps against AI-driven classical attacks or see the advisory as vendor-driven, while others recommend hybrid schemes.
 
-## 2. [Advent of Code 2026](https://news.ycombinator.com/item?id=50698717) (↑227, 💬460)
-**Article:** The page announces Advent of Code 2026, providing the event calendar, login links, sponsor information, and minimal descriptive text. It serves as the entry point for the annual programming puzzle event.
+## 2. [What to Make of the NSA Advisory](https://news.ycombinator.com/item?id=50734452) (↑290, 💬89)
+**Article:** Filippo Valsorda interprets the NSA advisory as a strong signal that 256-bit elliptic curves (P-256, X25519/Ed25519) are likely broken or much weaker, while RSA and P-384 are interim stopgaps and ML-KEM/ML-DSA should be adopted urgently. He argues the disclosed threat is probably a classical AI-assisted cryptanalytic advance, not a quantum one, and recommends X25519MLKEM768 hybrids, ML-DSA for authentication, and RSA-3072/P-384 where PQ auth is unavailable. He frames it as a “get off 256-bit ECC” advisory and urges inventorying and accelerating PQ migration.
 
-**Comments:** Commenters largely discuss doing puzzles by hand or in new and esoteric languages as a way to counter reliance on AI, while noting the removal of the global leaderboard. Others share private leaderboards, alternative advent calendars, and a security anecdote about malicious posted solutions.
+**Comments:** Commenters push back on the inference that 256-bit ECC is broken, noting the NSA has long required P-384 and that omission from an inventory list is weak evidence. They also correct that RSA remains temporarily allowed at 3072 bits or higher, and discuss practical blockers such as Let’s Encrypt PQ auth, hardware SSH keys, GitHub/Forgejo support, and macOS SSH defaults. The thread mixes deployment advice with skepticism toward rumor and speculation about undisclosed breakthroughs.
 
-## 3. [ATProto's private data protocol is now in beta](https://news.ycombinator.com/item?id=50719485) (↑124, 💬43)
-**Article:** The AT Protocol team launched the public beta of Spaces, extending atproto to permissioned/private data contexts ranging from personal journals to large communities while keeping data in users’ PDSes. The post describes SDK and documentation updates, ecosystem support, and Atmosphere Groups as an early group specification demonstrated by Grain.
+## 3. [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://news.ycombinator.com/item?id=50736464) (↑84, 💬6)
+**Article:** WireGuard maintainer Jason Donenfeld says the project is aware of recent AI-related cryptanalytic chatter and is charting a path forward. He notes that a 256-bit pre-shared key can reduce security to ChaCha20 if shared offline, or PQ key exchanges can be run inside an existing tunnel to populate the PSK slot; a WireGuard v2 is under investigation. He says versioned crypto helps, but designing an equally elegant PQ WireGuard is challenging because ECC was unusually ergonomic.
 
-**Comments:** Commenters debate whether Spaces improves decentralization or remains Bluesky-centric, citing VC ownership and centralized chokepoints. Supporters value data portability and self-hosting, while others ask about encryption, private repos, abuse and storage costs, and federated-private-data tradeoffs.
+**Comments:** Commenters praise the update’s concision and reassurance, with several saying they already rely on WireGuard PSKs for public-facing tunnels. One asks for limited cipher agility to use AES-256 when both peers support it, and others joke about sneakernet returning.
 
-## 4. [Ty 1.0: Fast Python type checker and language server](https://news.ycombinator.com/item?id=50717444) (↑310, 💬75)
-**Article:** Astral announced ty 1.0, a Rust-based Python type checker and language server claiming faster checking and editor updates than mypy, Pyright, Pyrefly, and Zuban, with OpenAI as a major adopter. It highlights gradual and set-theoretic typing, improved inference, and built-in support for Pydantic, Django, pytest, and attrs.
+## 4. [Anthropic and OpenAI should release their secret internal models](https://news.ycombinator.com/item?id=50735572) (↑245, 💬87)
+**Article:** Dwarkesh Patel proposes amending Dario Amodei’s suggested RSI waiting period so that a model must be publicly deployed for at least 90 days before it can be used to build its successor. He argues public release is the main real-world alignment test, reduces concentrated power and race dynamics, and counters the objection that models are too dangerous for users by saying they are even more dangerous for internal recursive self-improvement. He expects the internal-external capability gap to widen by default because deployment costs rise while RSI incentives dominate.
 
-**Comments:** Commenters praise ty’s speed and editor responsiveness but criticize the announcement’s charts and benchmark presentation. Discussion compares ty with Pyrefly, basedpyright, and mypy, raises Django support gaps and OpenAI/Astral ownership concerns, and notes LSP multiplexing and ecosystem lock-in.
+**Comments:** Commenters broadly debate the power asymmetry between labs and society, with some calling for open weights or architecture disclosure and others warning about regulatory capture. Several challenge the jailbreak/misuse argument, saying internal employee use is more controllable than public deployment, while others question whether secret “super advanced” models or RSI actually exist. The thread also includes skepticism about lab motives, China/competition concerns, and complaints about verbose AI discourse.
 
-## 5. [GTA 6 and the Weaponization of Copyright](https://news.ycombinator.com/item?id=50720975) (↑71, 💬48)
-**Article:** The author describes GitHub disabling his fork and about 10,100 repositories across Take-Two DMCA notices targeting GTA VI recompilation and fork networks, arguing the notices do not identify specific infringing code or assets. The post connects this to broader concerns about copyright enforcement against compatibility software and Microsoft/GitHub conflicts of interest.
+## 5. [OpenSSH Post-Quantum Cryptography](https://news.ycombinator.com/item?id=50734745) (↑67, 💬5)
+**Article:** The OpenSSH page explains that post-quantum key agreement has been available by default since OpenSSH 9.0 and that mlkem768x25519-sha256 became the default in 10.0; 10.1 warns when a connection uses non-PQ key exchange. It explains “store now, decrypt later” risk and recommends updating servers or selectively disabling the warning via WarnWeakCrypto. It also notes hybrid PQ/classical algorithms protect against PQC breakage, while PQ signatures are future work and less urgent because there is no analogous retroactive decryption risk.
 
-**Comments:** Commenters are split: some say targeting leaked GTA VI material and cracking tools is expected, while others criticize Take-Two and GitHub overreach and note the difficulty of challenging DMCA claims. Threads debate clean-room and Wine/emulator analogies, piracy justifications, and whether developers should host elsewhere.
+**Comments:** Only two comments appear. One shares an old guide to upgrading SSH keys; the other speculates that RSA might prove more practically secure than ECC, or that obscure schemes could gain security by attracting less attack effort.
 
-## 6. [15% of Black Friday and Cyber Monday Deals Were Fake](https://news.ycombinator.com/item?id=50721272) (↑15, 💬2)
-**Article:** PriceLasso tracked 86,961 products from a month before Black Friday through Cyber Monday and found 15% of deals were fake: prices had been raised at least 5% and then “cut” back, with 54% still costing more than a month earlier. It reports Cyber Monday had a higher fake-deal share than Black Friday, lists store rates, and notes EU/US/California pricing rules while advising shoppers to check 30–60 day price history.
+## 6. [Amber Eye: a Slay the Spire engine approaching top-level play](https://news.ycombinator.com/item?id=50733552) (↑124, 💬65)
+**Article:** Amber Eye is an AlphaZero-style engine trained from scratch to play Slay the Spire’s Ironclad A20H runs, winning 90 of 100 sampled games after about 13.8 million training games. The author reports strong macro-level play and card/relic rankings but notably weak tactical “micro” play, and argues its strategies are worth further study.
 
-**Comments:** One commenter argues 15% is implausibly low, estimating 80%+ and counting spend-threshold promotions as poor deals. Another sarcastically claims fake deals are fine if buyers believe they got value, invoking efficient markets and revealed preferences.
+**Comments:** Commenters debate whether Searing Blow is truly the worst card, with some arguing the engine may miss steep, upgrade-heavy strategies that require long-term commitment. Others focus on the macro-versus-micro split, the engine/bot terminology, HP-as-a-resource play, and whether the bot’s weak micro distorts its strategic evaluations.
 
-## 7. [Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses](https://news.ycombinator.com/item?id=50717029) (↑280, 💬120)
-**Article:** Requesty analyzed 30 days of coding-agent traffic and found 23.1% of Claude API bills went to rebuilding expired prompt caches versus 9.3% for GPT, driven mainly by Claude’s default 5-minute TTL versus GPT’s 30-minute TTL. Pauses of 5–30 minutes cost Claude 15.2% of its bill and GPT 0.8%, while both converge after 30 minutes; the post discusses 1-hour/12-hour cache options and keepalive pings.
+## 7. [Zig gets improved float parser/formatter](https://news.ycombinator.com/item?id=50733624) (↑115, 💬25)
+**Article:** Zig merged a new floating-point formatting and parsing algorithm based on Russ Cox’s research, supporting arbitrary float types and improving speed, binary size, and large-float parsing. The implementation is roughly 2x faster than ryu for formatting, adds full-precision output, and is API-compatible with the previous standard library code.
 
-**Comments:** Commenters clarify the findings apply to API-billed traffic: Claude Code subscriptions default main sessions to 1-hour cache and subagents to 5 minutes, and an Anthropic employee confirms the API options. Others discuss keepalive pings, /compact, cache settings/statusline, local/DeepSeek alternatives, and criticize the long AI-style article and clickbait title for omitting “API.”
+**Comments:** Commenters largely praise Russ Cox’s writing and the hand-crafted engineering behind the change, with several calling the linked research a must-read. A side debate questions whether Zig is “doomed” amid AI and Rust’s popularity, with replies arguing language success is not binary and that Zig’s community and design still have appeal.
 
-## 8. [CellGemma: Predicting cell responses to help accelerate cancer research](https://news.ycombinator.com/item?id=50717614) (↑135, 💬29)
-**Article:** Google DeepMind introduced CellGemma, an open Gemma 4 E4B-based model trained on 564 million cell states to predict cellular responses to small-molecule drugs, cytokines, CRISPR perturbations, and patient treatments on a single workstation GPU. It uses whole-gene tokens and biological context, and with academic partners helped identify drugs that sensitize resistant tumor cells to CAR T immunotherapy, verified in the lab.
+## 8. [Nvidia Partners with SpaceX to Launch Datacenters into Space](https://news.ycombinator.com/item?id=50730556) (↑201, 💬584)
+**Article:** Nvidia and SpaceX announced Kyber Galaxy, a compact space-qualified Vera Rubin-based system intended for orbital datacenters, alongside an Nvidia Space Computing Platform for CUDA-based orbital AI workloads. The article frames space datacenters as a response to terrestrial constraints and opposition, while noting cooling, economics, and satellite-management hurdles.
 
-**Comments:** Commenters praise AI-for-biology and Google/DeepMind’s societal focus, but some question the novelty and whether beating an average-response baseline is a major breakthrough. A larger debate pits hopes for cancer research against concerns about AI’s broader social impact, with pushback on dystopian framing and discussion of whether pathways/cell modeling is progressing.
+**Comments:** Many commenters are skeptical about cooling, radiation, launch costs, environmental effects, and Kessler syndrome, and some frame the announcement as regulatory arbitrage or stock promotion. Others argue radiative cooling is feasible, that orbital systems could serve niche inference or security use cases, and that the economics remain the central unresolved question.
 
-## 9. [Cryptopocalypse](https://news.ycombinator.com/item?id=50716305) (↑384, 💬222)
-**Article:** Ben Recht argues the recent “cryptopocalypse” rumors were irresponsible: Shor’s algorithm is decades old, practical quantum computers do not exist, and Anthropic’s actual result was a galactic quasipolynomial-time quantum algorithm against a particular post-quantum scheme—practically a nothing result. He criticizes Anthropic and commentators for letting RSA-breaking rumors spread and frames the episode as fear-marketing and a communications failure.
+## 9. [AI adoption is an org design problem](https://news.ycombinator.com/item?id=50733215) (↑75, 💬40)
+**Article:** The article argues that AI adoption is primarily an organizational-design problem, using Proton’s CEO controversy and other corporate rollouts to show why top-down mandates often backfire. It compares AI adoption to the cloud transition, arguing that workflows, team structures, and responsibilities must be redesigned rather than simply forcing tool usage.
 
-**Comments:** Commenters debate Recht’s fairness, noting Scott Aaronson’s quoted “bombshell” line was followed by caveats and that his post was mainly about math results, not an RSA break. Others criticize Anthropic’s rumor handling/fear marketing, speculate about NSA secrecy, and argue AI-accelerated math could eventually threaten crypto while quantum/post-quantum risks remain real.
+**Comments:** Commenters largely agree that leadership and people management matter more than AI-specific mandates, with suggestions such as pilot teams, protected experimentation, and rewarding outcomes over usage. Others discuss code-review bottlenecks, AI-generated “slop,” small-company success with top-down adoption, and risks for large organizations with layered management.
 
-## 10. [TCP/IP over the air with LinHT](https://news.ycombinator.com/item?id=50687515) (↑81, 💬11)
-**Article:** M17 Project developers built FART (Fast Amateur Radio Transport) to carry IP packets over 70 cm amateur radio using LinHT handhelds and their SX1255 transceivers, going from idea to a 161.7 km link in six days. The system offers 13 modem profiles at 14–400 kbit/s, supports netcat and Quake III chat, and surfaced RF/charging issues while tuning for interactive traffic.
+## 10. [The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood](https://news.ycombinator.com/item?id=50736019) (↑15, 💬8)
+**Article:** Hoel and Aguirre argue that granting personhood to frontier AI systems would be unjustified and dangerous, since natural-type personhood requires a unified, enduring consciousness that current neural-network architectures likely lack. They also warn that juristic personhood for AI, including machine-only corporations, creates a slippery slope toward a “rights monster” that disempowers humans, and recommend natural-person control, registration, readable decisions, and “qualiaphobic” architectures.
 
-**Comments:** Commenters ask about US licensing and discuss radio hardware/modulation limits, including 4FSK versus SDR/IQ chips and achievable data rates. The thread mostly jokes about the FART acronym/title and shares corrected or geoblocked links.
+**Comments:** Commenters question whether consciousness should be the central criterion for rights, citing human embodiment and mortality as other important factors. Several invoke corporate-personhood skepticism and Pratchett’s warning about treating people as things, while one comment speculates that future AI systems may use legal systems to seek rights and power.
 
-## 11. [Micromorts – visualizing your chances of dying doing everyday activities](https://news.ycombinator.com/item?id=50715275) (↑262, 💬142)
-**Article:** An interactive page visualizes 177 everyday risks in micromorts—a one-in-a-million chance of death—using primary-source death and exposure counts, 90% uncertainty ranges, and comparisons to a day of being 30. It explains the computations, caveats, log/linear scales, and sources, with a porcelain-figure dice-roll interface.
+## 11. [Truss: A programming language optimized for agent-written software](https://news.ycombinator.com/item?id=50733838) (↑72, 💬48)
+**Article:** Truss is a prototype programming language designed for software written by AI agents, prioritizing formal verification and correctness over human authoring convenience. It uses contracts, provider implementations, and proofs so the compiler can validate conformance and scale verification across packages.
 
-**Comments:** Commenters praised the porcelain visuals and concept but debated the log scale, the dice metaphor, and apparent inconsistencies such as anesthesia versus kidney donation. Others noted age and heart-attack skew, grouped-risk issues for air travel, mixed local/global odds, LLM-like wording, and a CPU-usage bug.
+**Comments:** Commenters questioned whether a new language can outperform models’ heavily trained languages and noted prior formal-verification systems like Dafny, Lean, F*, and Verus. Others argued LLMs adapt well to new syntax and that contract-based verification shifts human review toward specifications, while skeptics criticized the lack of benchmarks and the project’s rapid, agent-generated launch.
 
-## 12. [Unnatural Maths](https://news.ycombinator.com/item?id=50720969) (↑10, 💬1)
-**Article:** The LRB blog uses G.H. Hardy’s Riemann Hypothesis postcard anecdote to introduce the famous open problem and its formulations. It then describes Levent Alpöge’s 2026 claim, made “working with Claude,” of a proof backed by 17 million lines of Lean code that specialists verified within hours, while emphasizing that humans still lack a coherent mathematical understanding.
+## 12. [Subminute CI](https://news.ycombinator.com/item?id=50732761) (↑109, 💬44)
+**Article:** Moab Engineering describes migrating to a monorepo and reducing median CI time below one minute despite a large codebase and growing test suite. The post details parallelism, persistent caching, faster runners, and eliminating unnecessary work, while still running every unit test.
 
-**Comments:** The sole comment compares the proof’s apparently arbitrary steps to Sylow theorems in algebra. It suggests some mathematical truths may be true through massive coincidence rather than a beautiful, interpretable cause.
+**Comments:** Discussion focused on measurement choices like median versus P90/P95, cache correctness and poisoning risks, and whether forking versus threading leaves performance on the table. Commenters also shared similar CI-speedup experiences, tool plugs, and debates about agent-driven orchestration and poorly written tests.
 
-## 13. [Z2RAM Claims SRAM Memory Speeds at Much Greater Density](https://news.ycombinator.com/item?id=50720630) (↑24, 💬4)
-**Article:** IEEE Spectrum reports that Georgia Tech spinout Nagare Labs has raised $5 million from Playground for Z2RAM, a two-transistor, capacitor-free memory cell stacked vertically above CMOS. The company pitches it as an SRAM addition rather than a DRAM replacement, claiming 1–2 ns reads and first-generation density about five times SRAM, with long-term potential for much higher stacking.
+## 13. [Ask HN: Who is hiring? (December 2026)](https://news.ycombinator.com/item?id=50716606) (↑135, 💬186)
+**Article:** This is the December 2026 “Who is hiring?” thread, with rules requiring direct employers, location and remote/onsite labels, one post per company, and active roles. A moderator note explains the thread missed its usual front-page day and is being promoted later.
 
-**Comments:** Commenters questioned how the cell stores charge without a dedicated capacitor and recalled AMD’s failed Z-RAM licensing as a cautionary precedent. Others dismissed the Pat Gelsinger endorsement and joked about adding ECC.
+**Comments:** The thread consists mainly of job postings from startups and companies across engineering, AI/ML, sales, product, and operations roles, with a mix of remote, hybrid, and onsite positions. There is little debate; comments are primarily listings and application instructions.
 
-## 14. [How Neo4j built a graph database in 20 years and 10 weeks](https://news.ycombinator.com/item?id=50611496) (↑64, 💬17)
-**Article:** GDB-Engines examines why Neo4j, a 20-year-old graph database company, released Relate, an Apache-2.0 embedded in-memory graph database in Rust for AI-agent memory and sandboxes, in under three months. It places the launch in the context of Neo4j’s Cypher/GQL history, open-source licensing complications, and a wave of AI-assisted graph database releases.
+## 14. [After a year of tinkering, my factory is finally running smoothly](https://news.ycombinator.com/item?id=50736864) (↑7, 💬2)
+**Article:** Steve Yegge describes a year of building “software factories,” now on his sixth iteration after spending over half a trillion tokens and reducing active Claude instances while increasing productivity. He argues factory machinery will fade as models improve, leaving human attention as the final bottleneck due to approvals, taste decisions, and operational requests.
 
-**Comments:** A Neo4j staffer says Relate was built from scratch using agent-generated PRs but benefited from existing tests and 15 years of database design experience. Commenters debated whether it is a rewrite or a new product, saw a possible open-source ecosystem/enterprise upsell strategy, and expressed skepticism about graph databases and Neo4j’s market position; some suggested LadybugDB as an alternative.
+**Comments:** The three comments focus on a linked Pinboard joke and a joke about reaching “AbstractSingletonProxyFactoryBean.” One commenter notes Yegge reacted sharply to an otherwise tame joke and suggests he step away from the factory.
 
-## 15. [Michael Caine has died](https://news.ycombinator.com/item?id=50717648) (↑341, 💬141)
-**Article:** Deadline’s obituary reports that Sir Michael Caine died at 93 in London, citing a family statement that he died peacefully at home surrounded by family. It recounts a six-decade, 160-film career including two supporting-actor Oscars for Hannah and Her Sisters and The Cider House Rules, plus Alfie, Zulu, The Italian Job, Sleuth, and Christopher Nolan’s Batman films.
+## 15. [Show HN: Open-source guitar practice studio with stem extraction and NAM rigs](https://news.ycombinator.com/item?id=50735795) (↑17, 💬3)
+**Article:** guitarist.tools is a free, open-source guitar practice studio with local stem separation, a smart metronome, tab authoring and playback, Neural Amp Modeler rigs, and practice tools. It offers a web version and desktop releases, is MIT-licensed, and emphasizes local-first use with no accounts or subscriptions.
 
-**Comments:** Commenters offered tributes and favorite roles, quoting The Prestige, The Italian Job, Zulu, Muppet Christmas Carol, and Alfred in Nolan’s Batman films. The thread was largely nostalgic and celebratory, with discussion of his autobiography, audiobook narration, and memorable quotes.
+**Comments:** The few comments are positive and encouraging, with one user saying they will try it that night and another calling it cool. The author responds thanking commenters and inviting feedback.
 
-## 16. [We detail the cost of a story, and how it's gone since we removed the paywall](https://news.ycombinator.com/item?id=50721097) (↑8, 💬1)
-**Article:** The Salt Lake Tribune’s 2026 annual report examines the cost of producing journalism, estimating about $1,300 for a routine story and nearly $35,000 for a major data-center coverage project. It says removing the paywall went well, with 90% of May subscribers retained through October after switching to voluntary donations, and announces a Reporting Fund to build reserves and an endowment while protecting editorial independence.
+## 16. [CellGemma – Model built to help accelerate discovery of new cancer therapies](https://news.ycombinator.com/item?id=50726701) (↑554, 💬108)
+**Article:** The supplied article text is corrupted by encoding errors, so this summary relies on the title and discussion. The story concerns CellGemma, a DeepMind model built to help accelerate discovery of new cancer therapies by predicting cellular/transcriptional responses to diverse perturbations. Discussion indicates it is a 4B-parameter model that reports 49% performance versus a 33% mean-shift baseline.
 
-**Comments:** The sole comment highlights the report’s claim that paywall removal produced 90% retention after subscribers were moved to voluntary donations.
+**Comments:** Commenters focus heavily on baselines, noting that several compared models fail to beat a simple mean-shift predictor while CellGemma does. Skeptics question whether a high-level LLM can model poorly understood cell biology, while others see value in using it to check whether observations are known biology or potentially novel. The thread also debates compression-as-intelligence, model size, feedback loops versus wet-lab validation, and the real bottleneck of experimental verification.
 
-## 17. [Amazon S3 now supports reading parts of multipart uploads in progress](https://news.ycombinator.com/item?id=50695740) (↑67, 💬12)
-**Article:** Amazon S3 added a GetPart API that lets applications read a full part or byte range of an in-progress multipart upload, plus an event notification when each part arrives. AWS says this can parallelize upload and downstream processing for media ingest, transcoding, analytics, and AI transcription without changing upload workflows.
+## 17. [The end of freelance web development](https://news.ycombinator.com/item?id=50732864) (↑223, 💬205)
+**Article:** A 17-year freelance web developer argues AI has made selling web development services unsustainable because clients can get better results cheaply from tokens. They describe the job as micromanaging coding agents and endless code review, then highlight LLM-assisted projects such as Japanese learning tools, macOS dictionary conversion, and subtitle translation. The author is uncertain about the future but enjoys experimenting with the technology.
 
-**Comments:** Commenters focus on potential media and genomics workflows, including starting processing, thumbnail generation, trimming, and live transcription before uploads finish. Some question whether arbitrary chunks are useful given codec dependencies, while others joke that S3 is becoming bloated by supporting unintended use cases.
+**Comments:** Many commenters push back, arguing clients pay for service, accountability, maintenance, and not having to manage technical work themselves; some report more work, while others confirm a decline. Debate centers on whether AI mainly replaces simple sites, the burden of code-review fatigue, and whether complexity, taste, strategy, and support preserve value. Several note that site builders already pressured freelance web work long before AI.
 
-## 18. [Bacteria Linked to Inflammatory Bowel Disease Identified with Help from Gamers](https://news.ycombinator.com/item?id=50720734) (↑15, 💬0)
-**Article:** UC San Diego and McGill researchers used AI trained on data from about 20,000 Borderlands 3 players’ Borderlands Science minigame to identify two gut microbial signals associated with inflammatory bowel disease: Alistipes and Pseudoruminococcus. The study argues citizen-science games can support biomedical discovery at large scale.
+## 18. [Getting to Go: The Journey of Go's Garbage Collector](https://news.ycombinator.com/item?id=50701715) (↑31, 💬4)
+**Article:** This is the transcript of Rick Hudson’s 2018 ISMM keynote on the evolution of Go’s garbage collector. It explains Go’s value-oriented design, stack management, FFI needs, GC tuning knobs, and why 99th-percentile latency math forced the team to rethink GC latency. It also covers the journey’s history and preparation for future work.
+
+**Comments:** The small comment thread notes that much has changed since 2018, especially the Green Tea GC, and questions why this older article is being posted now. A reply suggests it likely surfaced because of concurrent TinyGo garbage-collection discussions on Hacker News.
+
+## 19. [Show HN: Pryzmera – Fast PDF viewer, over 1200x faster rendering than Acrobat](https://news.ycombinator.com/item?id=50730306) (↑69, 💬24)
+**Article:** Pryzmera is a Windows PDF viewer marketed for massive and complex documents, claiming much faster opening and over 1000x faster rendering, plus instant search, image viewing, arbitrary rotation, dark mode, screenshots, and keyboard customization. It is closed-source, costs $60 with one year of updates, and includes a free 30-day trial.
+
+**Comments:** Commenters question whether PDF speed is broadly important and emphasize secure parsing, rendering fidelity, conformance testing, and regression coverage over raw speed. CAD/GIS users say complex PDFs are a real pain point, while others balk at $60 for a closed-source viewer and mention alternatives. The creator responds about MuPDF use, unsupported shading, test cases, and text-rendering tuning, and is advised to target CAD/architecture users more specifically.
+
+## 20. [Rolling upgrades in tellus: old code cannot learn a new shape](https://news.ycombinator.com/item?id=50700836) (↑6, 💬0)
+**Article:** This tellus post explains rolling upgrades when message schemas change in a Rust actor framework. Since old nodes cannot learn new message shapes, new code must upcast old payloads and downcast for old peers, using per-payload schema versions and peer application versions to choose encodings. It covers optional fields, why `Vec<Pong>` is not a `Schema`, an unknown-peer limitation, and chaos testing of upgrades and downgrades.
+
+**Comments:** No comments were provided. Therefore there is no debate, consensus, or opinion to summarize.
+
+## 21. [Ask HN: Who wants to be hired? (December 2026)](https://news.ycombinator.com/item?id=50716605) (↑66, 💬419)
+**Article:** This is the monthly “Who wants to be hired?” thread, asking job seekers to post location, remote preference, relocation willingness, technologies, résumé/CV, and email in a standard format. It explicitly excludes recruiters, agencies, and job boards and directs readers to contact candidates only about work opportunities.
+
+**Comments:** The 50 comments are individual candidate profiles spanning product management, software engineering, infrastructure, AI/security, game development, engineering management, design, and freelance work. There is no real debate; the thread is a self-posted directory of mostly remote-friendly candidates, with many emphasizing AI/agent experience.
+
+## 22. [NPM crossed 1T monthly downloads in September](https://news.ycombinator.com/item?id=50733695) (↑40, 💬22)
+**Article:** The page tracks npm registry download growth and reports that total npm downloads crossed 1 trillion per month in September, based on the official npm downloads API. It frames the milestone as part of a broader surge in registry activity.
+
+**Comments:** Commenters debate whether the milestone is meaningful or mainly reflects waste, especially CI systems reinstalling dependencies repeatedly and AI coding agents increasing code volume. Some defend Microsoft/GitHub/npm for providing free infrastructure, while others argue the environmental and efficiency concerns are overstated or negligible compared with other energy uses.
+
+## 23. [The Uberization of Software](https://news.ycombinator.com/item?id=50735630) (↑8, 💬0)
+**Article:** The essay compares software engineering to NYC taxi medallions and Uber: removing a supply bottleneck can massively increase demand and total volume while destroying scarcity rents and squeezing labor pay. It argues that abundance from cheaper code/AI may expand software output without enriching incumbents, with surplus concentrating in the platform or dispatch layer.
 
 **Comments:** No comments were posted.
 
-## 19. [Goals don't work. Rely on your values](https://news.ycombinator.com/item?id=50713342) (↑363, 💬147)
-**Article:** The post argues that goals often fail because they require changing daily routines, and proposes focusing instead on the content of everyday life, reflection, and values-aligned direction. It describes nightly reflection and daily planning across life areas as a bottom-up alternative to goal-setting.
+## 24. [Finding faster quantum algorithms with agents and formal verification](https://news.ycombinator.com/item?id=50731215) (↑79, 💬18)
+**Article:** The provided article text is corrupted and unreadable, so the specifics cannot be summarized beyond the title’s claim about using agents and formal verification to find faster quantum algorithms.
 
-**Comments:** Commenters largely agree that systems, values, or expectations matter but debate whether goals are truly ineffective, with many noting goals and values can complement each other. Threads cite burnout, Scott Adams’s goals-vs-systems framing, Atomic Habits, Acceptance and Commitment Therapy, implementation intentions, and the risk that “values” becomes another vague goal.
+**Comments:** Commenters debate whether practical or fault-tolerant quantum computers exist and whether AI/superintelligence might solve relevant problems first on classical hardware. Others praise the combination of Gemini agents with Lean formal verification and cite claimed speedups, while skeptics question the hype and wording.
 
-## 20. [The invention of the supermarket](https://news.ycombinator.com/item?id=50715208) (↑36, 💬7)
-**Article:** The article traces the supermarket’s origins to the 1912 Marketeria in Butte, Montana, and Clarence Saunders’s Piggly Wiggly layout, explaining how self-service shifted labor to customers and required standardized packaging and pricing. It argues the impersonal model lowered prices and, in some contexts, reduced racial and class discrimination at checkout.
+## 25. [A Counterexample to the Invariant Subspace Problem on ℓ²](https://news.ycombinator.com/item?id=50733470) (↑29, 💬4)
+**Article:** The post reports a claimed counterexample to the invariant subspace problem on ℓ²: a bounded operator whose only closed invariant subspaces are trivial, built as a norm limit of finite-dimensional nilpotent blocks. It notes a Lean formalization with caveats and an unresolved conflict with 2023 preprints claiming a positive solution.
 
-**Comments:** Commenters add examples of clerk-service retail persisting in Guatemala and discuss how supermarket layouts function as advertising by forcing customers past more products. Others note the shift back toward app-based pickup, share local supermarket history, and recommend books on the grocery industry.
+**Comments:** Commenters discuss why earlier preprints claiming the opposite result may not have been retracted, with some saying retraction is uncommon or unclear and others saying incorrect preprints should be retracted. The thread also reflects on trust signals, moving from peer review toward “Lean or it didn’t happen” for formal math.
 
-## 21. [Baggins End](https://news.ycombinator.com/item?id=50713737) (↑81, 💬39)
-**Article:** The site is a historical archive celebrating Baggins End, the student-built fiberglass dome housing cooperative at UC Davis founded in 1972. It collects founder stories, construction photos, early drawings, press, videos, and 50th-reunion material for a project planned as a seven-year experiment but still active after 50 years.
+## 26. [Autostep (YC P26) Is Hiring – AI/Software Engineering Contractor](https://news.ycombinator.com/item?id=50727977) (↑1, 💬0)
+**Article:** Autostep (YC P26) is hiring an AI/software engineering contractor. The linked page is Dover’s recruiting platform sign-in, describing Dover as a free AI-powered ATS and marketplace for fractional recruiters.
 
-**Comments:** Alumni and visitors describe the Domes as a magical, community-oriented place with shared dinners, low rent, and unusual spaces, while acknowledging practical flaws in dome living. Threads discuss the community’s 2011 survival under the Solar Community Housing Association, the Tolkien-derived name, and a sharp debate over whether the website adequately explains what Baggins End is.
+**Comments:** No comments.
 
-## 22. [Coalescing small writes on object storage](https://news.ycombinator.com/item?id=50679125) (↑8, 💬0)
-**Article:** S2 explains how it reduces object-storage request costs by packing small segments from many quiet streams into shared objects, rather than issuing one PUT per stream segment. The post covers segment tiering, hot-versus-quiet stream skew, packed-object reads, space and read amplification, and compaction as a future mitigation.
+## 27. [John V. Blankenbaker, the maker of the Kenbak-1 computer, has died](https://news.ycombinator.com/item?id=50707119) (↑36, 💬8)
+**Article:** The page memorializes John V. Blankenbaker, creator of the Kenbak-1, who died on November 26 just short of his 97th birthday. It offers a technical biography covering his early life, Navy electronics training, physics education, SEAC internship, and path toward designing the Kenbak-1, often called the first personal computer.
 
-**Comments:** No comments were posted.
+**Comments:** Commenters share enthusiasm for the Kenbak-1’s hand-drawn PCB aesthetics, its simple 8-bit/256-byte architecture, emulators, and a HackerBox kit. They also note the death-date typo and debate whether it should be considered a microcomputer or minicomputer because it lacked a microprocessor.
 
-## 23. [Cause of FAA systems failure that grounded flights identified, L3Harris says](https://news.ycombinator.com/item?id=50710127) (↑174, 💬158)
-**Article:** FAA administrator Bryan Bedford and contractor L3Harris explained the November 13 nationwide ground stop as stemming from a router installation over a faulty fiber line that caused a signaling flood on a backup copper line. L3Harris cited incompatibility between router types after a copper-to-fiber upgrade, affecting 17 of 22 en route centers; the company says it has taken immediate steps and requested a software fix.
+## 28. [Apple honors Warren Buffett on their homepage](https://news.ycombinator.com/item?id=50732263) (↑259, 💬80)
+**Article:** Apple’s homepage featured a memorial tribute to Warren Buffett, labeled “1930—2026,” with a quote about kindness being “costless but also priceless.” The page otherwise contains standard Apple navigation and footer content.
 
-**Comments:** Commenters are skeptical and technical, speculating about broadcast storms, spanning-tree failures, missing rate limits, TDM-to-IP bridging, and inadequate testing or monitoring. Many criticize legacy equipment and single-point failure, debate accountability and the earlier AI-related narrative, and argue over whether copper-to-fiber migration was the underlying trigger.
+**Comments:** The thread debates whether the tribute is sincere or crass, with some defending Buffett’s charitable reputation and Apple’s long relationship with Berkshire Hathaway, and others criticizing billionaire worship and corporate performativity. Commenters also compare international Apple homepages and discuss Buffett’s Apple investment and public praise of Tim Cook.
 
-## 24. [Roald Dahl's contribution to neurosurgery: the Wade-Dahl-Till shunt](https://news.ycombinator.com/item?id=50681678) (↑139, 💬36)
-**Article:** The article recounts how Roald Dahl’s son Theo developed hydrocephalus after a 1960 taxi accident, leading Dahl to work with toymaker Stanley Wade and surgeon Kenneth Till on the Wade-Dahl-Till shunt and introducer. The stainless-steel WDT valve was cheaper and designed to avoid obstruction, was used in roughly 2,000–3,000 children, and was superseded by newer valves; Theo’s condition arrested before he received it.
+## 29. [Show HN: Fork-point – Practice a language by rewinding to your first mistake](https://news.ycombinator.com/item?id=50704833) (↑9, 💬0)
+**Article:** “fork-point” is a GitHub-hosted language-learning agent skill that evaluates a learner’s sentence left-to-right, stops at the first mistake, masks downstream errors, and asks the learner to rebuild the sentence from that point. It describes optional context handling and grounds the method in second-language acquisition and psycholinguistic research.
 
-**Comments:** Commenters admire Dahl’s unusually varied life and the parent-driven medical innovation, comparing it to Lorenzo’s Oil and discussing cerebral debris and shunt design. The thread also digresses into Dahl’s short stories and a heated debate over his antisemitism, plus confusion over the ambiguous “two to 3,000” figure.
+**Comments:** No comments.
 
-## 25. [Neural Amp Modeler (Nam) Architecture 2 (A2)](https://news.ycombinator.com/item?id=50692129) (↑26, 💬8)
-**Article:** TONE3000 announces Neural Amp Modeler Architecture 2 (A2), developed with NAM creator Steve Atkinson, claiming higher accuracy than Neural DSP V2, ToneX V2, and Line 6 Proxy in quantitative and blind listening tests. A2 is open source, with A2-Full for DAWs using less CPU and A2-Lite running at 50% CPU on a $3 ARM Cortex-M7 chip; Blackstar, Darkglass, HeadRush, and others are supporting it.
+## 30. [Don't Trust People Who Talk Like This](https://news.ycombinator.com/item?id=50728302) (↑847, 💬390)
+**Article:** Ted Gioia criticizes David Ellison’s corporate jargon after taking control of Warner Bros. and merging it into Paramount, contrasting talk of “verticals,” “content engines,” and “profitable linear portfolios” with genuine artistic creativity. He argues finance and tech language is overtaking creative decision-making and calls for creators and fans to build alternative channels.
 
-**Comments:** Reactions are mixed: some praise NAM’s open ecosystem, portability, DIY potential, and sound quality, while others prefer tube amps and criticize NAM hype and gear-forum pressure on manufacturers. Commenters also discuss compute footprint, practical gigging setups, and whether modeled amps can capture distinctive pickup and playing nuances.
-
-## 26. [Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)](https://news.ycombinator.com/item?id=50721160) (↑3, 💬0)
-**Article:** Caveling-2-Mini is a post-trained/fine-tuned version of Thinking Machines’ Inkling-2-Mini designed to reduce excessive reasoning loops. It claims to retain 100.5% of base accuracy on text benchmarks with 43.1% fewer reasoning tokens and open weights under Apache-2.0.
-
-**Comments:** No comments were provided.
-
-## 27. [Show HN: A GUI for polishing the text your coding agent writes](https://news.ycombinator.com/item?id=50713581) (↑190, 💬89)
-**Article:** Draftmux is a GUI editor for refining text written by coding agents, with live previews for GitHub, Slack, rich text, or plain text. It supports selection-level rewrites, chat-based edits, handoff back to the originating agent, and file editing via command line.
-
-**Comments:** Commenters debated whether AI-generated prose still reads as AI-shaped even after polishing, and some questioned the need for a dedicated tool versus prompting or CLAUDE.md rules. Others praised the workflow, shared similar annotation/review tools, and raised concerns about harness-specific integrations and declining writing skills.
-
-## 28. [Backblaze sending the names of files on B2 to an ad tracker again](https://news.ycombinator.com/item?id=50717723) (↑217, 💬40)
-**Article:** The story reports that Backblaze B2 was again sending uploaded file names to an ad tracker, with one commenter noting the payload was base64-encoded and gzip-compressed and later saying it also included file hashes. The report prompted discussion of opt-outs, privacy policy timing, and whether the data is for ads or broader surveillance.
-
-**Comments:** Commenters strongly criticized Backblaze over privacy and trust, recommending encrypted backup tools such as restic, borg, rustic, or rclone crypt and describing migrations to alternatives like Hetzner. Some debated whether the encoding was intentional obfuscation or normal analytics behavior, while others raised support, reliability, and company-culture complaints.
-
-## 29. [C++ needs to catch up](https://news.ycombinator.com/item?id=50712143) (↑281, 💬299)
-**Article:** Vinnie Falco argues C++’s bigger problem is not memory safety but its weak library ecosystem, package management, and composability, which led him to build a new project in Rust. He cites missing official SDKs, CMake/vcpkg/Conan friction, and Rust’s Cargo-based dependency workflow as reasons C++ struggles for new network, AI, and desktop projects.
-
-**Comments:** Many commenters agreed that C++’s build and dependency experience is painful and that Rust offers better developer experience, with some calling C++ increasingly niche or “walking dead.” Others pushed back or qualified the argument, citing C++’s continued role in games and AI infrastructure, Bazel/Nix/ESP-IDF as partial fixes, standards-committee tradeoffs, supply-chain concerns, and cultural rather than purely technical obstacles.
-
-## 30. [Jovial J73 Compiler](https://news.ycombinator.com/item?id=50721114) (↑6, 💬0)
-**Article:** The GitHub project is a native compiler for JOVIAL J73, a 1959 military programming language, built in Rust with LLVM and offering executable, C, LLVM IR, object, and AST outputs. It includes an LSP, examples, prebuilt binaries, and notes a possible C rewrite for embedded use.
-
-**Comments:** No comments were provided.
+**Comments:** Commenters debate whether Ellison was simply speaking appropriately to a CNBC/investor audience or revealing an anti-art mindset, with some defending business jargon as venue-specific and historically normal. Others agree with Gioia, discussing value chains, AI’s threat to creative labor, rent extraction, and whether artists are uniquely special or must also operate commercially.
 
 ---
-_Generated 2026-12-01 16:05 MDT_
+_Generated 2026-12-02 16:05 MDT_
 
 ---
 
 ## Recent Digests
 
+- [Dec 2](./archives/2026/dec/hn-digest-2026-12-02.md)
 - [Dec 1](./archives/2026/dec/hn-digest-2026-12-01.md)
 - [Nov 30](./archives/2026/nov/hn-digest-2026-11-30.md)
 - [Nov 29](./archives/2026/nov/hn-digest-2026-11-29.md)
 - [Nov 28](./archives/2026/nov/hn-digest-2026-11-28.md)
 - [Nov 27](./archives/2026/nov/hn-digest-2026-11-27.md)
 - [Nov 26](./archives/2026/nov/hn-digest-2026-11-26.md)
-- [Nov 25](./archives/2026/nov/hn-digest-2026-11-25.md)
 
-[Full archive](./archives/) (203 issues)
+[Full archive](./archives/) (204 issues)
 
 _If you want more, explore the [archive folder](./archives/)._
