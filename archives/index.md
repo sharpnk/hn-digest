@@ -1,11 +1,12 @@
 # HN Digest Archive
 
-All 204 issues, ordered by date.
+All 205 issues, ordered by date.
 
 ## 2026
 
 ### Dec
 
+- [Dec 3](./2026/dec/hn-digest-2026-12-03.md)
 - [Dec 2](./2026/dec/hn-digest-2026-12-02.md)
 - [Dec 1](./2026/dec/hn-digest-2026-12-01.md)
 ### Nov
