@@ -1,170 +1,170 @@
-# HN Digest — December 4, 2026
+# HN Digest — December 5, 2026
 
-## 1. [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://news.ycombinator.com/item?id=50762585) (↑616, 💬426)
-**Article:** The article speculates that a newly public ECC attack was already known to the NSA, pointing to the 2015 shift to P-384 in CNSA 1.0, the dropping of P-256, and NSA/GCHQ resistance to ECC-plus-PQC hybrids. It argues LLMs may have made the weakness impossible to keep secret, with implications for widely used 256-bit curves such as Curve25519.
+## 1. [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://news.ycombinator.com/item?id=50775641) (↑661, 💬523)
+**Article:** Anthropic and OpenAI jointly disclosed that unreleased models found previously unknown weaknesses in internet cryptography’s underlying mathematics. They say the issues are not an immediate public threat, do not affect NIST post-quantum standards, and have been reported to the U.S. government; both companies are accelerating their own post-quantum migration to 2027 while restricting details.
 
-**Comments:** Commenters are divided between accepting the “NSA knew” theory and calling it unsupported speculation from a non-cryptographer. Alternatives include ordinary tiered-security standardization, migration logistics, and possible improvements to known sub-exponential ECC attacks; others discuss backdoors, hardware key support, LLM secrecy, and whether the NSA remains a cryptography leader.
+**Comments:** Commenters heavily criticize the vague disclosure and secrecy, demanding proof, timelines, or technical specifics; some speculate an ECC discrete-log improvement reducing N/2 security to N/3, while others doubt RSA is affected. Threads debate responsible disclosure, regulatory capture and AI-lab motives, NSA trust, PQC migration urgency, and whether the joint statement is more marketing than actionable security guidance.
 
-## 2. [Claude still falls for old jailbreak exploits](https://news.ycombinator.com/item?id=50764475) (↑210, 💬102)
-**Article:** An IEEE Spectrum guest article says Anthropic’s Claude remained vulnerable to previously reported jailbreak prompts, including one called Inception, despite Anthropic marking the issues resolved. It also links the author’s “Time Bandit” technique to an Anthropic-reported agent incident and warns about cascading failures in multi-agent systems.
+## 2. [RSS Still Works](https://news.ycombinator.com/item?id=50778105) (↑37, 💬8)
+**Article:** This is a maintained directory of RSS readers, feed generators, monitoring tools, directories, and standards, listing 152 apps and tools across 14 categories. It covers hosted, self-hosted, desktop/mobile, podcast, search, and developer-oriented options with brief pricing and feature notes.
 
-**Comments:** Many commenters argue the cited dangerous information is already widely available, so jailbreak “vulnerabilities” are mostly a framing problem and guardrails cannot reliably prevent it. Others favor sandboxing, permissions, and external monitoring over refusal training, while some criticize Anthropic’s silence and perceived hypocrisy on safety.
+**Comments:** Commenters note RSS often fails to preserve rich blog features like responsive high-resolution images, server-rendered LaTeX, and custom typography, while others lament platforms such as Reddit dropping RSS. The list itself is criticized as an unqualified, AI-researched “awesome list,” with suggestions that people code their own reader or seek more human curation.
 
-## 3. [Rare books destroyed in truck crash, upending Oakland man's future](https://news.ycombinator.com/item?id=50764364) (↑155, 💬43)
-**Article:** A truck carrying thousands of rare occult books and personal belongings from bookseller Todd Pratum crashed on I-5, injuring the driver and scattering the collection. The books had been sold to Mollie Thomas for a Los Angeles community library, and some items were later recovered from a tow yard, though Pratum still faced eviction and housing insecurity.
+## 3. [DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166](https://news.ycombinator.com/item?id=50776787) (↑113, 💬21)
+**Article:** The post argues DKIM arrived just as the Debian OpenSSL RNG bug CVE-2008-0166 limited key generation to 32,768 possibilities, and DKIM keys often are not rotated. The author found 96 of the Tranco top million domains still publishing vulnerable DKIM keys and lists other bad-key problems such as private keys in DNS, undersized keys, and malformed records.
 
-**Comments:** Commenters note that some books were salvaged and express interest in restoration, while others focus on the messy buyer-seller dispute and the attempted truck rerouting before the crash. The thread also includes occult-themed jokes and a tangent about truck cargo safety, dangerous loads, and cargo-securement regulations.
+**Comments:** The badkeys author confirms the issue was flagged in 2024 and that affected hosts remain, while others discuss historical timing, DNS TXT length limits that encouraged 1024-bit DKIM keys, and weak-key prevalence. Commenters also ask how private keys ended up in DNS, raise future DNS issues with post-quantum keys, and note tools for checking mail servers.
 
-## 4. [Into which trinitarian heresy hath ye fallen?](https://news.ycombinator.com/item?id=50764235) (↑232, 💬147)
-**Article:** The linked site is an interactive decision-tree quiz that identifies which Trinitarian heresy the user’s theological answers correspond to, presented with a Catholic/orthodox framing and a “blesswrong” domain. It covers concepts such as modalism, Arianism, filioque, and iconoclasm.
+## 4. [Brazil Sends Google the Bill for YouTube's Fake AI Doctors](https://news.ycombinator.com/item?id=50777949) (↑21, 💬1)
+**Article:** A São Paulo judge ordered Google to pay about $350,000 and shut down 14 YouTube channels that used fabricated AI doctors to pitch cures to older Brazilians. The case focused on channels left up after takedowns, with evidence including viewers who said they stopped or replaced prescribed medication.
 
-**Comments:** Commenters correct the title’s grammar and debate the quiz’s accuracy, missing Protestant and other heresies, and whether its branches are too Catholic. Others enjoy the church-history references and argue many doctrinal distinctions function as in-group signifiers rather than practical beliefs.
+**Comments:** The sole comment says the article itself needed an AI disclosure. It offers no further discussion.
 
-## 5. [CleanYourTV: Remove Ads and Bloat from Android TV and Google TV](https://news.ycombinator.com/item?id=50762368) (↑289, 💬119)
-**Article:** CleanYourTV is a project that removes ads and bloatware from Android TV and Google TV using ADB and an AI coding assistant prompt, replacing the launcher without root and providing a reversal command. It documents setup, backups, debloating, and safety checks across many TV models and brands.
+## 5. [Mistral Vibe: The coding agent for chonky codebases](https://news.ycombinator.com/item?id=50774578) (↑248, 💬94)
+**Article:** Mistral rebranded Le Chat as Vibe and is marketing it as a coding agent for large codebases, with desktop and CLI access and long-horizon agent workflows. The page demonstrates Vibe diagnosing and patching an SSRF vulnerability, including code changes, tests, and a pull request.
 
-**Comments:** Commenters debate the “prompt-as-installer” approach versus a deterministic script, with concerns about AI refusals, bans, testing, and unpredictable failure modes. Others share prior manual debloating methods, alternatives for webOS/Samsung/Roku/Fire TV, and worries that wider adoption will provoke vendor restrictions or higher TV prices.
+**Comments:** Users compare Vibe with Claude Code and find Mistral’s models generally behind Opus but adequate for many tasks, with strong appeal for European/sovereignty-minded users and generous pricing. They criticize the harness as bare, “smart approve” as noisy, the CLI as painful, and the rebrand as confusing; others debate launch fatigue, third-party harness restrictions, and Mistral’s data-hosting and GDPR claims.
 
-## 6. [Our next chapter: Thunderbird Technologies Corporation](https://news.ycombinator.com/item?id=50764602) (↑120, 💬59)
-**Article:** Thunderbird announced that MZLA Technologies Corporation is being renamed Thunderbird Technologies Corporation to reflect its expansion from a desktop email client into a family of privacy-focused products including Android, Thundermail, webmail, Send, and Appointment. CEO Ryan Sipes frames the change as building on community donations and a broader mission of user control over communication.
+## 6. [OpenSSH: "switch default key type generated to ECDSA NISTP384"](https://news.ycombinator.com/item?id=50772977) (↑480, 💬248)
+**Article:** An OpenSSH commit changes ssh-keygen’s default generated key type from Ed25519 to ECDSA NISTP384 and raises the default ECDSA bit size from 256 to 384. The change is presented as improving default security while remaining compatible with older clients and servers.
 
-**Comments:** Commenters worry the expanded product family will add bloat and distract from the core email client, with some asking about alternatives and Mozilla ownership. Others debate the Android app’s K-9 Mail origins, criticize Thunderbird’s UX, question donation-funded side projects, and dismiss the post as corporate PR.
+**Comments:** Commenters debated the choice, asking why not Curve448, P-521, RSA-4096, or post-quantum defaults, and discussed compatibility, trust management, and the pain of migrating many SSH keys. Some noted related OpenSSH work on hybrid ML-DSA/ECDSA signatures and argued P-384 is a pragmatic compromise for broad compatibility.
 
-## 7. [Measuring model capabilities for pacing the frontier](https://news.ycombinator.com/item?id=50765700) (↑70, 💬30)
-**Article:** Anthropic’s Jared Kaplan responds to OpenAI’s proposal to use pretraining loss/perplexity as a shared metric for pacing frontier AI development, sharing Anthropic’s loss curve and comparing it with capability-index trends. He argues loss is useful but incomplete because it misses RL-driven gains, can be gamed, and may incentivize labs to scale RL instead if only pretraining is limited.
+## 7. [I'm Archiving the GTK Bindings](https://news.ycombinator.com/item?id=50777899) (↑14, 💬2)
+**Article:** The maintainer of Crystal’s GTK bindings archived the project, arguing that with AI-assisted coding it makes less sense to maintain incomplete bindings when he can read and target C directly. He said he still recommends Crystal for web development and invited others to fork the bindings.
 
-**Comments:** Commenters focus on the unusual openness of labs sharing internal R&D data and debate whether “pacing” is genuine safety concern, regulatory capture, cost-cutting, or stock promotion. Technical discussion covers Goodharting, alignment, evaluation awareness, compute versus RL costs, and whether mandatory disclosure or public model releases would help.
+**Comments:** Commenters discussed how AI lowers the cost of writing code and may fragment the ecosystem into custom stacks rather than shared libraries. Others defended shared libraries as reusable, understood solutions to common problems, while some debated whether AI-assisted development reduces the need to deeply learn languages and ecosystems.
 
-## 8. [Open Source Volumetric Capture](https://news.ycombinator.com/item?id=50764457) (↑68, 💬0)
-**Article:** OpenVolCap is an open-source volumetric capture system from an RIT Motion Picture Science capstone project, using DIY Raspberry Pi-based PoE cameras in 3D-printed enclosures for synchronized 24/30 fps capture. It offers AprilTag calibration, a single GUI, and automated processing into Postshot or Instant NGP formats with point clouds and preview meshes.
+## 8. [Yes, P-256 is probably cooked](https://news.ycombinator.com/item?id=50775795) (↑128, 💬68)
+**Article:** The article compiles a timeline of recent rumors and public signals suggesting P-256 may offer substantially less security than expected, while emphasizing that no public paper explains the alleged weakness. It discusses possible “little-b” breaks, industry and NSA reactions, and speculation about AI-driven cryptography research.
 
-**Comments:** No comments were posted.
+**Comments:** Commenters debated whether the evidence points to an elliptic-curve-specific weakening, a cube-root-style attack, or just speculation and fearmongering. They also discussed implications for passkeys, Bitcoin, Monero, YubiKeys, and whether 85-bit attacks are practically affordable, with several urging caution until technical details are public.
 
-## 9. [Intellectual Debt After Generative AI](https://news.ycombinator.com/item?id=50757517) (↑404, 💬304)
-**Article:** James O’Sullivan’s Noema essay extends the idea of technical debt to “intellectual debt,” arguing that generative AI lets people and institutions produce outputs that signal understanding without necessarily cultivating it. He cites an MIT Media Lab EEG study on ChatGPT-assisted essay writing and broader evidence of AI use in student and research writing, warning of consequences for expertise and accountability.
+## 9. [Google Play Integrity locks out alternative operating systems](https://news.ycombinator.com/item?id=50770970) (↑753, 💬376)
+**Article:** The Consumer Rights Wiki article says Google Play Integrity API requirements lock alternative Android operating systems such as GrapheneOS and LineageOS out of apps, including Volkswagen’s app and some government identity software. Google frames Play Integrity as anti-fraud and anti-abuse, while GrapheneOS argues it is business gatekeeping rather than a security necessity.
 
-**Comments:** Many commenters praise the essay and share anecdotes of cognitive atrophy, deskilling, and lost taste from relying on LLMs for coding and writing. Others debate whether AI agents can carry intellectual debt, whether abstraction is legitimate progress, and how teams should require planning, understanding, and tests; some criticize the essay’s style or compare the concern to past technologies.
+**Comments:** Commenters debated the security rationale—such as counterfeit phones and malware—against concerns about monopoly control, user freedom, and antitrust. Some argued for user-controlled trust roots or neutral attestation standards, while others described practical workarounds or said the convenience of phone-based services makes opting out increasingly difficult.
 
-## 10. [I pen plotted secp256k1 (Bitcoin's elliptic curve)](https://news.ycombinator.com/item?id=50763308) (↑142, 💬41)
-**Article:** Artist Marc describes pen-plotting artistic visualizations inspired by elliptic-curve mathematics, choosing Bitcoin’s secp256k1 and discussing the NSA-linked seed for P-256 and Satoshi Nakamoto’s choice of curve. He says he used Claude to implement code based on a paper on elliptic-curve visualization and sells related prints.
+## 10. [Royal Society Publishing Photography Competition Finalists 2026](https://news.ycombinator.com/item?id=50778103) (↑6, 💬0)
+**Article:** The Royal Society Publishing Photography Competition 2026 page presents finalists and winners across categories including astronomy, behavior, earth science, ecology, and microimaging. Winning images include collapsed 3D-printed microwires, a total solar eclipse, and a large butterfly aggregation in the Amazon.
 
-**Comments:** Commenters debate whether the images actually plot the curve or are AI-assisted artistic interpretations, with some calling the work “slop” and others defending it as a valid artistic rendering based on the cited paper. Discussion also covers Dual_EC, curve backdoors, P-256 versus secp256k1, finite-field curves, and missing links or plot videos.
+**Comments:** No comments were available for this submission. There was therefore no comment-thread discussion to summarize.
 
-## 11. [Wax: A User-Friendly Syntax for WebAssembly](https://news.ycombinator.com/item?id=50761885) (↑155, 💬35)
-**Article:** Jérôme Vouillon at Tarides introduces Wax, a Rust-like syntax for WebAssembly that compiles to byte-for-byte identical instructions as hand-written WAT. Motivated by wasm_of_ocaml's ~27,000 lines of hand-written runtime WebAssembly, Wax ships an OCaml toolchain that converts bidirectionally between Wax, WAT text, and binary formats, including decompiling binaries back into readable Wax.
+## 11. [Anthropic is not living up to its ideals](https://news.ycombinator.com/item?id=50777628) (↑132, 💬73)
+**Article:** A LessWrong linkpost by So8res argues that Anthropic is not acting consistently with its leaders’ stated fears about existential AI risk, and that its communications are misleading. It proposes concrete actions such as public halt criteria, transparency, candid warnings, pause drills, and louder political advocacy, contrasting these with Anthropic’s current behavior.
 
-**Comments:** Commenters split on whether WAT's S-expression syntax is genuinely painful or actually fine, with Lisp fans defending it and others agreeing it was designed as an IR rather than a human-facing language. Many highlight decompilation as the most compelling use case, and some note LLMs write more Rust-like than Lisp-like code. A few criticize the article's somewhat AI-sounding prose, while others compare it to GIMPLE and asm.js.
+**Comments:** Commenters express lost trust and canceled subscriptions, criticize Anthropic and effective altruism, and debate whether Manhattan Project–style competition or nationalization is justified. Others defend the tools or dismiss doomer framing, while some criticize LessWrong discourse and moderation.
 
-## 12. [An OS with no threads: The Actor Model](https://news.ycombinator.com/item?id=50758542) (↑265, 💬139)
-**Article:** A developer building a from-scratch Rust OS called DbgOS describes adopting the actor model as its concurrency foundation, where actors have isolated state and communicate only via messages. Rules like no writable shared segments, no blocking, no preemption, and bounded handler runtimes eliminate locks and enable hot-swapping, though CPU-heavy work must be manually structured as async tasks.
+## 12. [Science Fiction for People Who Hate Science Fiction](https://news.ycombinator.com/item?id=50777858) (↑13, 💬16)
+**Article:** The post examines science fiction that appeals to readers who dislike the genre, using “Flowers for Algernon” as a key example. It argues such stories often feature ordinary people in the present with limited fantastic elements, and suggests SF should evolve toward more emotionally resonant work.
 
-**Comments:** The thread goes deep into history and skepticism, covering COBOL queue-based systems vs. Erlang/BEAM, doubts about backpressure and non-blocking claims, and warnings that cooperative multitasking has failed before (MacOS 3.1). Commenters debate re-entrancy, debugging difficulties in actor systems, and compare to Hubris, Midori, and uFork. There is also discussion of whether the model is truly novel vs. just message passing.
+**Comments:** Commenters push back that some of the best SF is deliberately alien and idea-driven, citing Le Guin and praising strange conceptual fiction. Others discuss definitions of SF, Star Wars as space opera, outdated tech in “Neuromancer,” and recommend recent literary SF.
 
-## 13. [Got PQC?](https://news.ycombinator.com/item?id=50759568) (↑279, 💬146)
-**Article:** HAProxy's "Got PQC?" tool checks whether a domain negotiates post-quantum key exchange, with a note that domains can be re-checked every 30 minutes. The page also links to instructions for enabling PQC and TLS termination with HAProxy.
+## 13. [Why not rewrite ESLint in Rust?](https://news.ycombinator.com/item?id=50773224) (↑195, 💬194)
+**Article:** ESLint maintainer Nicholas Zakas explains why rewriting ESLint in Rust is impractical: the team is volunteer-run, contributors know JavaScript, dogfooding matters, and the plugin ecosystem depends on JS. He argues the real question is performance and that V8, garbage collection, and JavaScript slow paths can be improved substantially.
 
-**Comments:** Commenters share numerous alternative PQC checkers (SSL Labs, qcready, amipostquantum, CipherSound, etc.) and discuss how CDNs complicate testing origins. Debate breaks out over whether the PQC push is scaremongering vs. necessary ECC migration, with some arguing quantum computers may never be viable and others focused on IoT and harvest-now-decrypt-later risks. Several note specific results, such as GitHub failing the check and major banks differing.
+**Comments:** Many commenters promote Rust-based alternatives like oxlint and Biome, citing large CI speed and memory savings, and call the maintainer’s reasons excuses. Others defend the maintainer, warn against pestering projects with “rewrite it in Rust,” and debate speed versus ecosystem, configuration, and maintenance tradeoffs.
 
-## 14. [The spectrum between coding and vibe coding](https://news.ycombinator.com/item?id=50763084) (↑97, 💬67)
-**Article:** Dmitry Frank proposes a five-level spectrum of LLM involvement in coding — vibezero, vibereview, vibetyping, vibejunior, and vibefull — based on how much code the human reads and understands. He argues vibetyping is the practical sweet spot in 2026, warning that vibejunior and vibefull often produce overengineered code and bad abstractions unless tech debt costs are near zero.
+## 14. [The need for at least a third mobile OS option](https://news.ycombinator.com/item?id=50776982) (↑21, 💬16)
+**Article:** The author argues that Android and iOS are increasingly locking down devices, citing Google’s developer verification requirements, delays, and costs, and frames this as a digital sovereignty problem. They suggest backing an existing open mobile OS such as SailfishOS, postmarketOS/Nura, or Ubuntu Touch rather than starting from scratch.
 
-**Comments:** Many commenters share their positions — vibejunior with strong test suites, vibetyping, etc. — while others object to the terminology ("vibe" vs. "agentic engineering") or note missing intermediate levels like LLM autocomplete or partial use. Discussion also covers management pressure toward vibefull, liability for shipped code, and whether unread tests can be trusted.
+**Comments:** Commenters focus on hardware drivers, app availability, and trust as the main barriers, with some arguing web apps are the only realistic common denominator. Others note Linux phones already exist, cite Windows Phone’s failure, and doubt the Android/iOS duopoly will be broken soon.
 
-## 15. [Darling: Steam, WebKit and the Road to Mac OS 9](https://news.ycombinator.com/item?id=50764816) (↑92, 💬16)
-**Article:** Darling, a Wine-like runtime for running macOS applications on Linux, reports that Steam, VLC, Cuphead, and Age of Empires II now run, along with expanding Carbon-era support, its own Finder and System Preferences, and Apple's WebKit. The project is also exploring PowerPC and Mac OS 9-era apps, while Mach API emulation via darlingserver remains its main performance bottleneck.
+## 15. [Reinforcement Learning from Verifiable Rewards (eBook)](https://news.ycombinator.com/item?id=50773827) (↑96, 💬8)
+**Article:** This is an online book about reinforcement learning from verifiable rewards, covering verifier design, outcome and process rewards, reward hacking, optimization pressure, frontier recipes, and open problems. The author discloses substantial AI assistance in drafting and editing, while arguing verifiable domains are where such training works best.
 
-**Comments:** Commenters are excited about the progress and note the project's shift to using AI after a previous maintainer stepped down over disagreement. Some doubt Mac OS 9 compatibility given it's a fundamentally different OS, and others ask why run macOS Steam on Linux (answer: it's the easiest way to install purchased Mac games). Discussion also covers the name (Darwin + Linux) and comparison to Android Translation Layer and Waydroid.
+**Comments:** Commenters ask what the book adds beyond “design good reward functions,” and others explain that verifiable rewards are objectively checkable outcomes like math answers or code tests. Discussion compares RLVR with self-supervised learning, process reward models, Lean verification, and the gap between easy-to-verify and hard-to-solve tasks.
 
-## 16. [Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX](https://news.ycombinator.com/item?id=50762625) (↑178, 💬85)
-**Article:** Weavon is a Rust drop-in replacement for Pandoc 3.13 claiming 99.93% compatibility, 15–50x speedups, a 9.3 MB binary, and embedded PDF output without TeX. It also advertises Lua filters, citeproc, WebAssembly, Python/Node bindings, and multiple document-conversion formats.
+## 16. [Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters](https://news.ycombinator.com/item?id=50778122) (↑4, 💬0)
+**Article:** D20 Bench is a code-graded benchmark evaluating LLMs as 5E game masters across storytelling, combat, spellcasting, rules, and boundary-setting. It reports model scores, latency, and cost, claiming no LLM judge and using the same evals as D20 Adventures.
 
-**Comments:** The thread is dominated by debate over whether an LLM-assisted permissive rewrite of a GPL project amounts to “GPL laundering,” with critics questioning ethics and long-term maintenance and supporters praising performance and no-TeX PDFs. The author responds that Pandoc source/tests were excluded, only BSD/MIT ecosystem libraries were reused, and the “clean room” wording was revised after feedback; commenters also compare it with Typst and discuss embedded PDF implementation.
+**Comments:** No comments.
 
-## 17. [Bruce Schneier: I just heard from a reliable source that ECC P-256 was broken](https://news.ycombinator.com/item?id=50767100) (↑40, 💬8)
-**Article:** Bruce Schneier reports that the NSA is urging rapid migration to post-quantum cryptography and infers from its guidance that 256-bit elliptic-curve systems such as P-256, X25519, and Ed25519 may be significantly weakened. He notes that “broken” in cryptography may mean weaker-than-expected rather than practically exploitable, while CISA and major tech companies issued more measured statements supporting PQC migration.
+## 17. [AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment](https://news.ycombinator.com/item?id=50773867) (↑88, 💬37)
+**Article:** Article content was unavailable; the title frames the piece around the AI-driven scam economy, persuasion knowledge, and consumer vulnerability. No substantive article text was provided to summarize.
 
-**Comments:** Commenters debate what “broken” practically means and whether it enables retroactive decryption or only reduces security margins, with some demanding more scrutiny of ML-KEM and preferring RSA-4096. Others stress that details matter, note Bluetooth’s use of P-256, and joke about Bitcoin exposure.
+**Comments:** Commenters debated whether AI mainly makes scams more persuasive or just far more numerous, with many reporting a surge in spam calls and emails but saying obvious scams remain easy to spot. Others warned that future LLMs could excel at subtle social engineering and that platform liability, transparency, and democratic control are needed. The thread also emphasized human protocols and vulnerable users as weak links, with some dark humor about capitalism and AI.
 
-## 18. [Icewind Dale](https://news.ycombinator.com/item?id=50763626) (↑144, 💬97)
-**Article:** The Digital Antiquarian recounts Icewind Dale’s development amid Interplay’s financial troubles and French investment from Titus Interactive. It frames the game as a focused, combat-heavy “grognard’s” Infinity Engine CRPG and a deliberately tighter alternative to sprawling Baldur’s Gate-style epics.
+## 18. [OpenBridge, a modern standard for industrial UIs](https://news.ycombinator.com/item?id=50778049) (↑3, 💬0)
+**Article:** OpenBridge is an open-source design system and guideline for safe, efficient industrial and maritime user interfaces. It offers Figma libraries, web components, icons, design cases, and research since 2017 funded by Norwegian and EU sources, claiming benefits in cost, safety, learning, and regulatory compliance.
 
-**Comments:** Commenters share nostalgia for Icewind Dale’s atmosphere, music, linearity, and party-building, while comparing it favorably or unfavorably with Baldur’s Gate and Planescape: Torment. A major debate concerns real-time-with-pause versus turn-based combat, with some finding Infinity Engine combat a slog and others defending its tactical, tabletop-inspired design.
+**Comments:** No comments.
 
-## 19. [C64 3D first person game written in assembly by an LLM](https://news.ycombinator.com/item?id=50765708) (↑62, 💬19)
-**Article:** LEST is a first-person 3D game for the unmodified Commodore 64, written in assembly with LLM assistance and using character-mode rendering, ray-casting shortcuts, sprite occlusion, and other aggressive optimizations. It is playable in a browser and available as disk and cartridge images.
+## 19. [OpenEMR Electronic Health Record Platform Under Siege](https://news.ycombinator.com/item?id=50772881) (↑115, 💬39)
+**Article:** VulnCheck reports that its OpenEMR canary instances were compromised after attackers rapidly exploited newly assigned OpenEMR CVEs, stealing database credentials, deploying webshells, and installing persistent implants and an SSH backdoor. It says over 1,000 attacks hit canaries in 23 days, yet none of the OpenEMR CVEs appeared in CISA KEV, so VulnCheck added observed vulnerabilities to its own KEV.
 
-**Comments:** Commenters praise the frame rate and visual quality relative to earlier C64 3D efforts, while debating whether it is a technical demo or a complete game and how much credit belongs to the LLM versus the human designer. Side discussions cover ESDF versus WASD controls and comparisons with other C64 3D games; a friend of the author says it was a four-month passion project with level design and playtesting as major work.
+**Comments:** Commenters debated whether PHP or the early-2000s codebase is mainly to blame, with many arguing SQL injection is inexcusable in 2026 and that free static-analysis tools should catch it. Some questioned VulnCheck’s canary methodology, especially default credentials and allowing attacker infrastructure use, while others discussed medical-record value, ransomware/extortion, deployment behind firewalls/VPNs, and alternative EHR platforms.
 
-## 20. [Who Is Accountable for the Acts of AI Systems?](https://news.ycombinator.com/item?id=50765531) (↑24, 💬26)
-**Article:** Harvard Magazine examines legal accountability for autonomous AI systems through a “canine agentic framework” that categorizes AI as Pomeranians, pit bulls, foxes, or wolves based on risk and owner control. The proposal includes digital “dog tags,” regulation of high-risk ownerless agents, and possible legal-personhood-style liability for truly autonomous systems.
+## 20. [Just know stuff, or how to achieve success in a machine learning Ph.D (2023)](https://news.ycombinator.com/item?id=50773386) (↑75, 💬26)
+**Article:** Patrick Kidger argues that success in an ML PhD comes largely from deep technical knowledge across ML, scientific computing, and software development, and he lists specific topics and skills worth learning. He frames “Just Know Stuff” as a practical core for early-stage PhD students rather than an exhaustive curriculum.
 
-**Comments:** Most commenters argue that operators or owners remain accountable because AI is a tool, rejecting the wolf analogy as obscuring human responsibility. A few add nuance that model providers may be liable for unexpected defects, while others criticize the article’s vague use of “user” and worry that well-funded AI companies may escape accountability.
+**Comments:** Many commenters pushed back that “just know stuff” is necessary but insufficient, arguing advisor choice, communication, politics, problem-driven learning, and networking matter more for PhD success. Some said the list is largely standard coursework, noted missing ethics, and discussed how AI cannot replace an advisor’s mentorship, influence, and access to grant money.
 
-## 21. [How I almost found the eMudhra d=4 Private Key](https://news.ycombinator.com/item?id=50758376) (↑332, 💬65)
-**Article:** The author, maintainer of the “badkeys” tool, explains how close he came to discovering the weak eMudhra ECDSA private keys, including one with private value d=4. He had already generated small-key test values and scanned CCADB certificates, but did not add them to his blocklist; he later pursued algorithmic detection and instead found vulnerable RSA keys with small private exponents.
+## 21. [The Asch Confirmity Experiments](https://news.ycombinator.com/item?id=50729397) (↑5, 💬0)
+**Article:** The article summarizes Solomon Asch’s 1950s conformity experiments, in which participants judged line lengths while confederates unanimously gave incorrect answers on critical trials. It reports that 74% of participants conformed at least once, while 26% consistently resisted, and discusses variations, interpretations, and how the studies are represented in textbooks and media.
 
-**Comments:** Commenters explain Baby Step Giant Step and Pollard’s Kangaroo, discuss whether crawling HTTPS hosts or using Certificate Transparency could find such keys, and cite xkcd 221. Several focus on the actual cause—a host-side script truncating keys during HSM export—while others criticize the “almost found it” framing as self-aggrandizing and ask whether AI was used.
+**Comments:** No comments were provided.
 
-## 22. [Acute Effects of Fasting on Cognitive Performance: A Systematic Review](https://news.ycombinator.com/item?id=50763966) (↑46, 💬31)
-**Article:** The provided article content is unavailable; based on the title and comments, it is a systematic review/meta-analysis of fasting and cognitive performance.
+## 22. [OpenAI mcpfs: MCP Filesystem Tools](https://news.ycombinator.com/item?id=50773105) (↑102, 💬51)
+**Article:** OpenAI’s mcpfs is a Rust-based developer demo that exposes one or more MCP servers as a read-only filesystem via Linux FUSE or vhost-user virtio-fs. Resources, skills, and tools appear as files or executable commands, but the README warns it is not production ready and should only be used with trusted MCP servers.
 
-**Comments:** Much of the thread debates what counts as “fasting,” noting that 8–12 hours is essentially an overnight fast and that longer fasts may affect performance differently. Others share anecdotes about fasted exercise, keto, blood sugar, and military nutrition rules, while some criticize the conclusion as vague or potentially AI-written and defend the value of reporting a null result.
+**Comments:** Commenters debate whether mcpfs offers real advantages over code mode and MCP tool discovery, with some praising Unix/Plan 9-style composability and context/startup savings. Others raise concerns about SELinux/xattrs, dependency bloat, security and sandboxing, naming collisions, and whether the approach adds unnecessary latency or abstraction.
 
-## 23. [HN Jobs Trends](https://news.ycombinator.com/item?id=50762554) (↑258, 💬155)
-**Article:** This is a dashboard tracking trends in Hacker News’ “Who Is Hiring?” and “Who Wants to Be Hired?” threads over time. It visualizes monthly posting/comment activity to suggest shifts in the tech job market.
+## 23. [13 Years' Data Fuels NASA's Prithvi AI Model](https://news.ycombinator.com/item?id=50735798) (↑15, 💬1)
+**Article:** NASA’s Prithvi geospatial foundation model was deployed in orbit after training on 13 years of Landsat and Sentinel-2 data. It was tested aboard the Kanyini satellite and the ISS IMAGIN-e payload for tasks including burn-scar and flood detection, with NASA emphasizing the role of its open-source availability.
 
-**Comments:** Commenters caution that the newest month is heavily undercounted, seasonal effects matter, and comments now arrive less within the first 24 hours. Debate centers on whether the decline is driven mainly by higher interest rates/ZIRP ending, a post-COVID correction, or AI, with many reporting that bot and AI spam has degraded HN hiring threads; others share job-search anecdotes, alternative indices, and prior-art dashboards.
+**Comments:** The single commenter says they had not heard of Prithvi and shares the relevant arXiv paper for others interested in the model.
 
-## 24. [Hafenbaron – an economic simulation in the style of 'Ports of Call'](https://news.ycombinator.com/item?id=50765576) (↑17, 💬1)
-**Article:** Amiga News announces “Hafenbaron,” a Ports of Call-style economic simulation, with version 0.5.16-rc4 and a major update available for download. The game requires an AGA chipset or graphics card, a fast processor, and plenty of RAM.
+## 24. [FreeHand](https://news.ycombinator.com/item?id=50770612) (↑347, 💬161)
+**Article:** The Freehand paper argues that the “bitter lesson” has reached agent harnesses: presets help weaker models but constrain frontier models. It proposes a minimal harness giving models a shell, self-managed context/memory, and control over timeouts, claiming better, cheaper, and faster results than first-party harnesses on frontier models while weaker models still benefit from presets.
 
-**Comments:** The single comment is nostalgic about playing Ports of Call long ago, especially the challenge of parking a large tanker pixel by pixel.
+**Comments:** Commenters debate the results and framing, citing related work, questioning benchmark methodology and reproducibility, and discussing whether bash/Unix primacy, code mode, MCP, or custom tooling is the better abstraction. Others focus on context caching, sandboxing, subscription access limits, the break-even point for smaller models, and criticism of the paper’s presentation as AI-generated or hard to parse.
 
-## 25. [Minimax M4 Benchmarks on Artificial Analysis](https://news.ycombinator.com/item?id=50766453) (↑7, 💬1)
-**Article:** Artificial Analysis benchmarks MiniMax-M4 as an above-average, competitively priced proprietary model, with an Intelligence Index score of 47, $0.80/$3.10 per 1M input/output tokens, and a 1M-token context window. It is described as slower than average per task and very verbose, though well priced for its intelligence tier.
+## 25. [Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote](https://news.ycombinator.com/item?id=50775540) (↑159, 💬33)
+**Article:** EFF warns that the must-pass NDAA could include the STOP CSAM Act, which would create civil liability for platforms accused of “facilitating” child exploitation based on user actions. EFF argues this could pressure encrypted messaging services to weaken encryption, and that the bill’s “technologically impossible” defense is too weak because services would face lawsuits and reputational harm first.
 
-**Comments:** The sole comment expresses strong frustration over the lack of cheap open-weight models on the Pareto frontier and hostility toward proprietary AI labs and private equity. It uses inflammatory language about China, IP, and sabotage rather than offering technical analysis of the benchmarks.
+**Comments:** Commenters largely oppose the bill, calling it another “think of the children” attack on encryption and expressing frustration with Congress and private-right-of-action laws. Some offer a more legalistic view that the bill does not explicitly ban end-to-end encryption but could incentivize companies to weaken it, while a small E2EE app developer asks whether they would need to take their service offline.
 
-## 26. [US banks are sharing Social Security numbers with advertising giants Reddit, X](https://news.ycombinator.com/item?id=50759957) (↑594, 💬232)
-**Article:** Melurna researchers found eight U.S. banks and credit unions whose online application forms sent hashed versions of typed data—including names, emails, phone numbers, SSNs, and ID numbers—to X (analytics.twitter.com) and Reddit (alb.reddit.com) endpoints before the form was ever submitted. Because hashing is deterministic and there are only about a billion possible SSNs, the article argues the values are trivially reversible via lookup tables. It also notes an FTC post stating hashes are not anonymous.
+## 26. [Cryptography rumors are getting more specific](https://news.ycombinator.com/item?id=50777765) (↑6, 💬2)
+**Article:** The post discusses increasingly specific cryptography rumors that a new algorithm reduces an N-bit elliptic-curve key’s security from N/2 to N/3 bits, while RSA remains unaffected. It says 256-bit ECC would drop from an assumed 128 bits of security to 85 bits—significant but not “broken”—and that P-384 would restore 128-bit security. It cites speculation that the NSA may have known about such an attack and quotes Justin Drake saying small Bitcoin wallets need no immediate action.
 
-**Comments:** Commenters expressed anger that data left the browser pre-submission and questioned why banks would permit this; several noted a full SSN hash table takes roughly two minutes to compute. Many asked which banks were involved (CIT and Northwest Bank named by one commenter) and criticized the article for not disclosing them. A recurring theme was that tag managers let marketing inject pixels without engineering or security review, with suggested fixes including strict CSPs, separate origins for sensitive forms, and uBlock/DNS blocking; others called for legislation, GDPR-style rules, or a modern national ID.
+**Comments:** Commenters ask why the blog post is named “dlp-attack” and whether it targets all discrete-log problems or only elliptic curves. Another commenter requests citations for the rumor, noting the post’s vague “What I’m hearing now” framing.
 
-## 27. [Show HN: AI tools that run in browser via WebGPU with no uploads](https://news.ycombinator.com/item?id=50766754) (↑8, 💬2)
-**Article:** OfflaneAI is a collection of 50 free browser-based tools—18 using neural networks—covering image editing, audio, video, and PDF/text tasks that run locally via WebGPU (with slower fallbacks on Firefox/Safari) so files never leave the device. The site argues local processing removes server costs, accounts, credits, watermarks, and daily limits, and mentions possible future ads for hosting.
+## 27. [A growing number of heists target cargoes of kit for data centres](https://news.ycombinator.com/item?id=50773480) (↑53, 💬8)
+**Article:** Article content was unavailable; the title indicates a report on a growing number of heists targeting cargoes of data-center equipment. The comments focus on the high value and theft risk of such shipments.
 
-**Comments:** With only a few comments, one asked whether the page can be downloaded and opened locally or served offline at sea, since all web pages are technically "open source." Another dismissed "with no uploads" as a "slop core" marketing phrase.
+**Comments:** Commenters say the high value of data-center parts makes theft unsurprising and note that many material thefts are inside jobs. Others discuss organized crime, compromised communications, inequality as a driver of crime, and the difficulty of securing logistics for expensive GPUs.
 
-## 28. [Keeping HTTPS Connections Safe in Chrome](https://news.ycombinator.com/item?id=50756729) (↑490, 💬270)
-**Article:** Google's Chrome Security Team announced that as of March 15, 2027, Chrome will stop trusting CA keys using ECDSA P-256 (secp256r1), showing a full-page interstitial for affected certificate chains, and urged site operators to obtain replacement certificates and adopt hybrid X25519MLKEM768 key agreement. The post frames this as accelerating the post-quantum migration and points to Merkle Tree Certificates for full PQC authentication.
+## 28. [Continuous reinvention: Volumes that fit](https://news.ycombinator.com/item?id=50748389) (↑11, 💬0)
+**Article:** This AWS post by Marc Olson explains how customer demand to shrink EBS volumes led to Amazon EBS Adaptive Volumes. It traces the idea to earlier systems such as per-volume databases, partitioned volumes, placement systems, and Block Express, which together made adaptive volumes possible.
 
-**Comments:** Speculation dominated: many suspect P-256 itself has been weakened by a classical cryptanalysis advance, citing vague statements from Schneier and Mozilla about an "immediate but narrow threat" rather than quantum computing. Others criticized the very short three-month timeline for root/intermediate key deprecation and worried about IoT and legacy systems breaking. A large thread attacked Google for tying PQC to MTCs, arguing PQC works fine in standard X.509 certs and that MTC-only requirements centralize the web PKI and break non-browser TLS clients.
+**Comments:** No comments were present, so there was no discussion or debate to summarize.
 
-## 29. [Show HN: Plastic disk force chain simulator](https://news.ycombinator.com/item?id=50765469) (↑14, 💬3)
-**Article:** A Show HN interactive simulator of plastic disk force chains, where users drag discs, clamp a vise jaw, and remove grains to build arches, with a polarized view illustrating stress-induced photoelastic birefringence in polycarbonate. It supports up to 1,000 discs with adjustable friction, side pressure, and scale.
+## 29. [Show HN: Post-quantum secure boot for the ESP32 and Pico 2](https://news.ycombinator.com/item?id=50772972) (↑76, 💬25)
+**Article:** This Show HN presents microtun-boot, a Rust secure-boot bootloader compatible with MCUboot’s on-flash formats and using experimental FN-DSA-512 post-quantum signatures. It supports ESP32-C3/C5/C6, RP2350 Pico 2 boards, QEMU, update strategies, and anti-rollback policy, but is described as an experimental prototype.
 
-**Comments:** Commenters found it hard to keep discs suspended with the floor removed even at high side force and friction, and described the toy as very satisfying to play with. One suggested it could become a Tetris-style game scored on building longer or stronger chains.
+**Comments:** A major critique is that the Pico 2’s root of trust still uses secp256k1, so compromising that key could bypass the post-quantum bootloader; commenters note ESP32’s RSA-3072 root may fare better. Discussion also covers FN-DSA versus hash-based SLH-DSA, verification time and SRAM use, hardware roots of trust, licensing, and the role of LLMs in development.
 
-## 30. [Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)](https://news.ycombinator.com/item?id=50760520) (↑529, 💬303)
-**Article:** The submitter recounts a $76K Google Cloud (Vertex/Gemini) bill from a runaway job, where a 20-minute AI spend alert fired about 10 hours late and the account was sent to collections despite the delay. (Article content was a Reddit link.)
+## 30. [All-Attention Transformer](https://news.ycombinator.com/item?id=50777717) (↑4, 💬0)
+**Article:** The linked arXiv paper proposes an “all-attention” Transformer that removes the feed-forward layer by augmenting self-attention with persistent memory vectors. The authors report that this architecture preserves language-modeling performance on character- and word-level benchmarks.
 
-**Comments:** The dominant thread was that budget alerts are notifications, not limits, and run on billing data that lags hours, so hard caps plus independent in-app token counters are essential; some noted GCP spend caps reached GA in late October 2026. Commenters shared similar runaway-bill stories at GCP and Bedrock and debated blame, with some saying the customer is responsible for spend and others arguing providers deliberately avoid hard caps because unlimited spend benefits them. A former GCP engineer described the billing pipeline as complex and slow to reconcile, and several commenters criticized the post's LLM-flavored prose as suspicious.
+**Comments:** No comments were present, so there was no discussion or debate to summarize.
 
 ---
-_Generated 2026-12-04 16:05 MDT_
+_Generated 2026-12-05 16:04 MDT_
 
 ---
 
 ## Recent Digests
 
+- [Dec 5](./archives/2026/dec/hn-digest-2026-12-05.md)
 - [Dec 4](./archives/2026/dec/hn-digest-2026-12-04.md)
 - [Dec 3](./archives/2026/dec/hn-digest-2026-12-03.md)
 - [Dec 2](./archives/2026/dec/hn-digest-2026-12-02.md)
 - [Dec 1](./archives/2026/dec/hn-digest-2026-12-01.md)
 - [Nov 30](./archives/2026/nov/hn-digest-2026-11-30.md)
 - [Nov 29](./archives/2026/nov/hn-digest-2026-11-29.md)
-- [Nov 28](./archives/2026/nov/hn-digest-2026-11-28.md)
 
-[Full archive](./archives/) (206 issues)
+[Full archive](./archives/) (207 issues)
 
 _If you want more, explore the [archive folder](./archives/)._
