@@ -1,170 +1,170 @@
-# HN Digest — December 6, 2026
+# HN Digest — December 7, 2026
 
-## 1. [Making open-source models reliable research assistants for mathematicians](https://news.ycombinator.com/item?id=50784883) (↑662, 💬255)
-**Article:** Article text was unavailable; commenters describe it as a Tencent report on open-weight models (Hy4/HyProver) solving 65 of 140 benchmark math problems using Lean and traces. It reportedly includes a 65-year-old geometric tomography result, comparisons under Claude Code/Codex harnesses, GPT judging, and links to solution files.
+## 1. [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://news.ycombinator.com/item?id=50800677) (↑122, 💬9)
+**Article:** CVE-2026-143532 is a Linux kernel TCP flaw, introduced in 4.11, that lets unprivileged users hijack TCP ports used by services listening on 0.0.0.0. It stems from a SO_REUSEPORT conflict-check shortcut and is fixed in 7.4-rc4 and several stable releases; no general mitigation exists besides patching or restrictive port-binding configuration.
 
-**Comments:** The thread argues whether Lean/harness or the LLM deserves credit, with many saying Lean supplies a verification feedback loop while others note most AI proofs are drafted in natural language first. Commenters also debate benchmarkmaxxing, the “65 problems” framing, Chinese labs’ openness, and whether brute force or guided search explains the results.
+**Comments:** Commenters shared the author’s technical writeup, joked about old kernels being safe, and speculated whether the long-lived bug was an honest mistake or sabotage. Others discussed whether making services also listen on IPv6, placing dummy IPv6 services, or disabling IPv6 could mitigate the issue, with disagreement over IPv6’s practicality and security.
 
-## 2. [Cracking the cryptogram in a Zürich law firm's window](https://news.ycombinator.com/item?id=50785014) (↑333, 💬58)
-**Article:** The author spots a symbol cryptogram in a Zürich law firm’s window, assumes left-to-right reading from inside, manually transcribes the panels, and uses simulated annealing with quadgram scoring plus Claude guidance to crack it. The post covers cipher structure, transcription, decryption tooling, and the revealed artwork/artist context.
+## 2. [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828) (↑409, 💬58)
+**Article:** The author describes being inspired by an HN comment six years ago to take an Open University mathematics module while working full-time, which led to completing a Master’s in Mathematics with Distinction. The post summarizes the experience and gives a high-level overview of the topics studied.
 
-**Comments:** Some commenters are impressed that ChatGPT/Gemini can solve such puzzles quickly, while others mourn how AI reduces the perceived value of human puzzle-solving and writeups. Replies note the author asked Claude for techniques rather than a solution, transcribed by hand, and that the interactive presentation and shared transcripts remain interesting.
+**Comments:** Commenters offered congratulations and shared similar stories about mid-career study, OU courses, exams, prerequisites, fees, and learning for its own sake. Several discussed how formal math study changed their thinking or inspired them to pursue further study, with side debates about exam stamina, math versus languages, and whether to start now rather than wait.
 
-## 3. [How fast can you break an elliptic curve?](https://news.ycombinator.com/item?id=50785772) (↑172, 💬50)
-**Article:** ecdlp.live is a leaderboard/site tracking daily ECDLP “speedruns” across toy prime and pairing-friendly curves up to production canaries like Ed25519, secp256k1, P-256, BN254, and BLS12-381. It lists estimated Pollard rho/exTNFS work and RFC 9380 suite references for each curve.
+## 3. [Cohere Transcribe 2: Open-Weight Speech Recognition](https://news.ycombinator.com/item?id=50799662) (↑133, 💬47)
+**Article:** Cohere released Transcribe 2 and Transcribe 2 Nano, open-weight speech recognition models under Apache 2.0, claiming leading accuracy among open models plus word-level timestamps, language detection, and deployment flexibility. Cohere reports strong benchmark results across English and multilingual datasets and highlights improved throughput.
 
-**Comments:** Commenters question what the site demonstrates and debate security margins, cost estimates for breaking keys like Satoshi’s DSA-1024, and whether attacks would require ASICs or algorithmic breakthroughs. Many comments focus on typography/kerning and tooling jokes, with some serious discussion of POC value and illegal market manipulation.
+**Comments:** Some users praised the models’ real-world dictation accuracy and shared local benchmarks against Parakeet, Fluid Speech, and Whisper. Others warned that ASR benchmarks can be misleading, reporting hallucination and poor domain performance in practice, while commenters also discussed alternatives like Qwen3-ASR, diarization, TTS, and implications for human interpreters.
 
-## 4. [Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI](https://news.ycombinator.com/item?id=50787332) (↑180, 💬83)
-**Article:** The New Republic/CBS report says Commerce Secretary Howard Lutnick and senior officials interfered in internal Nvidia chip-export probes, prompting investigators to send leads to the FBI. It details Megaspeed, Jensen Huang’s affair and testimony, Trump/Vance calls, Nvidia counsel contacts, and denials.
+## 4. [They are vibecoding in the field](https://news.ycombinator.com/item?id=50797510) (↑324, 💬197)
+**Article:** The post observes reef conservationists and other field workers using AI agents to build custom software despite limited resources and coding experience, with examples like coral-health tagging, fundraising sites, and integrating published models. It argues that users may increasingly build “good enough” tools themselves, making direct user contact and well-designed APIs/system-of-record positions more important.
 
-**Comments:** Commenters debate whether export controls on China are wise, whether Nvidia broke laws and escaped accountability, and whether Lutnick acted from corruption, laissez-faire ideology, or intelligence-community pressure. There is broad skepticism of official denials and discussion of political capture, strategic chip policy, and prosecution odds.
+**Comments:** Many commenters shared positive examples, including internal tools, a Navy/Corps of Engineers turtle-reporting app, niche software, and pent-up creativity among non-programmers. Others cautioned about data persistence, security, maintenance, and overconfidence, while debating the term “vibecoding,” whether AI replaces developers, and the risks of disposable or fragmented tools.
 
-## 5. [I Randomly Started Caring About Coconut Water](https://news.ycombinator.com/item?id=50716851) (↑206, 💬131)
-**Article:** The author discovers unpasteurized “pink” coconut water, explains why pasteurization and storage affect flavor, and describes ranking 40+ coconut waters in a vibe-coded review database. Harmless Harvest, Nana’s Farms, and Kirkland top the list, with unpasteurized options generally scoring higher.
+## 5. [21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets](https://news.ycombinator.com/item?id=50800830) (↑23, 💬6)
+**Article:** CVE-2026-139281 is a critical Linux kernel IPv6 connection-tracking flaw in fragment reassembly where a wrapped offset can make conntrack record a different transport tuple than the kernel delivers. This can bypass stateful iptables/nftables rules; it affected kernels from 2.6.15 through 7.3.x and has patched versions listed, with no public PoC reported.
 
-**Comments:** Commenters share fresh-coconut experiences and recommend buying whole coconuts from Asian or Indian groceries, while debating pasteurization, HPP, nutrition, price, and brand quality. Tangents include nostalgia for discontinued drinks, orange-juice processing, alt text, and over-explained AI-generated website copy.
+**Comments:** Commenters noted earlier HN coverage, joked that ISPs will use the bug as an excuse not to adopt IPv6, and offered a TLDR explaining how conntrack can misidentify packets. One defended IPv6 as useful and simple in practice, while another remarked that even large networking CVEs were getting little attention.
 
-## 6. [Show HN: German Enigma Machine Walkthrough](https://news.ycombinator.com/item?id=50788058) (↑5, 💬0)
-**Article:** This walkthrough explains the German Enigma machine from basic electrical components up to the full rotor, reflector, and pawl mechanism. It uses interactive diagrams to show how substitution, rotating rotors, reflectors, and stepping produce the cipher and why properties like no letter encrypting to itself mattered to codebreakers.
+## 6. [OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o](https://news.ycombinator.com/item?id=50779738) (↑34, 💬6)
+**Article:** OpenRouter reportedly offers endpoints labeled as older GPT-4 and GPT-3.5 models, but requests are routed to newer models such as GPT-4.1 mini or GPT-4o. The story raises questions about provider transparency and whether users can trust that an API endpoint serves the model it claims.
+
+**Comments:** Commenters see possible research value in hosting old LLMs for benchmarking and cheap chatbot use, but many question OpenRouter’s trustworthiness after this and a related canary-token report. Some users tried old models and got errors or failed to reproduce expected hallucinations; others note Azure may still host some retired models and that Llama 405B would be expensive.
+
+## 7. [Xbox CLI](https://news.ycombinator.com/item?id=50744488) (↑115, 💬48)
+**Article:** Microsoft’s Xbox CLI is a technical-preview command-line tool for Partner Center games, playtests, Xbox services configuration, and PlayFab titles. Its documentation covers installation, authentication, commands, telemetry, audit logging, and use by AI agents, while warning that commands and output may change before version 1.0.
+
+**Comments:** Commenters debate whether the project is officially Microsoft-backed and note that practical access still requires the Xbox developer program and likely NDAs, making it more relevant to game developers than end users. Others discuss CLI/MCP tools as safer interfaces for LLM agents, criticize AI-sounding docs and telemetry, and joke about agents playing games.
+
+## 8. [Disruption with GitHub Actions](https://news.ycombinator.com/item?id=50799396) (↑70, 💬36)
+**Article:** GitHub reported a disruption affecting GitHub Actions and GitHub Pages, with workflow queueing and runs failing or delayed. The incident was investigated, mitigated, and resolved, though users were warned of backlog delays and GitHub said a root-cause analysis would follow.
+
+**Comments:** Commenters complain about frequent GitHub Actions outages and describe migrating teams to GitLab, self-hosted Forgejo, or Linear. The thread debates whether growth and AI-driven usage overloaded GitHub or whether Microsoft-era architecture and reliability practices are to blame, with some urging cost tracking and others defending self-hosting tradeoffs.
+
+## 9. [Critical Vulnerability Chain in TeamViewer Clients](https://news.ycombinator.com/item?id=50793983) (↑494, 💬133)
+**Article:** TeamViewer disclosed a critical vulnerability chain, CVE-2026-125690, with a CVSS score of 10.0 that could allow network-based code execution. Fixed client versions are available, TeamViewer says there is no indication of exploitation, and it has added a server-side restriction so unpatched devices only accept previously known connections.
+
+**Comments:** Commenters urge immediate updates and discuss switching to browser-based tools, alternatives, or client-only remote-support designs. Debate centers on TeamViewer’s security history, scam abuse, legacy unpatched systems, and whether the disclosure and server-side mitigation are responsible; some also note the stock price showed little reaction.
+
+## 10. [Small acts of kindness matter more than you think (2023)](https://news.ycombinator.com/item?id=50797321) (↑190, 💬126)
+**Article:** Vox’s article explains research on the “liking gap” and negativity bias, arguing that people underestimate how much others appreciate small gestures like check-in texts, compliments, and thank-you notes. It says recipients focus on the warmth of the act rather than its value, and that fear of awkwardness or obligation discourages people from reaching out.
+
+**Comments:** Commenters share personal stories of small kindnesses and reflect on workplace and community effects. A major debate arises over anonymously paying other diners’ bills, with some calling it uplifting and others finding it awkward, consent-violating, or better directed toward people in need; paywall complaints and reciprocity/scam concerns also appear.
+
+## 11. [GitHub needs collective moderation primitives](https://news.ycombinator.com/item?id=50797440) (↑153, 💬76)
+**Article:** The post argues GitHub’s moderation tools are scoped to individual accounts and organizations, making it hard for maintainers to collectively handle AI-generated or low-effort contribution spam. It proposes federated or collective moderation via shared blocklists that users and organizations could subscribe to and apply en masse, while warning that such lists risk excluding newcomers and ossifying into overly broad bans.
+
+**Comments:** Commenters debate whether the PRs are malicious spam or well-intentioned users accepting LLM offers to upstream fixes, with many reporting maintainer burden from drive-by agent PRs. Suggested responses include rate limits, allowlists, vouch systems, more agent-based triage, and leaving GitHub, but others warn shared blocklists could unfairly punish newcomers and would require codified standards.
+
+## 12. [Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies](https://news.ycombinator.com/item?id=50797112) (↑136, 💬84)
+**Article:** This arXiv paper reverse-engineers the backhaul infrastructure of 17 residential proxy providers, identifying about 3,900 backhaul IPs and showing that exits appeared at roughly 80% of institutions on a large research network. It also finds many “user-installed” exits may not involve knowing users, as some came bundled with third-party software or spread through synchronized browser profiles.
+
+**Comments:** Commenters focus on abuse cases such as scraping, credential stuffing, DDoS-like traffic, and difficulty blocking residential IPs without harming legitimate users. Some defend scraping and privacy use cases or blame aggressive anti-bot measures, while others describe the providers as botnets with a legitimacy mask and call for app-store scrutiny, detection at backhaul/C2 points, or stronger legal consequences.
+
+## 13. [P-256, Workhorse Elliptic Curve, Dies at 29](https://news.ycombinator.com/item?id=50794739) (↑260, 💬99)
+**Article:** This is a satirical obituary for P-256, framing the elliptic curve’s “death” after a reported loss of security margin and NSA-driven migration warnings. It recounts its history, NIST/NSA origins, SafeCurves criticisms, widespread use in TLS/passkeys/software updates, and succession by Ed25519 and then P-384, ending with advice to rotate keys.
+
+**Comments:** Commenters discuss which SafeCurves criticisms still matter, arguing most are implementation or historical concerns rather than evidence of a practical break. Others trade rumors about reduced effective security and post-quantum timelines, praise the humor and AI disclosure, and debate whether the reported weakness is real, a precaution, or overhyped.
+
+## 14. [A Better UTF-8 Automaton](https://news.ycombinator.com/item?id=50783437) (↑51, 💬8)
+**Article:** The post presents a UTF-8 validation DFA optimized as a shift-DFA, with a SYNC state for parallel validation, easy error recovery, and lookup constants generated by a SAT solver. It includes compact C code and claims strong scalar performance relative to a minimal validator, though it remains slower than SIMD-based implementations.
+
+**Comments:** Commenters praise the Z3-generated constants and ask how the automaton differs from Björn Höhrmann’s DFA. The author clarifies that this design keeps partial-codepoint states separate for better error recovery and adds a sync state for fast parallel evaluation, making it distinct and faster despite some surface similarity.
+
+## 15. [Lawmakers Probe Data Security at ID Verification Firms](https://news.ycombinator.com/item?id=50796259) (↑146, 💬54)
+**Article:** Krebs reports that bipartisan lawmakers are probing ID verification firms after the IDScan.net breach exposed scans of more than 153 million driver’s licenses. The article highlights retention defaults, tiered deletion options, and a study finding many kiosk vendors publish little or no image-retention information, with age-verification laws often mandating scans but not deletion.
+
+**Comments:** Commenters express frustration with forced KYC and repeated leaks, calling for liability, penalties, credit freezes, and data minimization. Some argue for government-run identity verification or privacy-preserving proofs, while others debate whether government systems would be safer and whether political or regulatory change is realistic.
+
+## 16. [Converge (YC S23) is hiring a product engineer (NYC)](https://news.ycombinator.com/item?id=50797518) (↑1, 💬0)
+**Article:** Converge, a YC-backed agentic ad-buying platform, is hiring a product engineer in NYC to own product outcomes and build full-stack features and production agents. The role uses React, Python, Postgres, and Clickhouse and pays $180K–$240K plus 0.2%–0.5% equity at a 13-person in-person team.
+
+**Comments:** No comments were posted, so there is no thread discussion to summarize.
+
+## 17. [Ask HN: Is Learning a Waste of Time?](https://news.ycombinator.com/item?id=50797973) (↑132, 💬146)
+**Article:** The author spent about three years and 3,100 hours building a time tracker, then had someone on Reddit claim and produce a broken AI “clone” in 25 minutes. The post asks whether learning software skills is worthwhile as AI improves and what to focus on for a future career.
+
+**Comments:** Commenters broadly defend learning, arguing that taste, debugging experience, systems knowledge, and problem-solving remain valuable even if coding becomes more automated. Some say coding is becoming commoditized and advise focusing on product, domain expertise, customers, marketing, and managing AI. Others discuss ego, AI’s limits, marketability, and broader social consequences.
+
+## 18. [Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)](https://news.ycombinator.com/item?id=50774390) (↑31, 💬4)
+**Article:** GVX runs unmodified Linux containers and ELF64 binaries inside one unprivileged process on macOS, Windows, Linux, and Android using a gVisor-derived Go kernel. It avoids a persistent VM, kernel driver, or daemon, offers a CLI and Go SDK, and targets uses such as Docker-in-Docker, k3s, CI without a hypervisor, Android toolchains, and GPU-accelerated browsers.
+
+**Comments:** One commenter likes reusing gVisor’s Linux syscall layer but distrusts the young project because of its large codebase and frequent releases. Others ask about security compared with microVMs, with a brief reply that it is probably safer than not sandboxing at all.
+
+## 19. [No Internet, No Problem: LoRa for an Off-Grid Alpine Hut](https://news.ycombinator.com/item?id=50793627) (↑460, 💬160)
+**Article:** The author built a LoRa link from an off-grid Alpine hut to his parents’ house about 3 km away to send temperature, solar, and battery data to an MQTT dashboard. The setup uses EBYTE E32 868 MHz modules and ESP32-C3 boards, with initial ping tests working reliably indoors near windows along the line of sight.
+
+**Comments:** Commenters are largely enthusiastic and discuss LoRaWAN, TTN, Meshtastic, antenna placement, line-of-sight/Fresnel effects, and LoRa’s very low data rates. Some suggest alternatives such as directional Wi-Fi, Starlink direct-to-cell, or satellite LoRa, while others note LoRa’s narrow use cases and practical hardware issues like OLED lifespan.
+
+## 20. [Tesla and SpaceX end talks over merger](https://news.ycombinator.com/item?id=50794287) (↑279, 💬436)
+**Article:** AP and WSJ report that Tesla and SpaceX have ended talks over a potential merger. The supplied article content is mainly links, with no further terms or reasons included.
+
+**Comments:** Commenters are skeptical, framing the proposed merger as financial engineering to prop up Tesla or fold it into the stronger SpaceX, and cite valuation, governance, China exposure, ITAR, regulation, and shareholder premium as obstacles. Some expect talks to resume if Tesla’s stock falls, while others question whether the merger made business sense at all.
+
+## 21. [Materia-UI: A Final Fantasy VII UI component library](https://news.ycombinator.com/item?id=50795676) (↑667, 💬134)
+**Article:** Materia-UI is a React component library styled after the Final Fantasy VII menu interface, including themed components, sound effects, and nostalgic visual details. It is presented as a reusable UI kit rather than a full application.
+
+**Comments:** Commenters largely praised the nostalgia, hover sounds, and CRT-like glow, while filing bugs about pixel-grid consistency, misaligned charts in Firefox, calendar width changes, font mismatches, and a reversed SFX toggle. Some debated whether the FFVII UI was actually good, and others compared game-inspired interfaces to LCARS, Evangelion, and StarCraft.
+
+## 22. [Bento: Take Software Apart](https://news.ycombinator.com/item?id=50796407) (↑141, 💬57)
+**Article:** Bento is a free, MIT-licensed Mac app and browser tool for “taking software apart”: users can ask questions and get runnable lessons or paste a public GitHub repo to get a visual blueprint and plain-language explanations. It claims to use the user’s existing AI subscription with no API key or account, and the browser version works without AI for ready-made lessons and repo maps.
+
+**Comments:** The creator clarified that the browser repo analysis is rule-based, not AI, and acknowledged misclassification bugs; users reported hallucinated or wrong results, including badly mislabeling the Nim compiler repo. Debate centered on whether the tool teaches real understanding, whether it adds value over raw prompts/agents, setup friction with local models, and the “Bento” name and AI-flavored marketing language.
+
+## 23. [So all software is free as in money now?](https://news.ycombinator.com/item?id=50792816) (↑412, 💬343)
+**Article:** The essay reflects on Adobe’s history, Creative Cloud resentment, and the arrival of AI-generated “free” clones, arguing that software moats were often really about trust, goodwill, and professional support. It suggests AI may reduce software creation costs, but maintenance, support, and trust remain valuable.
+
+**Comments:** Commenters debated what constitutes a real moat—difficulty, distribution, service, trust, or marketing—and many agreed Adobe has damaged its own goodwill through subscriptions and dark patterns. Others were skeptical that vibe-coded clones can reach professional parity, citing Photocraft’s feature-parity regression and broken basics, while noting open-source clones like GNU Octave failed to displace Matlab.
+
+## 24. [Show HN: Meta – Multi-repo workspaces and parallel Git worktree sets in Rust](https://news.ycombinator.com/item?id=50746858) (↑8, 💬0)
+**Article:** Meta is a Rust-based GitHub project for managing multi-repo workspaces and parallel Git worktree sets, aiming to make independent repositories feel like a monorepo without monorepo downsides. It supports cloning workspaces, running commands across repos, filtering by tags, plugins, and AI-agent integration via MCP and Claude Code skills.
 
 **Comments:** No comments were provided.
 
-## 7. [LLM UI Smells and How to Avoid Them](https://news.ycombinator.com/item?id=50783703) (↑526, 💬242)
-**Article:** The gist argues that LLM-generated interfaces often contain “UI smells” analogous to unmotivated camera moves in film, including monospace eyebrows, context leakage, pulsing badges, purple gradients, nested cards, emoji over-decoration, and marketing-style copy. It attributes these patterns to statistical convergence, RLHF rewarding flashiness, and prompt context leaking into user-facing text, then proposes restrained, function-driven design rules.
+## 25. [Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)](https://news.ycombinator.com/item?id=50792971) (↑285, 💬59)
+**Article:** wasmdroid is a demo that runs Android 17 in a browser tab on Linux, compiled to WebAssembly via the unkernel project. It requires a large download, has free daily usage limits, and depends on GPU/browser support.
 
-**Comments:** Commenters largely agree with the taxonomy but debate whether AI is solely responsible, noting similar trends predate LLMs and that many users like badges and decoration. Several criticize the article’s lack of images and jargon, while others report using the gist as an audit checklist, emphasize taste and dogfooding, and suggest anchoring prompts to specific aesthetics or component frameworks. A recurring side debate concerns whether the article itself appears AI-generated and whether visual flourish can ever be justified beyond pure function.
+**Comments:** Commenters were excited by the novelty and archival potential, but reported failures on some devices and GPUs, including Pixel 10 Pro XL, Apple M1 freezes, and an RTX 5080 setup in Edge. Discussion also covered the 1.2GB download, requests for older Android versions and persistent installed apps, and browser torrent/WebTorrent/IPFS alternatives; the creator said hosting was upgraded after the traffic spike.
 
-## 8. [Quantization Everywhere with Rotated Fourier Surrogate](https://news.ycombinator.com/item?id=50736518) (↑18, 💬0)
-**Article:** This arXiv paper introduces Rotated Fourier Surrogate, a gradient estimator for quantization that extends the Straight-Through Estimator by reflecting the structure of the quantization operator rather than replacing its derivative with identity. The authors provide theoretical guarantees and evaluate RFS across integer/floating-point, weight/activation, and QAT/QAD/PTQ settings on LLMs, diffusion models, vision transformers, CNNs, and other applications, reporting consistent gains over strong baselines.
+## 26. [NSF – Accelerated Bachelor's to PhD (AccelPhD)](https://news.ycombinator.com/item?id=50780292) (↑59, 💬103)
+**Article:** The NSF solicitation funds pilot programs that let students earn STEM bachelor’s and PhD degrees in six years, with stipends, tuition support, and professional development. It anticipates up to 10 projects per fiscal year, each capped at $6 million over seven years.
 
-**Comments:** No comments were provided.
+**Comments:** Commenters debate whether six years is enough to develop research skills, with some citing shorter European PhD timelines as evidence it can work and others warning it will produce weaker or devalued PhDs. Broader discussion covers industry research careers, credential inflation, institutional gatekeeping, and whether PhD training needs reform.
 
-## 9. [Mt. Gox still hasn't finished paying creditors, 12 years on](https://news.ycombinator.com/item?id=50784058) (↑202, 💬125)
-**Article:** Mt. Gox’s trustee has extended the repayment deadline a fourth time, to 31 October 2027, more than 13 years after withdrawals froze. About three quarters of the estate’s bitcoin was paid out within a year of repayments beginning in 2024, but roughly 34,387 BTC remains with a long tail of creditors who have not completed account registration or identity checks.
+## 27. [ASCII Validation from 2.5 to 114 GB/s with SIMD](https://news.ycombinator.com/item?id=50772399) (↑58, 💬4)
+**Article:** The author describes optimizing ASCII validation in Dart from a scalar loop to SWAR and SIMD, reaching up to 114 GB/s through branch removal, wider loads, loop unrolling, and eliminating bounds and interrupt checks. The post presents each step as a transferable performance technique and notes ASCII validation is the fast path in UTF-8 decoding.
 
-**Comments:** Creditors share anecdotes of small early purchases turning into large payouts because the collapse forced them to hold, prompting debate over whether the lesson is patience, luck, or avoiding sketchy exchanges. Commenters also discuss selling claims to Fortress, the slow legal process compared with FTX, the founder’s penalties, and criticism that the article reads like AI-generated slop.
+**Comments:** The small thread is mostly skeptical: one commenter says SIMD is underutilized and cites SQLite bytecode vectorization, while another says the optimization is trivial without SIMD and reflects learning an immature language/runtime. A hostile reply follows, with little substantive consensus.
 
-## 10. [Using Kindle Paperwhite first gen (5th gen) in 2026](https://news.ycombinator.com/item?id=50785178) (↑70, 💬50)
-**Article:** The author describes buying a used first-generation Kindle Paperwhite for $20 and jailbreaking it by downgrading firmware, installing a jailbreak, upgrading, and applying a hotfix. The post explains KUAL, KOReader, and kterm, how to install homebrew manually, and caveats such as Amazon account lockout and battery/UI tradeoffs.
+## 28. [Little Snitch 7 is available](https://news.ycombinator.com/item?id=50797207) (↑203, 💬113)
+**Article:** Little Snitch 7 adds a redesigned Control Center, live logging, blocklist support, DNS encryption with fallback, rule insights, and an AI-powered Research Assistant that explains connection alerts. It remains a paid macOS application firewall and network monitor, with a paid upgrade for existing license holders.
 
-**Comments:** Some commenters see little practical value in jailbreaking, preferring the stock UI with Calibre, while others praise KOReader, custom lock screens, SSH, and the longevity of old Kindles. Recurring concerns include KOReader’s battery drain, the loss of physical page buttons on newer models, confusing or bricking-prone instructions, and Amazon’s ecosystem lock-in.
+**Comments:** Many users praise Little Snitch’s polish, granularity, and Research Assistant, but debate whether it is worth the upgrade price versus free alternatives like LuLu and OpenSnitch. Others raise concerns about shared daemons and runtimes bypassing per-app rules, and about Research Assistant sending connection details to an external AI provider.
 
-## 11. [Learnings from running an LLM honeypot network](https://news.ycombinator.com/item?id=50787125) (↑28, 💬6)
-**Article:** The article describes a four-week LLM honeypot network of exposed LiteLLM, Ollama, and vLLM servers that received 426,832 requests from 11,312 addresses. Most traffic was inventory/reconnaissance, secrets scanning, and exploits aimed at unrelated software; few requests actually used the model, and some targeted Ollama management routes for file reads or possible model swapping.
+## 29. [Security Incident Follow-Up](https://news.ycombinator.com/item?id=50798961) (↑22, 💬5)
+**Article:** Hex’s follow-up says the hex.pm exploit came from a security researcher’s AI agent intended to test a local copy but run against the real service. Logs matched 69 exploit requests; commands printed configuration and partial secrets and wrote a test page, but showed no database queries or bulk user-data reads, though password and 2FA resets are still advised.
 
-**Comments:** Commenters find the results unsurprising, comparing exposed LLM ports to SSH honeypots that immediately attract automated scans and miners. Several criticize the article’s writing as heavily LLM-generated and verbose, while one summarizes the core finding as scanners probing these services for exploits or free compute.
+**Comments:** Commenters clarify that the Erlang `binary_to_term` issue is more like prototype pollution in Elixir, where forged structs can trigger protocol dispatch and MFArgs-based code execution. They discuss validating deserialized data and longer-term fixes such as removing MFArgs.
 
-## 12. [How Hot Are Mitochondria?](https://news.ycombinator.com/item?id=50716565) (↑255, 💬104)
-**Article:** The article examines the “hot mitochondria” paradox: a 2018 measurement found mitochondria at about 50°C versus 38°C in the cell, but heat-transfer estimates make such a difference seem physically impossible. It explores competing definitions of temperature, non-equilibrium thermodynamics, and mitochondria’s extremely high power density relative to their size.
+## 30. [The Flattening of Culture Enters the A.I. Era](https://news.ycombinator.com/item?id=50795092) (↑146, 💬116)
+**Article:** Kyle Chayka revisits his “AirSpace” concept to argue that internet platforms and now AI are flattening global culture into generic aesthetics and shared taste patterns. He traces homogenized cafés, influencer spaces, and trend cycles, suggesting digital systems increasingly shape physical and cultural life.
 
-**Comments:** Commenters push back on the Sun power-density comparison, noting the Sun’s volumetric power output is low and comparable to compost, while others discuss non-equilibrium temperature definitions and fluorescence or blackbody measurement issues. The thread also shares medical anecdotes and book recommendations and broadly praises the piece as an engaging explanation of open scientific questions.
-
-## 13. [Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan](https://news.ycombinator.com/item?id=50786310) (↑27, 💬36)
-**Article:** Article content was unavailable; the title indicates a research team in Akita, Japan, designed a robotic dog intended to scare off bears.
-
-**Comments:** Commenters are skeptical the robot dog will work long-term because bears are intelligent and likely to habituate to a non-threatening stimulus. Many suggest alternatives such as real dogs, pepper-ball guns, larger robotic animals, or humorously Mechagodzilla, while others question the robot-dog form factor and flag risks near bear cubs.
-
-## 14. [OpenSSH adds support for composite ML-DSA 87 / ECDSA p384](https://news.ycombinator.com/item?id=50781297) (↑393, 💬143)
-**Article:** The OpenSSH commit adds support for composite ML-DSA-87/ECDSA P-384 signatures as “ssh-mldsa87-p384” and a corresponding certificate type, based on an IETF draft. The feature is not enabled by default and touches key handling, configuration, paths, and related OpenSSH components.
-
-**Comments:** Commenters welcome the post-quantum composite support but debate trust in NIST/NSA-derived cryptography, citing SIMON/SPECK and Dual_EC_DRBG, while noting the hybrid design reduces risk. Much of the thread focuses on practical migration challenges: static authorized_keys, non-upgradable YubiKeys/HSMs, automation, and distribution lag in Debian/Ubuntu.
-
-## 15. [OpenAI trails internal targets in year-end push to increase revenue](https://news.ycombinator.com/item?id=50759372) (↑15, 💬7)
-**Article:** The linked article reports that OpenAI is trailing internal revenue targets during a year-end push; a related item says OpenAI’s CFO’s “$3B ad run rate” was annualized from a single day.
-
-**Comments:** The small comment thread largely ignores the revenue-target story and instead compares model quality, pricing, and vendor trust—e.g., Opus 5.5 versus Sol 6.2, Gemini account-ban fears, and alternatives like Grok, Qwen, or Neon. There is little discussion of OpenAI’s internal targets or the CFO’s ad-run-rate claim.
-
-## 16. [Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES](https://news.ycombinator.com/item?id=50785408) (↑1, 💬0)
-**Article:** Artie, a YC S23 real-time data replication and managed Kafka company, is hiring for five roles, including a Senior Software Engineer and several sales/customer-facing positions in San Francisco. The page promotes its CDC, managed Kafka, MCP, and AI-tool integrations.
-
-**Comments:** No comments were posted.
-
-## 17. [Snakes can cartwheel, hilarious new slow-motion footage shows](https://news.ycombinator.com/item?id=50722008) (↑472, 💬81)
-**Article:** Researchers at Toho University filmed dwarf reed snakes cartwheeling at up to 3.7 m/s—about four times faster than their fastest slither—while keeping their heads remarkably stable. The snakes alternate rolling each side of their bodies along the ground, a coordinated escape maneuver rather than a true rotating cartwheel.
-
-**Comments:** Commenters joke about Australian hoop-snake and drop-bear folklore, debate whether “cartwheel” is the right term versus galloping, rolling, or whipping, and mix amusement with fear at the speed. Some compare the motion to sidewinding or parkour, ask whether robots could mimic it, and note that the behavior appears to be for escape rather than attack.
-
-## 18. [Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB](https://news.ycombinator.com/item?id=50785139) (↑49, 💬10)
-**Article:** Cactus Compute released Mirage, a 51.3M-parameter vision model that fits in about 22 MB with 2-bit quantization and runs locally on phones, wearables, and browsers. It combines scene description, object detection, OCR, segmentation, spatial relations, reasoning traces, and structured decisions/forms in a single JSON-producing model, running in 74 ms on a Galaxy S26 NPU.
-
-**Comments:** Commenters report inefficient model-weight redownloads in the browser demo and question generalization, saying Cactus models seem unreliable outside narrow use cases. Others ask about x86 performance, suggest blur detection for better OCR capture, and propose use cases like music-score staff detection; one jokes that the model labeled their cat “baby.”
-
-## 19. [Mid-conversation system instructions in the Gemini API](https://news.ycombinator.com/item?id=50785466) (↑70, 💬24)
-**Article:** Google’s Gemini API now supports mid-conversation system instructions and tool updates through the Interactions API in preview, using `system_input` steps that preserve the prompt cache. The new instructions carry system-level authority, can add or remove function tools, and appear in ordered traces for auditing and debugging.
-
-**Comments:** Commenters raise concerns about ad injection or hidden instruction changes, while others discuss useful cases like deferred tool loading, authentication-gated tools, and avoiding cache invalidation. Several note that Anthropic’s Claude API already offers similar mid-conversation system messages, and the thread debates how system-prompt authority works and whether instruction hierarchies could help with prompt injection.
-
-## 20. [MAI Transcribe 2.5: The new frontier of speech recognition](https://news.ycombinator.com/item?id=50780836) (↑398, 💬121)
-**Article:** Microsoft released MAI Transcribe 2.5, claiming improvements in speed, transcription accuracy, and diarization, plus support for 10,000 keywords and 65 languages at $0.10 per hour of audio. Microsoft says it can process an hour of audio in under six seconds and outperforms MAI Transcribe 2 across every dimension.
-
-**Comments:** Users praise its speed, price, keyword biasing, and handling of Japanese/English code-switching, with some saying it beats Teams transcription and other tested models. Others question closed weights, promo versus regular Azure pricing, benchmark methodology for non-native speakers and dialects, missing comparisons to Parakeet and Deepgram, and whether on-prem or open-weight alternatives are preferable; some also suspect astroturfing among the positive comments.
-
-## 21. [Making It Easier to Build and Ship Games on Xbox](https://news.ycombinator.com/item?id=50737051) (↑122, 💬50)
-**Article:** Xbox announced developer-focused updates aimed at making games easier to build and ship, including removing upfront concept approval, allowing retail consoles to act as devkits for ID@Xbox members, and adding FSR upscaling and faster shader compilation. It also introduced PlayFab Foundation Mode, a new CLI, expanded Playtest tools, and policy changes to prevent duplicate Achievements.
-
-**Comments:** Commenters focused on the removal of concept approval and retail-console devkits, though some noted access still requires ID@Xbox enrollment, a business entity, and an NDA. Others debated whether this helps indies given Xbox’s market position and Game Pass economics, and worried that lower barriers could flood the store with AI-generated “slop.” Several also discussed prior limited dev modes, Series S parity constraints, and Microsoft’s use of Mesa-based shader tooling.
-
-## 22. [NSA weighing restrictions on AI-powered cryptography work](https://news.ycombinator.com/item?id=50787397) (↑37, 💬32)
-**Article:** The article content was unavailable, but the title indicates the NSA is considering restrictions on AI-powered cryptography work.
-
-**Comments:** The thread was largely skeptical and critical, arguing the NSA lacks authority, that restrictions would be unconstitutional or self-defeating, and that adversaries would continue the research regardless. Some speculated the NSA may know of classical cryptanalytic weaknesses or fear AI-driven breakthroughs, while others raised concerns about export-control precedent, leak-like “oracle” behavior, and whether frontier labs would challenge the policy.
-
-## 23. [Local models are good enough now](https://news.ycombinator.com/item?id=50783316) (↑450, 💬378)
-**Article:** The post argues that local models are now “good enough,” with discussion centering on Qwen3.8-27B as a notable open-weight model.
-
-**Comments:** Some users agreed that models like Qwen3.8-27B and Qwen4-35B-A3B are useful for many coding and general tasks, with benchmark comparisons placing smaller local models near older frontier systems. Others warned that the author’s experience is atypical, that local models still trail frontier models, and that hardware costs, quantization, electricity, and setup friction make cloud subscriptions more economical for many. Privacy, offline use, and control were cited as the strongest reasons to run locally.
-
-## 24. [Minisign 2 Is Here](https://news.ycombinator.com/item?id=50781605) (↑198, 💬21)
-**Article:** Minisign 2 has been released with support for SLH-DSA, a conservative hash-based post-quantum signature scheme, while preserving Minisign’s small public keys and simple formats. The author says SLH-DSA is slower and has larger signatures than Ed25519 but is a stable, well-understood choice for long-lived software signing. The release was prompted in part by recent urgency around post-quantum migration, despite interest in less standardized options like FAEST.
-
-**Comments:** Commenters broadly praised the choice of SLH-DSA as a safe, simple post-quantum option and noted that 32-byte public keys preserve Minisign’s usability. They discussed the tradeoff of roughly 10 KB signatures, the lack of native Git/GitHub support for Minisign, and concerns about hardware-backed key storage and TPM/YubiKey support. Some also expressed interest in FAEST and frustration with the Authenticode certificate ecosystem.
-
-## 25. [Gaia unveils two-billion-star map of our galaxy and beyond](https://news.ycombinator.com/item?id=50780204) (↑321, 💬114)
-**Article:** ESA’s Gaia mission released Data Release 4, a map based on 66 months of observations covering 2.8 billion stars and other objects, with over 1.5 trillion observations and more than 400 TB of new data. The release includes 23 newly found dormant black holes, including the closest known to Earth and the most massive dormant one, plus thousands of exoplanet candidates.
-
-**Comments:** Commenters were enthusiastic, sharing ways to render or query the data and discussing the closest black hole, interstellar travel, and the high prevalence of exoplanets. The thread also debated the Drake equation and Fermi paradox, clarified that the galaxy images are visualizations rather than photographs, and discussed the practical challenges of downloading or working with the full dataset.
-
-## 26. [Intel confirms Hyper-Threading flaw in several CPUs](https://news.ycombinator.com/item?id=50781892) (↑285, 💬136)
-**Article:** Intel documented a Hyper-Threading erratum affecting Alder Lake, Raptor Lake, Meteor Lake, and select Core Ultra 200U processors, where one logical thread can delay another sharing the same physical core under certain long-latency conditions. Intel lists the issue as “No Fix” for silicon but says BIOS or firmware mitigations may be possible through OEMs. Intel has not disclosed the triggering instructions, frequency, or real-world performance impact.
-
-**Comments:** Commenters debate whether the behavior is just normal SMT resource contention or a more serious scheduling/security issue, with some raising side-channel concerns. Others criticize the “unfixable” framing, Intel’s reliability record, and the use of an AI-generated summary instead of Intel’s errata. Several argue Hyper-Threading is increasingly obsolete or that the practical impact is likely minor.
-
-## 27. [What It Takes to Make Critical Mineral Recovery Bankable and Insurable](https://news.ycombinator.com/item?id=50754507) (↑3, 💬0)
-**Article:** This CCSI event write-up argues the energy transition’s mineral demand cannot be met by mining alone and that recovering metals from the “urban mine” of buildings, power lines, and clean-energy assets is a supply-security strategy. Panelists discussed design choices, decommissioning stocks, and Metals-as-a-Service as ways to make critical-mineral recovery bankable and insurable. The piece emphasizes circularity, value retention, and long-term supply resilience.
-
-**Comments:** No comments were posted. There is no comment-thread discussion to summarize.
-
-## 28. [Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens](https://news.ycombinator.com/item?id=50787563) (↑64, 💬12)
-**Article:** Article content was unavailable; the headline reports that the Trump administration waived pollution rules at a Texas plant that is emitting carcinogens. The story appears to concern federal environmental enforcement and industrial pollution.
-
-**Comments:** Commenters note that the Clean Air Act and EPA had broad bipartisan support in 1970 and were signed by Nixon, contrasting that with today’s politics. Some express frustration that government and industry allow civilian harm through greed or incompetence, citing PFAS as another example. A debate arises over “you voted for this” arguments, with one side noting Trump’s vote share and nonvoters while the other argues abstention still enables the status quo.
-
-## 29. [Project Gutenberg stuck offline after vandal turns book pages into link farm](https://news.ycombinator.com/item?id=50785118) (↑106, 💬38)
-**Article:** Project Gutenberg went offline after an intruder used credentials belonging to its late CEO to insert porn-site links into popular book pages. The site says it fixed the damage within three days and reported no data theft, deletion, or encryption, but the University of North Carolina’s Information Security Office has delayed restoring access pending a security review. The executive director blamed “Claude kiddies” for the attack.
-
-**Comments:** Commenters recommend Standard Ebooks as an alternative and note that Project Gutenberg later came back online. Many consider UNC’s security review reasonable, while strongly condemning vandalism of a free library. Others debate whether to blame AI, SEO/spam incentives, or malicious actors, and some push back on conspiracy theories about publishers orchestrating the attack.
-
-## 30. [The bitter lesson for agent memory](https://news.ycombinator.com/item?id=50779419) (↑518, 💬162)
-**Article:** The essay argues that letting agents run SQL queries and search over their own event logs beats or matches specialized memory systems across major memory benchmarks and scales with model intelligence. It contends that memory systems lose task-relevant information during compression, proposing an immutable event log with derived views and deferring compression until query time. The author also reports that “dreaming” or reflection loops add no gain over raw logs for strong models.
-
-**Comments:** The author joins the thread and suggests future work on weight-space updates during “sleep,” while commenters share DIY memory setups using SQLite, FTS, markdown indexes, and transcript search. Many practitioners say built-in memory systems are noisy or over-engineered and prefer minimal context plus on-demand retrieval. Others caution that benchmarks may not capture real-world memory needs, such as temporal scoping, conflict resolution, team memory, and learning rather than lookup.
+**Comments:** Many commenters push back that the article reflects an online, white-collar perspective and overlooks thriving regional cultures and subcultures. Others debate whether AI will further homogenize culture or enable translation and cross-cultural exchange, while some criticize the piece as a rehash of Chayka’s earlier AirSpace essay.
 
 ---
-_Generated 2026-12-06 16:05 MDT_
+_Generated 2026-12-07 16:05 MDT_
 
 ---
 
 ## Recent Digests
 
+- [Dec 7](./archives/2026/dec/hn-digest-2026-12-07.md)
 - [Dec 6](./archives/2026/dec/hn-digest-2026-12-06.md)
 - [Dec 5](./archives/2026/dec/hn-digest-2026-12-05.md)
 - [Dec 4](./archives/2026/dec/hn-digest-2026-12-04.md)
 - [Dec 3](./archives/2026/dec/hn-digest-2026-12-03.md)
 - [Dec 2](./archives/2026/dec/hn-digest-2026-12-02.md)
 - [Dec 1](./archives/2026/dec/hn-digest-2026-12-01.md)
-- [Nov 30](./archives/2026/nov/hn-digest-2026-11-30.md)
 
-[Full archive](./archives/) (208 issues)
+[Full archive](./archives/) (209 issues)
 
 _If you want more, explore the [archive folder](./archives/)._
