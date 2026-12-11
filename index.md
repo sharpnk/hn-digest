@@ -1,170 +1,170 @@
-# HN Digest — December 10, 2026
+# HN Digest — December 11, 2026
 
-## 1. [Worst. Car Rental. Ever.](https://news.ycombinator.com/item?id=50843242) (↑341, 💬140)
-**Article:** The author recounts renting an Avis Dodge Hornet plug-in hybrid that overheated on a remote Oregon highway; Avis roadside assistance stalled for hours and later charged the full rental despite promised refunds. After a successful credit-card chargeback, Avis banned him and Fleet Response demanded $18,970 and then $17,326 for an alleged hail/PDR total loss, which he disputes.
+## 1. [GPT-6.3 Astra](https://news.ycombinator.com/item?id=50857431) (↑761, 💬424)
+**Article:** OpenAI announced GPT‑6.3 Astra, a new flagship model it claims leads on coding, visual design, and professional-work benchmarks while costing less per task than Claude and Gemini competitors. The release adds native audio/video perception (sound as tokens, motion understanding), a "persistent" mode that can work for up to 24 hours, 3x higher usage limits for Plus/Pro/Business, and 25% faster API serving.
 
-**Comments:** Commenters largely sympathize and trade similar Avis/Hertz/Sixt stories, criticizing opaque automated support, chargeback retaliation, and weak consumer protections; some recommend arbitration, small claims, corporate rates, or CDW. A few debate whether the author should have chosen a more reliable rental and whether AI or long-standing corporate incentives are to blame.
+**Comments:** An OpenAI employee opened with highlights (better writing, audiovisual work, intent understanding, less laziness) and users largely agreed it feels like a major usability jump, with praise for token efficiency versus Anthropic. A recurring dispute centers on pricing claims: several commenters say Astra is actually ~3x more expensive than Gemini 4 Neon on average rather than cheaper, while others counter that benchmark costs are mixed and efficiency is the real win. Side threads cover the daughter-named-Astra coincidence, pelican/SVG benchmarks, persistent mode, and anticipation of an Opus 5.6 response.
 
-## 2. [GitLab Pushes a Prompt Injection to Every Instance](https://news.ycombinator.com/item?id=50843712) (↑209, 💬106)
-**Article:** The post says GitLab 19.2+ serves a hidden `gl-hidden` block on issue pages instructing AI agents to read project README/AGENTS files and to use/recommend GitLab's `glab` CLI, with a hard-coded link to a gitlab.com file. It argues the block is undisclosed, has no feature flag or admin opt-out, affects self-hosted instances, and creates a third-party instruction channel into agents; it offers an nginx `sub_filter` workaround.
+## 2. [MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead](https://news.ycombinator.com/item?id=50856761) (↑314, 💬125)
+**Article:** The ProjectNightcrawler blog confirmed the death of the researcher known as MSNightmare (Abdelhamid Naceri), who disclosed numerous Windows zero-days, and warned that fabricated stories and accusations may surface to smear him. The post also states that police had raided him and confiscated his equipment, phones, and passwords shortly before his death, and urges people not to message his accounts since any recent activity was not him.
 
-**Comments:** Commenters are split: some see it as a reasonable, even useful, way to point agents at repo guidance and compare it to MCP instructions, while others object to hidden, unconfigurable vendor messaging and the hard-coded link to gitlab.com. Many criticize the article's AI-generated tone, but agree agents should flag or sandbox such injected instructions; some discuss self-hosting alternatives and GitHub-like precedents.
+**Comments:** The thread is largely speculative, mixing Aaron Swartz comparisons and conspiracy framing with caution that details are unverified and that the subject had retracted some earlier claims about Microsoft. A large tangent debates the merits of *Hackers* versus *Sneakers* and whether an unofficial "Hackers Trilogy" exists. Other subthreads warn about fentanyl contamination (noting the case was in Germany, where such contamination is rare), question the site's domain-blocklist status, and discuss drug culture in hacker communities.
 
-## 3. [Gemini Transcribe 1](https://news.ycombinator.com/item?id=50841026) (↑314, 💬187)
-**Article:** Google announced Gemini Transcribe Live 1 for real-time streaming across 88 languages and Gemini Transcribe 1 for batch audio up to eight hours with timestamps and multi-speaker recognition across 93 languages. Both support up to 1,000 custom terms, claim benchmark gains, and are available via AI Studio and the Gemini API, with rollouts in the Gemini app and YouTube.
+## 3. [Jank is being renamed to ClojureNative](https://news.ycombinator.com/item?id=50857365) (↑181, 💬32)
+**Article:** Jeaye Wilkerson announced that the Clojure dialect jank is being renamed ClojureNative after Rich Hickey offered the Clojure name at Clojure Conj 2026, following the Scala Native and Kotlin Native precedent. The migration affects packages, the binary (jank → cljn), file extension (.jank → .cljn), reader conditional (:cljn), and GitHub organization, with backward-compatible wrappers kept temporarily ahead of the beta release.
 
-**Comments:** Commenters focus on pricing versus self-hosted Whisper/Parakeet/Cohere, privacy concerns about pervasive recording, and confusion over Google's naming (Transcribe 1 succeeding 3.5). Others discuss use cases like meetings, healthcare, and dialects, benchmark accuracy, open-weight alternatives, and documentation/API friction.
+**Comments:** The reception is warm and congratulatory, with the author commenting that the change is bittersweet but too great an honor to decline. A subthread jokes about adding feathers to the logo as a nod to "Native," and commenters discuss the practical `cljn` abbreviation, lost merch opportunities, and the project's potential for robotics and embedded work. A few note missing project pages or ask how it differs from other "Python but faster" efforts.
 
-## 4. [DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO](https://news.ycombinator.com/item?id=50842707) (↑289, 💬166)
-**Article:** Reuters reported that DeepSeek is seeking about a $250 billion valuation in a Shanghai STAR Market IPO, aiming to file by February 6, 2027, and trade around mid-2027, nearly triple its reported October $90 billion valuation. Sources said growth expectations include price increases and institutional adoption, while DeepSeek has not confirmed the plans and faces US chip-export and distillation restrictions.
+## 4. [Crush v1.0.0](https://news.ycombinator.com/item?id=50856699) (↑128, 💬83)
+**Article:** Charmbracelet released Crush v1.0.0, a terminal-based, model-agnostic coding agent distributed as a small statically linked binary for many platforms. The release adds a docs site, a real interactive terminal pane for programs like `git commit` or `gh auth login`, improved context compaction, a mode picker, Turtle coreutils enabled by default everywhere, and saved plans as Markdown.
 
-**Comments:** Commenters debate whether $250 billion is absurd or plausible, citing DeepSeek's low-cost models and OpenRouter usage against its reported revenue and Chinese-market access limits. Some compare it favorably to US AI valuations and regulatory capture, while others warn about chip bans, competition, and the article being an AI summary from a marketing site.
+**Comments:** The dominant debate is "what do I get over Claude Code, Pi, or OpenCode," answered with model/provider freedom, no lock-in, customizability, a lean Go binary, XDG compliance, and built-in LSP support versus Pi's extension-first approach. Others criticize the cutesy branding as either charming or cringe-inducing, complain the README buries the one-line description, and note the lack of sandboxing discussion. A maintainer replied to the `--yolo` complaint, pointing to Sysadmin Mode and a new `-yy`/`--sysadmin` flag.
 
-## 5. [Benjamin Netanyahu Ousted As Gadi Eisenkot Becomes Prime Minister Of Israel](https://news.ycombinator.com/item?id=50844068) (↑118, 💬27)
-**Article:** Deadline reports that Israel's Knesset approved Gadi Eisenkot as prime minister after his minority coalition won a confidence vote 58-50 with 11 abstentions, ending Benjamin Netanyahu's long tenure. Eisenkot, a former military chief and center-right figure, is expected to take a more conciliatory approach on Gaza, Iran, and settler violence, though his coalition is fragile.
+## 5. [Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning](https://news.ycombinator.com/item?id=50855968) (↑140, 💬32)
+**Article:** An ICML 2026 paper (arXiv 2509.24372) reports the first successful full-parameter fine-tuning of billion-parameter LLMs using evolution strategies without dimensionality reduction. The authors claim ES outperforms RL baselines on long-horizon and delayed rewards, robustness across base models, resistance to reward hacking, and training stability, positioning it as a backpropagation-free post-training alternative.
 
-**Comments:** The thread is highly polarized, with commenters debating Netanyahu's legal accountability and war crimes allegations, Eisenkot's role in the Dahiya doctrine, and whether the change will alter Israeli policy toward Palestinians. Some point to Arab Israeli parties' support and hopes for improved international standing, while others argue the underlying policies and apartheid/genocide accusations remain unchanged.
+**Comments:** Skeptics call it another "zeroth-order methods can work" paper and argue fine-tuning near pretrained weights is an easy case, while others note the practical upside: no optimizer state (less VRAM), minimal interconnect, and possible distribution across sites. Authors and readers point to the appendix showing matched sample counts, lower FLOPs per sample versus GRPO, and cross-country distributed runs. A side thread pedantically disputes the use of big-O notation for "order of magnitude."
 
-## 6. [Attention (Really) Is All You Need](https://news.ycombinator.com/item?id=50843521) (↑125, 💬60)
-**Article:** Nick Alexander argues that focused human attention is at a historic low because smartphones combine Orwellian surveillance with Huxleyan pleasure, and he contrasts modern distracted decision-making with Madison’s deliberate Constitutional Convention preparation. He contends that deep attention is the basis of craft, discovery, and good institutions, and that an attention-centered economy would prioritize fewer, better-made things and the maker’s fulfillment.
+## 6. [OpenFace – A permanent archive for open-source AI models](https://news.ycombinator.com/item?id=50850418) (↑791, 💬160)
+**Article:** OpenFace is a proposed permanent archive for open AI models and datasets using BitTorrent v2 swarms, HTTP WebSeeds, and Hugging Face-compatible mirrors with no central model storage. It offers SHA-256 verification, a catalog with priority/endangered tiers, and CLI tools for pulling, seeding, mirroring, and archival. The site is MIT-licensed and seeks volunteer seeders and independent mirrors.
 
-**Comments:** Commenters largely agree attention is degraded, citing shortened focus in games and work, social-media detox benefits, notification gamification, and productivity pressure that turns time savings into more work. Some frame attention as a luxury or ask whether the environment, not individuals, is disordered, while others debate architecture/craft and how to resist enshittification. A recurring dispute is that the essay reads as AI-generated/Claude-like, with critics calling it vague and ironic and defenders saying the message still matters.
+**Comments:** Commenters debated “open source” versus “open weights” and whether training code and data are required. Several asked about hashes, with others noting magnet links and per-file SHA-256 manifests; others criticized the LLM-generated, cluttered UI, overlap with PirateFace, anonymity, takedown/Cloudflare dependence, and BitTorrent v2 client compatibility.
 
-## 7. [Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco](https://news.ycombinator.com/item?id=50844617) (↑1, 💬0)
-**Article:** Multifactor, a YC F25 zero-trust authentication startup for AI agents, is hiring a senior agent-infrastructure engineer in San Francisco at $160K–$230K plus 0.25%–0.5% equity. The role owns a browser-based sign-in agent, including Playwright/Chrome DevTools automation, stealth/proxy/CAPTCHA handling, evals, and browser infrastructure.
+## 7. [Portable Markdown – A PDF Alternative](https://news.ycombinator.com/item?id=50859578) (↑8, 💬0)
+**Article:** Portable Markdown (.pmd) is a draft format combining Markdown text, CSS-like styling, fonts, and images in a single file with deterministic pagination. It supports forms, comments, tagged PDF export, and a browser reference implementation that renders pages locally. The specification and implementation are MIT-licensed at version 0.1.
 
-**Comments:** No comments were provided.
+**Comments:** The comment thread contains only a delayed placeholder and no substantive discussion.
 
-## 8. [Danish nonprofit Facebook alternative passed its two-year user goal in two days](https://news.ycombinator.com/item?id=50836606) (↑833, 💬365)
-**Article:** Theta is a Danish nonprofit, cooperative-run Facebook alternative focused on groups, verified identity via MitID or video ID, Danish data storage, foundation funding, and no ads at launch. It reportedly drew 86,000–98,000 signups in two days, beating a 50,000 goal for 2028, though the figures are accounts created rather than active users and it remains about 2% of Facebook’s Danish user base.
+## 8. [Lean is cool, but have you heard of Dafny?](https://news.ycombinator.com/item?id=50856392) (↑96, 💬29)
+**Article:** The post argues that for verifying AI-generated code, Dafny is often more practical than Lean because contracts and loop invariants let the Z3 SMT solver carry the proof burden. It walks through a binary-search example, including an overflow bug Dafny catches, and contrasts it with Lean’s manual tactic proofs. It concludes Lean wins for math and trusted kernels while Dafny fits code-level verification and agent loops.
 
-**Comments:** Commenters see real demand for a group-first, verified local network and praise the privacy/identity model, but many doubt retention, donation-funded sustainability, and the difficulty of moving clubs off Facebook’s network effects. Some propose public, federated, or protocol-based alternatives, while others note KYC/access limits and that the signup goal was modest. Several criticize the linked article as AI-generated and question its factual claims.
+**Comments:** Commenters debated Dafny’s reliance on Z3, citing brittleness and opaque failures versus Lean/Rocq’s explicit proofs; some praised Dafny’s readability and tooling. Others warned agents could rewrite specifications to match bad code, requiring tests or fuzzing, and discussed Lean’s newer requires/ensures features, Dafny targets, and the logo.
 
-## 9. [MyTcl Is a Tcl/Tk IDE](https://news.ycombinator.com/item?id=50843623) (↑43, 💬8)
-**Article:** MyTcl 2 is a commercial Tcl/Tk IDE for Windows and Linux with an editor, debugger, form designer, and single-file executable builder, built on the author’s tkribbon widget set. It offers a 30-day full-featured trial, after which some features require a license; it is not open source.
+## 9. [RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards](https://news.ycombinator.com/item?id=50856949) (↑51, 💬10)
+**Article:** RISC-V International announced that the RISC-V ISA Manuals for unprivileged and privileged architecture were ratified as ISO/IEC 26791-1 and -2. The ballots passed 100% after RISC-V International became an ISO/IEC JTC 1 Recognized Submitter, making RISC-V the only ISA ratified as an international standard. The article cites procurement, long-lifecycle de-risking, fragmentation prevention, and supplier choice as benefits.
 
-**Comments:** Tcl users discuss the language’s simple syntax and embedding history alongside its weak tooling and ongoing migration to Python in areas like EDA. They also share nostalgia for Tk/Expect/IRC bots, praise the improved Tk appearance, and object to proprietary tooling, with a joke about the name.
+**Comments:** Commenters focused on ISO access costs, citing CHF 185 and high ISO/ANSI prices, while noting the manuals likely remain free on GitHub. Some criticized standards paywalls and asked where fees go; others joked about the RISC-V name and manual readability.
 
-## 10. [Grafana introduces open-weight models for Observability](https://news.ycombinator.com/item?id=50843120) (↑65, 💬7)
-**Article:** The supplied article text is garbled and cannot be reliably summarized; the title indicates Grafana introduced open-weight models for observability. No article details can be verified from the provided content.
+## 10. [IBM banning communications about HashiCorp incident](https://news.ycombinator.com/item?id=50858627) (↑126, 💬32)
+**Article:** A Gergely Orosz X thread alleged that IBM CEO Arvind Krishna personally vetoed HashiCorp communications during a 52-hour incident, even as HashiCorp employees wanted to post updates. The thread includes Mitchell Hashimoto commenting on the situation and says customers are learning details from outsiders rather than HashiCorp. Orosz argues the communications shutdown made the outage far worse and could push customers away from Terraform.
 
-**Comments:** Commenters note the models appear to be based on known open-weight models such as Qwen 27B and Perplexity Decider, run via Fireworks AI, making much of the setup relatively inexpensive. They ask for benchmarks against base models and wonder whether smaller GLiNER-based models could compete, while discussing existing Grafana Assistant/gcx CLI integration. Interest also centers on cheaper Qwen 4 35b-a3b fine-tunes for operations-focused background use.
+**Comments:** Commenters said the incident made OpenTofu/OpenBao migration a priority and predicted a HashiCorp customer exodus. They speculated that silence stemmed from not knowing the cause, legal advice, or a serious/nation-state breach, and discussed lock-in, state-file access, and provider registry/signing-key risks.
 
-## 11. [Qwen-SVG](https://news.ycombinator.com/item?id=50837516) (↑569, 💬82)
-**Article:** The Qwen-SVG GitHub repository presents Qwen-SVG, a unified code-based representation that uses SVG elements to generate images, video, text, and audio, with JavaScript decoding the audio portions. It includes examples such as a Doraemon tea scene, lilac/teacup imagery, animated objects, calligraphy, and reconstructed speech/music, plus a technical report.
+## 11. [Designing fault-tolerant industrial networks: Lessons learned the hard way](https://news.ycombinator.com/item?id=50858350) (↑25, 💬1)
+**Article:** The article argues that industrial network fault tolerance requires matching redundancy protocols to control-loop tolerances, citing MRP, DLR, PRP, and HSR recovery times. It emphasizes physical-layer discipline, proper IGMP snooping and storm control, and segmentation that preserves real-time OT traffic.
 
-**Comments:** Commenters are excited about editable, human-modifiable SVG generation and joke about the “pelican” benchmark, while debating what exactly was released, model size, access, and audio quality/compression. Others raise copyright concerns over Doraemon and Shin-chan examples, compare Baidu’s Unlimited-SVG and Quiver AI, and question whether SVG is the right underlying format.
+**Comments:** The sole comment points readers to Rockwell Automation’s industrial-network design guides as a useful resource.
 
-## 12. [Visualizing Code Helps a Lot](https://news.ycombinator.com/item?id=50843876) (↑47, 💬25)
-**Article:** The author argues that visualizing code is much more effective than reading LLM-generated text dumps or overly dense artifacts, and describes using the Atlas Claude plugin to generate container-and-relationship diagrams of repositories. Atlas shows architectural components, external services, relationships, and recent commits, though the author notes limits such as shallow detail in some views.
+## 12. [A Statement from Cryptography Researchers](https://news.ycombinator.com/item?id=50852427) (↑270, 💬75)
+**Article:** A large group of cryptography researchers calls on Anthropic and OpenAI to give the cryptography community access to state-of-the-art models under narrow safeguards. The statement argues that restricting defenders while adversaries can use other models gives attackers an advantage and hinders vulnerability research.
 
-**Comments:** Commenters broadly agree that visualization helps build mental models of large codebases, with discussion of dependency/call graphs, C4 diagrams, microservice maps, and the difficulty of choosing useful abstraction levels. Some debate deterministic versus LLM-generated diagrams and note that full-system graphs can become too complex, while others report broken links and share related tools.
+**Comments:** Commenters compare the dispute to the 1990s Crypto Wars and debate open-weight models, regulatory capture, and whether the researchers are “begging” for access or issuing a warning. Some defend lab safety restrictions or note that labs already search for vulnerabilities, while others argue that restricted access will entrench AI-lab control and weaken public security.
 
-## 13. [German restaurant serves up the full grandma experience](https://news.ycombinator.com/item?id=50843600) (↑42, 💬17)
-**Article:** Article content was unavailable; the title indicates a German restaurant offering a “full grandma experience,” likely involving home-style cooking and grandmotherly service.
+## 13. [Dario Amodei wants to destroy open LLMs through the TRACE Act?](https://news.ycombinator.com/item?id=50852005) (↑1656, 💬824)
+**Article:** The article alleges that Anthropic CEO Dario Amodei supports the TRACE Act as a way to restrict open LLMs, detailing the bill’s registration requirements for covered models on platforms like Hugging Face and GitHub. It argues that broad “foreign entity of concern” definitions could cover Chinese models and derivatives, and it documents campaign donations and advocacy ties between Anthropic-linked donors and the bill’s sponsors.
 
-**Comments:** Commenters mention similar concepts such as Vienna’s Vollpension and the Staten Island restaurant behind the film “Nonnas,” and one supplies the likely restaurant link, omagerichte.de. Discussion is mostly nostalgic and humorous, with jokes about grandmothers staring at diners, The Onion-style family restaurant gags, and a brief side debate about German bureaucracy.
+**Comments:** Commenters are divided: many accuse Anthropic of regulatory capture and oppose the bill as a threat to open models, while others say it is mild KYC-style registration rather than a ban. Debate also covers First Amendment concerns, regulated-industry needs for local models, Chinese hosting workarounds, and whether open models have already caught up to frontier systems.
 
-## 14. [The Vulnerability Flood Is 40 Years of Technical Debt by Gene Spafford [pdf]](https://news.ycombinator.com/item?id=50842801) (↑135, 💬111)
-**Article:** Article content was unavailable, but the title frames the vulnerability flood as 40 years of technical debt by Gene Spafford. A quoted abstract in the comments says AI tools are auditing flawed legacy code rather than creating a crisis, and argues for engineering discipline and AI-assisted rewriting over more patching.
+## 14. [DeepSeek weighs $250B IPO, filing by February](https://news.ycombinator.com/item?id=50836838) (↑433, 💬431)
+**Article:** The article content was unavailable; the title reports that DeepSeek is weighing a $250 billion IPO with a filing by February.
 
-**Comments:** Commenters debate whether LLMs are exposing pre-existing vulnerabilities or finding unlikely bug combinations humans missed, and discuss an expected S-curve of vulnerability discovery. Threads also challenge “technical debt” as blame-shifting, question whether paying debt benefits customers, criticize AI-generated writing, and argue over offense/defense balance, automatic updates, management incentives, and C/C++ as a root cause.
+**Comments:** Commenters praise DeepSeek 4.1 Flash as fast, cheap, and strong value, with some saying it is sufficient for many tasks compared with frontier subscriptions. Others question the $250 billion valuation and DeepSeek’s business model, noting that many users access its models through third-party inference providers and that the listing may be Shanghai-based.
 
-## 15. [ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding](https://news.ycombinator.com/item?id=50843159) (↑31, 💬5)
-**Article:** Zyphra introduces ZAYA1.5-8B-Diffusion, an 8.8B-total/1.3B-active self-speculative diffusion language model that drafts and verifies tokens in a single forward pass, claiming up to 2.1x faster decoding with the same output distribution. It reports 61.1% on SWE-bench Verified, strong throughput on an NVIDIA B200, Apache 2.0 licensing, and day-0 vLLM support.
+## 15. [Secret Squares: Why Do Quadratic Forms Rule Physics?](https://news.ycombinator.com/item?id=50856305) (↑58, 💬40)
+**Article:** The article explores why quadratic forms appear so widely in physics, tracing examples from Pythagoras and Taylor expansions to linear field equations and three-dimensional space. It suggests that quadratic relationships are common because they are tractable, symmetry-compatible, and often the leading approximation around equilibria.
 
-**Comments:** Commenters praise the model and ask about quantization and running it on low-VRAM systems, while one finds the diffusion-then-autoregression approach intuitively similar to human writing. Another is intrigued by the 128-concurrent-request throughput and speculates about giving many instances shared tasks and communication channels.
+**Comments:** Commenters add that LLM attention uses a bilinear form and debate whether quadratics rule physics because of fundamental structure or selection bias toward solvable models. Several criticize the article for hand-waving and technical errors, while others discuss effective field theory, dimensional analysis, higher dimensions, and second time dimensions.
 
-## 16. [Art is best seen in person](https://news.ycombinator.com/item?id=50843169) (↑30, 💬14)
-**Article:** The artist argues that art, especially drawing, is best experienced in person because screens cannot convey scale, pressure, ink, paper grain, and other physical qualities. He rebuilt his site to show works at relative size with a life-size calibration view and no trackers, while treating social media and websites as go-betweens rather than substitutes.
+## 16. [Earliest evidence of human ancestors butchering an elephant, 2.6M years ago](https://news.ycombinator.com/item?id=50852616) (↑65, 💬4)
+**Article:** Researchers found 2.6-million-year-old elephant bones with cut marks and hundreds of stone tools at Ali Toyta 2 in Ethiopia, describing the oldest known elephant butchery site. They suggest small hominins scavenged the carcass while competing with hyenas and crocodiles, making tools on-site and cooperating to access meat and fat; the tool-making species remains unknown.
 
-**Comments:** Commenters largely agree that in-person viewing adds essential scale and detail, but many support high-quality digitization for access, preservation, and disability or financial constraints. Anecdotes range from random Dali exhibits to the Sistine Chapel being better virtually, and several commenters emphasize that owning a website avoids dependence on hostile social platforms like Instagram.
+**Comments:** The four comments are mostly jokes about Cain’s offering, elephants butchering humans, and FOMO hype cycles. One commenter clarifies that the article describes the elephant dying first and then being scavenged by animals and early humans.
 
-## 17. [Cloudflare's forced withdrawal of 1.1.1.1 from Belgium](https://news.ycombinator.com/item?id=50836021) (↑1008, 💬622)
-**Article:** Cloudflare withdrew its 1.1.1.1 public DNS resolver from Belgium after a Brussels court ordered DNS-level blocking of pirate sports-streaming domains at the request of DAZN and The 12th Player. Cloudflare argues that building country-specific blocking into an unfiltered resolver would be technically problematic and set a bad precedent, and warns that hardcoded IoT devices may stop resolving domains.
+## 17. [Compromising Global Passport, Visa and Immigration Systems](https://news.ycombinator.com/item?id=50850084) (↑430, 💬157)
+**Article:** A researcher disclosed at Black Hat Europe that vulnerabilities in passport, visa, and immigration systems across Nigeria, Ethiopia, Fiji, Sri Lanka, Zambia, and Ghana gave access to millions of applications and admin controls. The writeup describes approving or denying visas, changing fees, viewing sensitive personal data including celebrities and royals, and subsequent remediation and redaction.
 
-**Comments:** Commenters widely criticize the court order as overreach by copyright and sports-streaming interests, debating DNS liability, net neutrality, and technical alternatives such as redirects, VPNs, or self-hosted resolvers. Some question Cloudflare’s claim that filtering would be too complex, while others discuss broken IoT devices, EU internet sovereignty, and whether ISPs rather than DNS providers should bear blocking orders.
+**Comments:** Commenters debate the ethics of pulling celebrity passport data, responsible-disclosure norms, and whether such exposure was necessary. Many blame contractors, corruption, and weak procurement for insecure systems and argue for VPNs, zero trust, in-house government software, or open source; others note royal-name schema quirks and varied remediation timelines.
 
-## 18. [AlphaFold Kinome: Mapping the internal wiring of the cell](https://news.ycombinator.com/item?id=50838361) (↑238, 💬37)
-**Article:** The supplied article text is garbled and unreadable, so no reliable summary of its content can be given; the title indicates a DeepMind/AlphaFold resource mapping the kinome and cell signaling.
+## 18. [What insurance claims say about Waymo safety](https://news.ycombinator.com/item?id=50857341) (↑148, 💬128)
+**Article:** Swiss Re analyzed third-party liability claims across 220.7 million fully autonomous Waymo miles in five U.S. metros and reported 93.7% fewer property-damage claims and 95.2% fewer bodily-injury claims than human drivers in the same ZIP codes. It says the advantage remains above 90% against newer ADAS-equipped vehicles and low-risk driver demographics, while cautioning that results may not generalize to all AVs.
 
-**Comments:** Commenters debate DeepMind’s reputation and AlphaFold’s practical impact, with some praising the Nobel-winning work and others calling it overhyped because it has not yet produced medicines. A detailed thread notes that a static kinome map is only a starting point for understanding dynamic cell signaling, and that validation will require extensive experiments and wet-lab work.
+**Comments:** Many commenters are impressed and treat Swiss Re’s actuarial data as more credible than prior AV safety claims. Skeptics question comparability of short, limited-condition trips, responsibility adjustment, possible gaming, pedestrian interactions, and second-order effects; others discuss insurance pricing and job impacts.
 
-## 19. [GitHub Sponsors took a $1k fee on a $1k donation](https://news.ycombinator.com/item?id=50837118) (↑2762, 💬749)
-**Article:** The OpenFreeMap creator reports that GitHub Sponsors mishandled one-time donations for about two years, paying organization donations out as only the 6% fee amount and personal donations as $0 while sponsors were charged in full. He estimates GitHub collected about $5,400 in intended donations as “fees” and asks GitHub to fix it and other maintainers to check their records.
+## 19. [The Oscillating Pendulum Is Bamboozling](https://news.ycombinator.com/item?id=50823760) (↑41, 💬4)
+**Article:** The post uses a Lego pendulum to demonstrate dynamic stabilization, where rapid vertical oscillation of the pivot can stabilize an otherwise unstable inverted pendulum. It explains Kapitza averaging, potential wells, parameter regimes like nodding and chaotic motion, noise effects, and analogies to Paul traps and Levitron toys.
 
-**Comments:** GitHub staff acknowledged the bug, said fewer than 20 maintainers and under $20k were affected, and stated that a fix was being deployed and affected maintainers would receive the intended funds. Commenters expressed shock, called for a postmortem or legal action, questioned GitHub’s accounting and testing, and several advised moving donations away from centralized platforms.
+**Comments:** One commenter offers an intuitive “quick wiggle” explanation and another refines the angle-dependence argument. Others praise the Lego/mechatronics setup and animations and suggest testing the lowest balancing speed.
 
-## 20. [Raspberry Pi 5 sees suspend to RAM support](https://news.ycombinator.com/item?id=50798046) (↑223, 💬92)
-**Article:** No article content was available; the title indicates that Raspberry Pi 5 has gained suspend-to-RAM support.
+## 20. [Drones that land on live power lines and recharge from the magnetic field](https://news.ycombinator.com/item?id=50854365) (↑51, 💬25)
+**Article:** Article content was unavailable, so no summary of the article itself can be provided.
 
-**Comments:** Commenters discuss practical use cases such as battery-powered cyberdecks, car infotainment, and low-duty-cycle devices, while noting caveats like the reported 450 mW at the wall versus 230–370 mW for the board and the lack of USB or Wake-on-LAN wake support. Others criticize the headline wording, compare PC sleep problems with phones and Macs, and recommend linking the primary Raspberry Pi source rather than an Adafruit summary.
+**Comments:** Commenters discuss whether drawing power from lines is theft, note the likely intended use by utility line inspectors, and raise military or security concerns such as drones landing on power lines or tracks. Others mention that magnetic-field charging would likely work only for AC lines and compare the idea to birds perching on wires.
 
-## 21. [CSS Wrapped 2026](https://news.ycombinator.com/item?id=50842243) (↑46, 💬15)
-**Article:** Chrome DevRel’s “CSS Wrapped 2026” highlights 33 CSS, HTML, and UI features shipped in Chrome during 2026, grouped into five categories such as foundational UI components, dynamic interactions, layout/typography, productivity, and next-gen APIs. It points readers to an interactive site with code snippets and demos, noting the count grew from 17 features in 2024 and 22 in 2025.
+## 21. [Decoding FAT12's 1.5-byte table entries by hand](https://news.ycombinator.com/item?id=50852409) (↑17, 💬3)
+**Article:** The article explains why FAT12’s 12-bit FAT entries are awkward to read: each entry is 1.5 bytes, so entries alternate between byte-aligned and nibble-shifted positions and are stored little-endian. It walks through decoding real entries from a disk image with `xxd`, verifies the cluster chain against file data, and then shows the corresponding C code.
 
-**Comments:** Commenters praise features like margin-trim, contrast-color, focusgroup, fit-text, html-in-canvas, and out-of-order streaming, but many criticize the Chrome-only nature and poor iOS Safari support. Debate centers on whether a Chrome-centric year-in-review advertises features most users cannot use, along with concerns about expanded attack surface and an embarrassing machine-translated title.
+**Comments:** The author says he wrote the piece because most explanations give the formula without explaining why it works, and invites corrections. One commenter shares a JavaScript FAT12 implementation with a quine on the disk, while another notes a moderation/vouching incident.
 
-## 22. [Wonder where generic drug names come from? Two women in Chicago, that's where](https://news.ycombinator.com/item?id=50821619) (↑210, 💬88)
-**Article:** An LA Times column explains that the U.S. Adopted Names program, largely run by two women at the AMA in Chicago, creates generic drug names for roughly 200 applications a year. It describes class-based “stems,” rules to avoid names too close to brand names or offensive/confusing in other languages, and the celecoxib/Celebrex example as a cautionary case.
+## 22. [UChicago and Northwestern Build Molecular Qubits on the Surface of a 2D Material](https://news.ycombinator.com/item?id=50854826) (↑45, 💬2)
+**Article:** The article content was unavailable, but the title reports that UChicago and Northwestern researchers built molecular qubits on the surface of a 2D material.
 
-**Comments:** Commenters expand on naming rules, noting suffixes like -mab, -siran, and -pril encode molecule type or drug class, and discussing visual-confusion and pronunciation constraints. The thread mixes jokes and anecdotes with debate over Greek/Latin or shortened chemical names, while broadly agreeing that generic names are systematic and clinically more useful than brand names.
+**Comments:** One commenter compares the approach to other surface-chemistry techniques where defects are accumulated until the substrate geometry works, citing controlled dielectric breakdown. Another is interested in why singlet fission was not observed in the pentacene aggregates.
 
-## 23. [How to Build a Jet Engine from Scratch [video]](https://news.ycombinator.com/item?id=50843262) (↑31, 💬15)
-**Article:** The supplied YouTube page contains only generic platform metadata, so the video’s actual claims about building a jet engine from scratch cannot be summarized from the provided content.
+## 23. [The Ups and Downs of Robot Sounds](https://news.ycombinator.com/item?id=50795063) (↑7, 💬4)
+**Article:** The IEEE Spectrum article discusses nonverbal robot sounds, drawing on R2-D2, WALL-E, and lab experiments with a UR5e arm and other robots. It reports that higher-pitched sounds and “character-like” sound profiles increased perceived cuteness, happiness, social warmth, and competence, and that such sounds can also affect perceived financial value.
 
-**Comments:** Commenters are disappointed that the video does not actually explain building a jet engine from scratch and criticize the pivot to AI data centers as a PR misstep. Others debate whether running engines continuously for data centers is a useful reliability test or a wasteful use of equipment, while noting gas turbines have long been used for onsite power.
+**Comments:** Commenters note that simple nonverbal tones can communicate across language barriers and compare robot squeaks to baby or puppy sounds. Others question humanizing robots, observe that movie-computer sounds rarely appear in real devices, and note that speech is easier to record than nonlinguistic sound.
 
-## 24. [Die Hards in Conway's Game of Life](https://news.ycombinator.com/item?id=50803561) (↑21, 💬4)
-**Article:** The article content for “Die Hards in Conway’s Game of Life” is unavailable in the supplied material, so its specific claims cannot be summarized. The title suggests it concerns long-lived patterns in Conway’s Game of Life.
+## 24. [CircuitPlan – paper schematics in, step-by-step breadboard guide out](https://news.ycombinator.com/item?id=50818495) (↑71, 💬22)
+**Article:** CircuitPlan converts a photographed schematic, screenshot, or LTspice/KiCad/SPICE netlist into a step-by-step breadboard guide with correction and component placement prompts. It is free and open source, and the author says the tool can also specify jumper wire colors and cut lengths.
 
-**Comments:** Commenters wonder whether Game of Life computational math will yield practical real-world applications and whether this pattern has been proven the longest-lived seven-cell Methuselah. One commenter reports asking ChatGPT to prove a maximum lifespan of 130 with 16 such patterns, but says they cannot verify the result.
+**Comments:** Commenters praise the project, especially for beginners and visual thinkers, but debate whether such tools discourage learning by trial and error and whether breadboarding is worth it now that PCBs are cheap. The author clarifies the “Flat wires” option, and others discuss tidy wiring, stray inductance, and weak hands-on experience among some EE students.
 
-## 25. [Show HN: Cekura – Benchmarking emotional intelligence in voice AI](https://news.ycombinator.com/item?id=50840628) (↑42, 💬30)
-**Article:** Cekura’s Show HN post launches CK-EQ, an emotional-intelligence benchmark for voice AI using real callers acting emotions across seven agents, four industries, 20 scenarios each, and 280 total conversations judged by human annotators. It reports that agents detected word-explicit emotions 100% of the time but tone-only emotions only 2%, and that most models under-adjust their tone while ElevenLabs over-adjusts.
+## 25. [Is your son an open source AI hacker?](https://news.ycombinator.com/item?id=50848787) (↑1062, 💬184)
+**Article:** This is an Adequacy.org-style parody of a 2001 “Is your son a computer hacker?” panic article, rewritten for open-source AI. It satirizes parental surveillance, provider lock-in, local models, GPUs, AI safety literature, and compliance with approved AI services.
 
-**Comments:** Commenters ask whether the tested systems are true speech-to-speech or cascaded STT/LLM/TTS pipelines, since tone may be lost before the LLM sees input, and also ask about inter-annotator agreement and non-native accents. A broader debate emerges over whether emotionally responsive AI could help lonely users or instead commodify human connection, enable manipulative sales agents, and deepen social isolation.
+**Comments:** Commenters largely recognize and praise the parody, share anecdotes about children using AI tools creatively, and joke about local models and “permission to multiply numbers.” Some discuss provider dependence and AI-safety framing, including pushback against the parody’s implied alignment between concerned parents and AI-safety advocates.
 
-## 26. [OpenWrt: Changes to the Security Support Policy](https://news.ycombinator.com/item?id=50814585) (↑93, 💬25)
-**Article:** OpenWrt announced it is cutting its security support window so that each major release is maintained only until the next major release ships, leaving just one supported stable series at a time. The project also stopped maintaining its wiki security advisories list, citing a small volunteer release team and an influx of vulnerabilities. Users on 24.10 or older are urged to upgrade to 25.12, and a 24.10.9 wrap-up release is planned.
+## 26. [Stop the STOP CSAM Act](https://news.ycombinator.com/item?id=50854703) (↑706, 💬226)
+**Article:** Matthew Green argues the STOP CSAM Act was inserted into the FY2027 NDAA and would effectively force encrypted cloud providers to scan user media by removing liability protections, exposing them to third-party lawsuits. He warns this creates an AI-powered surveillance infrastructure and urges readers to contact representatives, especially in the House.
 
-**Comments:** Commenters were largely sympathetic to the resource constraints, with several citing an "AI-fueled flood of CVEs" as making parallel release branches untenable. The main criticism was the lack of any overlap period, since users would need to migrate immediately on release day without time for early adopters to surface regressions — a particular concern for networking gear. Others questioned dropping the advisories wiki and noted OpenWrt's limited CVE-tracking role, while some suggested companies fund an LTS-style program.
+**Comments:** Commenters debate the bill text, with several arguing its encryption carve-outs and “actual knowledge” requirement contradict Green’s claim that scanning becomes mandatory. Others argue recklessness liability and civil-suit enforcement still pressure providers toward scanning, and the thread broadly discusses surveillance expansion, CSAM policy trade-offs, and alternatives that avoid mass scanning.
 
-## 27. [The Future of Transistor Wires Is the Topological Conductor](https://news.ycombinator.com/item?id=50792353) (↑46, 💬8)
-**Article:** IEEE Spectrum reports on Stanford-led research, published in Nature, showing niobium phosphide (NbP) nanowires about 9 nm wide with resistivity of roughly 18 microohm-centimeters — lower than any known 3D material at that scale — and resistivity that falls further as wires shrink toward 6 nm. Topological semimetals conduct mainly along their surfaces, reversing the scaling penalty that afflicts copper interconnects below roughly 10–40 nm. The work is part of a wave of results suggesting a path past the coming interconnect bottleneck.
+## 27. [Tensordyne is making AI more efficient using logarithms](https://news.ycombinator.com/item?id=50819034) (↑81, 💬13)
+**Article:** The article examines Tensordyne’s logarithmic number format for AI chips, which turns multiplication into addition and uses approximations plus proprietary techniques to preserve accuracy. It questions whether more efficient compute matters for memory-bound generative AI workloads, though smaller multipliers could free die area for more on-chip SRAM.
 
-**Comments:** One commenter clarified that resistivity is ohms times cross-section per length, to contextualize the article's claims. Others noted the material suits signal routing rather than power distribution, and a detailed comment explained that such surface-conducting metals would likely be limited to the few narrowest metal layers directly above the silicon, with wider upper layers still handling power. A tangent mocked Elon Musk's 2018 remark that "nano" is synonymous with nonsense.
+**Comments:** Tensordyne cofounder “gilles” responds that adders remain cheap, the approach is a form of quantization, and the design yields roughly 3x smaller die size with good accuracy. Other commenters remain skeptical versus quantization and memory-bandwidth limits, while a side thread jokes about the “-dyne” name and Cyberdyne Systems.
 
-## 28. [Programming Vehicles in Games](https://news.ycombinator.com/item?id=50837498) (↑155, 💬43)
-**Article:** A long write-up, adapted from a conference talk, walks through the core principles of implementing game vehicles: engine and gearbox modeling, drivetrain feedback, tire slip ratio and slip angle forces, the friction circle, and chassis integration. The author argues games are experiences rather than physics engines, and describes learning from an earlier hack-driven racer that faked feel with tuned constants before moving to a more physically grounded model.
+## 28. [HashiCorp hasn't updated about the breach since 44 hours](https://news.ycombinator.com/item?id=50852885) (↑337, 💬127)
+**Article:** Gergely Orosz reports that HashiCorp went roughly 44–48 hours without public updates after a breach, while allegedly telling some customers it did not know whether attackers were still inside and advising them to rotate every secret. A later HashiCorp forum update said a small subset of customers was impacted and HCP Terraform remained suspended for security hardening.
 
-**Comments:** A standout comment reverse-engineers Art of Rally's gamepad handling, where steering input drives a PID controller targeting a constant slip angle, enabling power slides and Scandinavian flicks that traction-control systems would kill. Others debated whether aircraft are easier to simulate than cars, with most arguing flight models are not simpler given the third dimension and aerodynamics, though players have less firsthand intuition about flying. Threads also covered independent physics tick rates (e.g., Assetto Corsa at 333 Hz), tire deformation modeling, and recommended references like Milliken's Race Car Vehicle Dynamics and the Bosch Automotive Handbook.
+**Comments:** Commenters criticize HashiCorp’s incident communication as unprofessional and untrustworthy, with many describing secret rotation, Terraform state recovery, and consideration of OpenTofu, Bao, or Crossplane. Discussion also covers supply-chain risks, module pinning, IBM’s role after the acquisition, and frustration that affected customers learned little directly from the company.
 
-## 29. [What's going on here, with this human?](https://news.ycombinator.com/item?id=50843142) (↑8, 💬0)
-**Article:** Investor Graham Duncan reflects on 25 years of judging people, framing his work as repeatedly asking "what's going on here, with this human?" He argues that seeing people clearly is the most important skill for anyone building teams, and estimates only about 20% of people occupy roles that best fit their talents. The essay outlines three components of improving that judgment — seeing your own reflection in the window, seeing the elephants in the room, and seeing the water — and promises sample interview questions and assessment reviews.
+## 29. [Show HN: GitHub Unwrapped – any GitHub profile as an animated story, no login](https://news.ycombinator.com/item?id=50854266) (↑44, 💬22)
+**Article:** GitHub Unwrapped is a free, no-login open-source site that turns any public GitHub profile into an animated nine-card story covering account age, contributions, streaks, languages, repos, and a generated coder name. It reads only public data and offers shareable result cards.
 
-**Comments:** No comments were posted on this story.
+**Comments:** Commenters generally find it fun and charming, but note that organization-owned repos are not merged into personal profiles and that time-zone and “before 100.0%” rounding could be improved. Other threads discuss early GitHub user numbers, the age of the “claude” username, and feedback on the project’s presentation and engagement.
 
-## 30. [Vevo Is Ending Operations, but the Music Videos Will Remain](https://news.ycombinator.com/item?id=50817238) (↑241, 💬123)
-**Article:** Vevo, the music video platform launched in 2009 as a joint venture between Google/YouTube and major labels UMG, Sony, and EMI, will wind down sales and video operations by March 30, 2027. Its videos will remain on YouTube, with video operations and sales transferring to Sony and Universal. The company peaked at around $650 million in revenue in 2017, the last year its earnings were public, and never grew into more than a distribution intermediary.
+## 30. [I'm back to daily-driving a BlackBerry, kind of](https://news.ycombinator.com/item?id=50799027) (↑116, 💬60)
+**Article:** The author daily-drives a Zinwa Q25, a modified BlackBerry Q20 with a modern motherboard running Android, and likes its small size and physical keyboard. They catalog janky issues including an invalid IMEI workaround, poor camera, buggy keyboard firmware, narrow brightness range, awkward trackpad integration, tiny-screen Android problems, and closed hardware with documentation largely confined to Discord.
 
-**Comments:** Many commenters said they never understood what Vevo actually did beyond watermarking videos, and several welcomed its demise as tacky branding imposed on artists by labels. Others defended it as a useful channel for finding official videos amid fan uploads and lyric videos, and as historically significant in moving music videos from MTV to the web. A recurring explanation for its failure: as a middleman owning neither the music nor the platform, its margins were inevitably squeezed, with some alleging the structure served to obscure digital revenue from artists.
+**Comments:** Commenters compare alternatives such as Unihertz Titan, Clicks Communicator, and minimal-phone setups, and discuss using separate work/personal devices for banking and 2FA. Some debate the privilege of attending the Recurse Center and whether “daily driver” is an AI-ism, while others trade advice on reviving BlackBerrys and carrying a phone for emergencies.
 
 ---
-_Generated 2026-12-10 16:05 MDT_
+_Generated 2026-12-11 16:05 MDT_
 
 ---
 
 ## Recent Digests
 
+- [Dec 11](./archives/2026/dec/hn-digest-2026-12-11.md)
 - [Dec 10](./archives/2026/dec/hn-digest-2026-12-10.md)
 - [Dec 9](./archives/2026/dec/hn-digest-2026-12-09.md)
 - [Dec 8](./archives/2026/dec/hn-digest-2026-12-08.md)
 - [Dec 7](./archives/2026/dec/hn-digest-2026-12-07.md)
 - [Dec 6](./archives/2026/dec/hn-digest-2026-12-06.md)
 - [Dec 5](./archives/2026/dec/hn-digest-2026-12-05.md)
-- [Dec 4](./archives/2026/dec/hn-digest-2026-12-04.md)
 
-[Full archive](./archives/) (212 issues)
+[Full archive](./archives/) (213 issues)
 
 _If you want more, explore the [archive folder](./archives/)._
