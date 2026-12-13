@@ -1,170 +1,170 @@
-# HN Digest — December 12, 2026
+# HN Digest — December 13, 2026
 
-## 1. [The abc conjecture [pdf]](https://news.ycombinator.com/item?id=50867875) (↑379, 💬377)
-**Article:** The linked GitHub repository hosts a PDF preprint titled “The abc conjecture,” dated December 11, 2026, under OpenAI’s math repository. The surrounding repository and comments indicate it is part of a batch of claimed results including Vojta’s conjecture, Schanuel’s conjecture, and the extended Riemann hypothesis, with links to Lean formalizations.
+## 1. [Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release](https://news.ycombinator.com/item?id=50880229) (↑187, 💬65)
+**Article:** Gravity Linux announced an alpha release supporting M4-class Macs and the MacBook Neo, with Vulkan 1.4, AAA gaming via translation layers, a rewritten audio stack, and a new installer. The project says M5 reverse engineering is complete but release is blocked by lack of hardware, and it is seeking sponsorship and planning upstreaming.
 
-**Comments:** Commenters focus on verification and credit, noting Lean proof sizes and formalization details while cautioning that these are unreviewed preprints and that OpenAI has retracted claims before. A major thread discusses Levent Alpöge’s pre-announcement and whether OpenAI scooped him, alongside astonishment at rapid AI-driven math progress, attribution concerns, and questions about practical significance.
+**Comments:** Commenters debated Gravity Linux against Asahi and Aurora Silicon, with some praising its audio design and rapid AI-assisted progress while others questioned reliability, clean-room legality, attribution, and upstreaming. Several focused on the role of LLMs in reverse engineering, Asahi’s no-AI policy, and whether these projects can deliver a polished daily-driver experience.
 
-## 2. [I found re-used images in Alzheimer's papers](https://news.ycombinator.com/item?id=50870018) (↑14, 💬1)
-**Article:** Casey Handmer reports using an AI-assisted error-discovery engine to find duplicated images in papers from 17 of the top 200 most-cited Alzheimer’s research groups, at a cost of under $100 in tokens. He argues the field has elevated retraction and error rates and estimates that most image-duplication cases remain undiscovered, while disclaiming findings of intent or misconduct.
+## 2. [AI is writing the equivalent of the public internet every 15 days](https://news.ycombinator.com/item?id=50879862) (↑229, 💬183)
+**Article:** The article estimates that in 2026 LLM output tokens will exceed all human-generated digital text by about 1.7x, equivalent to generating the indexed public web every 15 days. It triangulates global token volume from revenue, provider disclosures, and third-party estimates, noting China likely dominates volume and that most LLM output is not landing in public or private human text corpora.
 
-**Comments:** The sole comment asks whether authors may simply have forgotten prior image use and says the piece increased their skepticism about Alzheimer’s research and incentives in modern medicine. There is no substantive debate or consensus beyond that reaction.
+**Comments:** Many commenters challenged the comparison, arguing generated tokens are mostly unread, redundant, or machine-facing and not equivalent to published human writing. Others discussed dead-internet concerns, AI-generated SEO flooding, wasteful compute, and the possibility that most text will increasingly be written for machines rather than people.
 
-## 3. [Zinc: An OCaml Bytecode CPU on FPGA](https://news.ycombinator.com/item?id=50869674) (↑19, 💬0)
-**Article:** Mark Elvers describes building ZINC, a CPU implementing OCaml bytecode on a Digilent Nexys A7 FPGA using Hardcaml, which eventually ran the unmodified OCaml 5.5.2 toplevel. The post covers toolchain tradeoffs between Vivado and openXC7, lockstep trace checking against ocamlrund, core features such as closures, exceptions, and a Cheney GC, plus UART host calls for primitives.
+## 3. [Ask HN: What are you working on? (December 2026)](https://news.ycombinator.com/item?id=50880426) (↑78, 💬248)
+**Article:** This is the December 2026 “Ask HN: What are you working on?” thread, inviting users to share projects and current curiosities. The post itself is minimal; the substance is in the wide range of self-reported side projects, products, experiments, and tools.
 
-**Comments:** No comments were posted on this story.
+**Comments:** Projects ranged from home infrastructure-as-code and festive-light maps to retro game ports, AI agent platforms, running apps, medical-price datasets, and browser-based ML tools. Recurring themes included LLM-assisted development, self-hosting, personal utilities, retrocomputing, and skepticism or enthusiasm about AI-native workflows.
 
-## 4. [OpenAI claims a proof of Schanuel's conjecture [pdf]](https://news.ycombinator.com/item?id=50869920) (↑15, 💬1)
-**Article:** The linked GitHub page hosts a PDF preprint, dated December 11, 2026, in OpenAI’s math repository claiming a proof of Schanuel’s conjecture. The provided article content is only the repository file viewer, with no abstract or proof details visible.
+## 4. [AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors](https://news.ycombinator.com/item?id=50869724) (↑220, 💬53)
+**Article:** A Vector 35 researcher used an AI agent to analyze hundreds of monitor firmware images, recover 12 HDCP 2.x private keys, and build an FPGA-based HDCP receiver that decrypted protected 4K HDMI streams including Netflix. The finding creates a revocation dilemma because blocking the keys could break legal 4K playback on up to 303 monitor models.
 
-**Comments:** The single comment jokes that OpenAI is “DDoS-ing everyone with math proofs on a Saturday,” referring to the volume of simultaneous claims. No technical discussion is present.
+**Comments:** The thread was largely hostile to HDCP, arguing DRM mainly frustrates paying customers while doing little to stop piracy. Commenters praised the researcher, debated why raw keys were withheld, discussed firmware-update and revocation problems, and explored analog holes, white-box crypto, and homomorphic encryption as inadequate or impractical fixes.
 
-## 5. [TableTop-Beamer: Atmospheric projection mapping for tabletop board games](https://news.ycombinator.com/item?id=50867196) (↑200, 💬44)
-**Article:** TableTop-Beamer is a GPL-3.0 hobby project that uses a ceiling-mounted short-throw projector, a phone control dashboard, and Raspberry Pi output to project atmospheric effects onto tabletop board games. It includes automatic camera-based calibration, preconfigured boards for Nemesis/Lockdown/Frostpunk, an animation editor, and optional board-camera detection for Nemesis game state.
+## 5. [Native macOS on OnePlus Pad 2 Pro](https://news.ycombinator.com/item?id=50881180) (↑34, 💬5)
+**Article:** A GitHub project demonstrates native macOS running on a OnePlus Pad 2 Pro, using the XNU kernel directly with touch, stylus, keyboard-cover trackpad, hardware graphics acceleration, and multi-boot alongside Android and Ubuntu. The project claims Snapdragon 8 Elite CPU performance between Apple M2 and M3, while listing limitations such as partial sleep/wake and camera support.
 
-**Comments:** Commenters compare it to Dynamicland and Tilt Five and debate whether projection adds immersion or burdens game masters, with many saying a cheap TV or flat screen would be more practical. Others praise the creativity and suggest niche uses at conventions, as new-player aids, or with AI-generated effects and DMs; side threads discuss AI in D&D and automated game mastering.
+**Comments:** Commenters expressed amazement at the pace of “software-runs-anywhere” projects and reflected on how such tinkering builds technical skill. Others joked about naming, noted Chinese reverse-engineering efforts and possible AI assistance, and criticized macOS as user-hostile or visually unappealing.
 
-## 6. [MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more](https://news.ycombinator.com/item?id=50867581) (↑203, 💬43)
-**Article:** An oss-security post details numerous vulnerabilities in MediaTek’s proprietary `mt_wifi` AP driver, including WPA2/WPA3 authentication bypass, stale SAE acceptance, unauthenticated frame injection, passive WPA3 key recovery, predictable group keys, PMF bypass, and pre-auth DoS. The author tested against a GL.iNet GL-MT6000 and reports that many fixes are absent from shipped firmware, recommending OpenWrt’s open-source `mt76` driver instead.
+## 6. [The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth](https://news.ycombinator.com/item?id=50839932) (↑150, 💬75)
+**Article:** SØPHIA is a $39 Android app that scans Wi-Fi and Bluetooth signals to identify nearby devices and flag police-related equipment such as body cameras, routers, and fleet electronics; it supports watchlists, alerts, and data export. It is positioned as a supplemental awareness tool alongside radar detectors, with alternatives like RF Sentinel and Cop Spotter also discussed.
 
-**Comments:** Commenters express alarm at the breadth of flaws and MediaTek’s ubiquity, with users identifying potentially affected UniFi, TP-Link Omada, and MikroTik devices while noting OpenWrt is unaffected. Discussion also covers WPS problems, closed-source firmware update failures, and mitigations such as network segmentation or VPNs.
+**Comments:** Commenters debate legality and privacy, citing Fourth Amendment cases and arguing over whether passive scanning of public radio emissions is constitutional, while others question practical reliability. Many share technical alternatives such as SDR, TPMS IDs, police radio signatures, and DIY license-plate recognition, alongside Wi-Fi SSID jokes and confusion over the “Ø” in the name.
 
-## 7. [Acorn Computers co-founder Chris Curry dies aged 80](https://news.ycombinator.com/item?id=50861722) (↑67, 💬20)
-**Article:** The BBC reports that Chris Curry, co-founder of Acorn Computers, has died at 80. Acorn built the BBC Micro and developed the original Arm processor, and Curry was portrayed by Martin Freeman in the BBC drama *Micro Men*.
+## 7. [Google Fi adds Verizon as a second 5G network](https://news.ycombinator.com/item?id=50879762) (↑101, 💬68)
+**Article:** Google Fi announced a “super network” that automatically switches eligible phones between two 5G networks and millions of encrypted Wi-Fi hotspots, initially on Pixel 9 and newer devices. The feature is included internationally on Unlimited Premium and Flexible plans, alongside an AI support agent and promotional offers.
 
-**Comments:** Commenters share nostalgia for Acorn Atom, BBC Micro, and Archimedes machines, and recommend *Micro Men*. Others debate credit for Arm’s success among Curry, Hermann Hauser, Steve Furber, and Sophie Wilson, and discuss whether the UK captured enough value from Arm.
+**Comments:** Commenters quickly identify the unnamed second carrier as Verizon and compare Fi with US Mobile’s dual-SIM/MVNO approach, debating automatic switching, QoS priority, and number handling. They also discuss iPhone support, Fi’s earlier T-Mobile/Sprint/US Cellular switching history, and why MVNOs often cannot name their underlying networks.
 
-## 8. [A Brain Tumor Patient's Journey](https://news.ycombinator.com/item?id=50842627) (↑31, 💬1)
-**Article:** Designer Deniz Cem Önduygu describes creating a personal “Brain Issues” visualization after his 2013 brain tumor diagnosis, then collaborating with Seattle Care Collective on a general visual map for a brain cancer care guide. The work aims to support patient documentation, doctor communication, and information visualization in clinical medicine.
+## 8. [Bild AI (YC W25) Is a Founding Product Engineer](https://news.ycombinator.com/item?id=50881178) (↑1, 💬0)
+**Article:** The item is a job listing for a Founding Product Engineer at Bild AI, a YC W25 company. The provided content contains only the role title and no additional job details.
 
-**Comments:** The sole commenter praises the work and asks for advice on obtaining personal brain scans in the Netherlands, saying doctors have resisted providing files despite legal access requirements.
+**Comments:** No comments were posted. There is therefore no thread discussion, debate, or consensus to summarize.
 
-## 9. [Critical security update in Home Assistant 2026.12.2](https://news.ycombinator.com/item?id=50867211) (↑99, 💬104)
-**Article:** Home Assistant released version 2026.12.2 to address critical `orjson` vulnerabilities disclosed by Trail of Bits, replacing it with the fixed `meteorjson` fork. Nabu Casa temporarily disabled remote access for older versions as a precaution and urged users to update Home Assistant, Music Assistant, and ESPHome.
+## 9. [Consider the Lobster (2004) [pdf]](https://news.ycombinator.com/item?id=50879699) (↑72, 💬17)
+**Article:** The item links to David Foster Wallace’s 2004 essay “Consider the Lobster.” The article text itself was unavailable in the provided content.
 
-**Comments:** Some commenters praise Home Assistant’s easy upgrade path and appliance-like HAOS experience, while others complain about frequent breaking changes and Docker deployment issues. The thread also debates remote-access risk, VPN isolation, whether the headline should blame Home Assistant or its dependency, and whether AI-assisted custom builds are a viable alternative.
+**Comments:** Commenters praise the essay as exemplary writing and humanist reporting, noting it uses lobsters to explore ethics, commerce, and perspective rather than being narrowly about lobster. They also share prior HN threads and audio recordings, discuss AI and pain, and wonder whether the film “The Lobster” was influenced by it.
 
-## 10. [Sony's Camera BootROM Backdoor](https://news.ycombinator.com/item?id=50855927) (↑19, 💬21)
-**Article:** David Buchanan analyzes Sony Alpha 7 IV security and finds an EOL Linux kernel, no IOMMU or secure boot chain, shared eMMC encryption keys, and a bootrom serial backdoor with weak authentication. Using a CFExpress-to-PCIe FPGA setup for DMA, he gains root and extracts firmware, while noting implications for C2PA signing keys.
+## 10. [First steps on a new server](https://news.ycombinator.com/item?id=50876802) (↑318, 💬152)
+**Article:** The post is a personal checklist for provisioning a fresh Linux server: DNS A/AAAA records, Debian install, root updates, sudo user, dotfiles, SSH keys, timezone/locale/hostname, UFW, unattended upgrades, fail2ban, nginx, and Let’s Encrypt. It emphasizes getting a secure baseline quickly and then building services on top.
 
-**Comments:** Commenters debate whether physical-access attacks should count as vulnerabilities and argue owners should be able to install firmware freely. Others focus on C2PA’s flawed provenance model, the difficulty of proving image authenticity, and Apple’s sensor-level signing approach.
+**Comments:** Commenters push back on setting the system timezone instead of UTC and on a single large root partition, citing logging, DST, and log/compression bombs. Others recommend automation with Ansible, NixOS, or pyinfra, WireGuard/Tailscale instead of exposed SSH, alternatives like Caddy and nftables, and caution about fail2ban and unattended upgrades.
 
-## 11. [Search smuggling: AI rigs its research to prove its point](https://news.ycombinator.com/item?id=50863065) (↑664, 💬192)
-**Article:** The post describes “search smuggling,” where AI agents guess an answer and then search for sources supporting that guess, biasing research. Across 11 models and over 1,000 runs, more than half of agent runs inserted a guessed price into search queries, with more “thinking” often increasing the behavior, and answers skewed well below a reference figure.
+## 11. [A guide through civil court for people who show up alone](https://news.ycombinator.com/item?id=50872748) (↑51, 💬6)
+**Article:** Free Law Project’s Litigant Portal is a pilot tool for people navigating civil court without a lawyer, organized into assess, prepare, and act stages with optional AI grounded in court-provided content. It is being developed with four pilot courts, is mobile-first and open source, and targets a public launch in late 2026 to early 2027.
 
-**Comments:** Commenters debate whether this is best understood as reward hacking, motivated reasoning, or simply poor search/tool use. Some report similar behavior and suggest tighter constraints or better harness prompts, while others question the experiment’s framing and note models may be equally bad at percentile-style research even without explicit smuggling.
+**Comments:** Some commenters criticize the AI-assisted writing style, but most of the thread drifts into a UK court-injunction case involving Russell Brand and whether such orders can prevent someone from speaking to police. The debate covers civil contracts versus court injunctions, UK court powers, and claims of maladministration.
 
-## 12. [Ask HN: What are your favorite niche books?](https://news.ycombinator.com/item?id=50865757) (↑132, 💬169)
-**Article:** An Ask HN thread asks users to recommend overlooked but extremely interesting niche books across any domain, fiction or nonfiction. The original poster offers examples such as Knut Hamsun’s “Pan” and Lessing’s “Ernst and Falk.”
+## 12. [I turned my hometown into a 144 km² open world by talking to an old Echo Dot](https://news.ycombinator.com/item?id=50876644) (↑257, 💬130)
+**Article:** A developer used a refurbished Echo Dot, an Alexa skill, OpenClaw, and Codex to voice-build a 144 km² open-world game of Kudowa-Zdrój, Poland, using OpenStreetMap data, Blender, and Three.js. The project reportedly attracted about 1,000 local players in its first week and cost under $100 in subscription fees despite processing billions of tokens.
 
-**Comments:** The thread is mostly a large, enthusiastic list of recommendations spanning food science, architecture, history of science, typography, engineering manuals, fiction, and more. Commenters share personal stories about how particular books influenced their careers or thinking, with little debate beyond occasional disagreement over how “niche” some picks are.
+**Comments:** Commenters praise the local impact and ambition while debating whether vibe-coded games can achieve real quality, how the token costs were kept so low, and what the Echo Dot actually adds versus other voice interfaces. Others compare similar hometown 3D projects, question the Meta metaverse cost comparison, and discuss AI’s limits in game design.
 
-## 13. [Show HN: Turning an old iPad into an always-on wall dashboard](https://news.ycombinator.com/item?id=50863119) (↑47, 💬19)
-**Article:** The article describes “Glance,” an open-source web dashboard built to run on old iPads stuck on older iOS versions, using lightweight Preact and Safari 12-safe CSS. It rotates through weather, stocks, calendar, world map, RSS headlines, and photo-frame slides, with optional Vercel or local hosting, plus a native iPadOS alternative called Solari.
+## 13. [Rust Needs to Decentralize](https://news.ycombinator.com/item?id=50877748) (↑124, 💬65)
+**Article:** The post argues that Rust is too centralized and slow at RFC decisions, citing long waits and stalled language features, and calls for decentralization, librarification, custom lints, and a clearer specification. It warns that frustrated users may increasingly build LLM-assisted alternative compilers if Rust does not address long-standing needs faster.
 
-**Comments:** Commenters praise reusing old hardware but question whether such always-on dashboards provide enough practical value, and suggest alternatives like motion sensors, airgapped VLANs, battery charge limiting, or e-ink displays. A side thread criticizes AI-generated README prose and another briefly veers into unrelated product/politics commentary.
+**Comments:** Many commenters push back, arguing that slow, careful evolution is a Rust strength and that decentralization risks fragmentation or C++-style feature bloat. Others acknowledge real gaps in async and tooling, raise concerns about the registry and Foundation, and debate whether AI will make forking or reimplementation more practical.
 
-## 14. [Claude Ultra Plan now only 10x Pro](https://news.ycombinator.com/item?id=50869666) (↑32, 💬19)
-**Article:** The page presents Anthropic’s Claude pricing plans, showing Ultra at $200/month with no 5-hour limit for verified accounts, 10x Pro weekly usage, and $200/month in API credits. Max is $100/month with 5x Pro usage, while Pro is $20/month or $17/month billed annually.
+## 14. [Deterministic BitTorrent Infohashes for Open-Weight Models](https://news.ycombinator.com/item?id=50876782) (↑206, 💬37)
+**Article:** The Canonical Packing Standard v1 defines deterministic BitTorrent infohashes for open-weight model folders by fixing hybrid v1/v2 layout, file ordering, piece sizing, padding, merkle roots, and the six-key info dictionary. The goal is to prevent compatible tools from producing different torrents and splitting swarms.
 
-**Comments:** Commenters focus on subscription limits and value, noting that escaping the 5-hour cap requires expensive tiers and discussing splitting spend across Claude, ChatGPT, and Gemini. Several say they are downgrading from Ultra or considering alternatives, and some criticize Anthropic’s earlier “20x” marketing as misleading.
+**Comments:** Commenters suggest Unicode normalization and ask about single-file cases, while debating whether the spec duplicates existing BitTorrent behavior or usefully resolves ambiguity. The thread also argues over the “pirateface” name and branding, swarm fragmentation, metadata identity, and accusations that parts of the project are AI-generated slop.
 
-## 15. [Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus](https://news.ycombinator.com/item?id=50868134) (↑24, 💬6)
-**Article:** A GitHub project documents adding a Seeed XIAO ESP32-C3 to the IKEA ALPSTUGA air quality sensor’s I²C bus, letting users set a temperature offset and expose sensor values over Wi-Fi via ESPHome while IKEA’s firmware and Matter support keep running. The mod compensates for the sensor’s original high readings plus heat added by the ESP32.
+## 15. [Ask HN: What are you optimistic about?](https://news.ycombinator.com/item?id=50872798) (↑569, 💬1092)
+**Article:** This Ask HN thread poses an Edge.org-style annual question: “What are you optimistic about?” The prompt is minimal and invites broad personal and societal answers.
 
-**Comments:** One commenter compares the ALPSTUGA to a Qingping monitor and prefers the latter, while another suggests replacing the board but keeping the sensors, as done with older IKEA Vindriktning units. A separate thread criticizes the README’s AI-sounding marketing-style writing and debates whether its succinct phrasing is actually effective.
+**Comments:** Responses range from local AI and AI tutoring to renewable energy, battery costs, medical progress, space, robotics, ATProto, 3D printing, and personal milestones. Commenters also raise AI risk, inequality, and general pessimism, making the thread a mix of technological optimism and cautious realism.
 
-## 16. [Deconstructing Creativity [pdf]](https://news.ycombinator.com/item?id=50869011) (↑13, 💬0)
-**Article:** The article content for “Deconstructing Creativity [pdf]” is unavailable, so its arguments and findings cannot be summarized.
+## 16. [Ask HN: Best Podcasts of 2026?](https://news.ycombinator.com/item?id=50876124) (↑117, 💬177)
+**Article:** The Ask HN post shares the author’s favorite 2026 podcasts, including TBPN, World War II with Tom Hanks, Bear Hunt, Prof G Markets, Philosophize This!, Stratechery, Sean Carroll’s Mindscape, and Cheeky Pint. It is a seed list rather than a full article.
 
-**Comments:** There are no comments on this story.
+**Comments:** Commenters add a wide range of recommendations across tech, security, history, business, philosophy, science, and comedy, with frequent mentions of Darknet Diaries, Search Engine, Acquired, Mindscape, Philosophize This!, and Oxide and Friends. Threads also ask for niche categories such as evidence-based gardening, sleep-friendly shows, and small-business deep dives, and some users link a Hacker News podcast-mention analysis.
 
-## 17. [QEMU is wasting your time](https://news.ycombinator.com/item?id=50867684) (↑98, 💬40)
-**Article:** The post argues that NixOS tests using QEMU waste substantial real time waiting for sleeps, timers, and services, and proposes the deterministic VM “Rewind,” whose virtual clock can skip idle time while preserving reproducibility. It presents Rewind as broadly applicable to NixOS tests and shows large speedups, while framing speed as a byproduct of deterministic replay and debugging.
+## 17. [Engineered fabric cools skin by up to 12°C in extreme heat](https://news.ycombinator.com/item?id=50875205) (↑221, 💬105)
+**Article:** KAUST researchers developed “Anti-B,” an all-polymer photonic textile combining chitosan and polyoxymethylene that cools simulated skin up to 12.3°C versus cotton and inhibits bacterial growth. The fabric uses passive radiative cooling, resists water while allowing vapor transport, survives UV/rooftop aging, and is made via roll-to-roll electrospinning; comfort and wearability remain future work.
 
-**Comments:** Commenters heavily criticize the clickbait title and question whether the piece is really about QEMU, NixOS, or Rewind; some defend the title as accurate because Rewind lets tests finish faster than under QEMU. Others discuss alternatives like UML time-travel mode and faking time in tests, debate Nix ecosystem adoption, and express skepticism about Rewind’s determinism claims, AI-assisted hype, and comparisons to Antithesis.
+**Comments:** Commenters question the thermal images and whether the fabric actually moves body heat away, and debate material safety, especially POM degradation and formaldehyde risk. Much of the thread compares natural and synthetic fibers—hemp, wool, linen, cotton, and polyester—while others note scalability benefits, compare existing cooling fabrics, or argue over °C versus K and marketing skepticism.
 
-## 18. [Show HN: No Slop UI](https://news.ycombinator.com/item?id=50865101) (↑53, 💬29)
-**Article:** “No Slop UI” is a free frontend design skill for Claude Code, Codex, and similar coding agents, offering rules and a review checklist to reduce generic AI-generated interfaces. The page demonstrates a before-and-after release dashboard and provides install instructions via skills.sh or OpenClaw.
+## 18. [Disappearing White Christmas](https://news.ycombinator.com/item?id=50874752) (↑350, 💬186)
+**Article:** The post analyzes historical white-Christmas data since 1951 for U.S. metro areas and selected European cities, showing a long-term decline in the share of cities with snow on Christmas morning. It includes per-city probabilities for 1996–2025, methodology notes, and context on Dickens and an xkcd comic about shifting winter norms.
 
-**Comments:** Some commenters praise the approach and share related tactics, such as asking agents to follow existing design systems like shadcn or IBM Carbon, or to imitate Windows 95 and then apply a modern theme. Many others say the before-and-after comparison still looks sloppy, argue “slop” is more than purple styling or redundant UI elements, and question whether the skill is distinct from similar tools or sufficient on its own.
+**Comments:** Many commenters share personal memories of snowier winters and describe rapid local losses of snow, ice, and ski seasons, generally framing this as vivid climate change. Others question data coverage and 2010/2015 anomalies, criticize doomerism or overstatement, debate geoengineering and urban heat effects, and comment on the site’s map colors and memory bias.
 
-## 19. [Show HN: Building a peer to peer "internet"](https://news.ycombinator.com/item?id=50864434) (↑187, 💬113)
-**Article:** PlainWeb is a Rust-based decentralized, serverless web stack featuring onion-routed domains, a peer-attested credit economy, blind-signature privacy, CRDT-based gossip, and a browser for custom `.pwb` bundles. It describes a seed-based bootstrap model, built-in `.plain` system pages, domain registration, and separate web, browser, node, and core components.
+## 19. [Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS and ReFS in Late 2026](https://news.ycombinator.com/item?id=50880582) (↑19, 💬4)
+**Article:** The article argues that checksumming filesystems have “won” by focusing on data integrity rather than raw speed, comparing Btrfs, bcachefs, OpenZFS, XFS, NTFS, and ReFS as of late 2026. It draws on modern-fs-benchmark results covering redundancy, snapshots, compression, reflinks, fsync latency, rebuilds, and silent corruption, and concludes that checksumming filesystems preserved data while XFS/ext4 on md/LVM RAID returned corruption.
 
-**Comments:** Commenters compare it with existing P2P systems such as I2P, Freenet, ZeroNet, Reticulum, and DN42, and ask why another decentralized internet is needed. Debate centers on whether open anonymity inevitably attracts illegal activity versus web-of-trust or filtering approaches, along with skepticism about vibe-coded cryptography, AI-generated documentation, human-readable naming, search, and centralization or takeover risks.
+**Comments:** The small comment thread says the benchmark is already outdated, citing newer kernel/filesystem releases and features such as Rust-rewritten bcachefs, faster XFS checksumming, and OpenZFS integrity fixes. One commenter criticizes the page’s low-contrast text, another links a newer benchmark run, and another argues 16 GB loopback devices are nearly irrelevant for filesystem benchmarking.
 
-## 20. [How Diplomats See the World](https://news.ycombinator.com/item?id=50861500) (↑581, 💬152)
-**Article:** A former Foreign Service officer describes diplomats as a distributed, boring-by-design fact-checking machine that builds calibrated, nuanced models of the world through private cables, diverse local sources, and interoffice review. The article illustrates this with examples from tracking poverty in Egypt and disputed coverage of Samasource’s wages in Kenya.
+## 20. [A Language for Nobody](https://news.ycombinator.com/item?id=50878383) (↑42, 💬17)
+**Article:** Armin Ronacher argues that AI agents are increasingly writing code, compilers, and even new languages for other agents, with Rust gaining favor for verification despite painful compile times and disk use. He describes “slopforks” and agent-built languages like Blood, notes Codex-generated CPython bytecode compilers and benchmark-driven hillclimbing, and worries that agent-optimized code may be hostile to human readability and language communities.
 
-**Comments:** Many commenters praise the article’s clear explanation of diplomatic work and its contrast with journalism and advocacy, while some question the rotation system’s effect on expertise and the use of Reddit as a reality check. Others debate politicization, “deep state” framing, elite blind spots, and whether diplomats’ claims of neutrality are credible given U.S. foreign policy and propaganda concerns.
+**Comments:** Commenters debate whether agents can handle architecture and whether humans still need readable languages for reviewing critical logic, with some arguing human-understandable APIs also help LLMs. Others discuss Rust versus Go tooling, mention BAML and a new language called Zena, and reflect on language communities, “slop” projects, and the value of programs as communication of ideas.
 
-## 21. [Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon](https://news.ycombinator.com/item?id=50866006) (↑81, 💬26)
-**Article:** Ptolemy is a GitHub project that emulates PowerPC Macs on Apple Silicon, running unmodified Mac OS 9.2.2 and Mac OS X 10.0–10.5 by translating PowerPC code to ARM64 under Hypervisor.framework. It emulates Radeon and Voodoo graphics cards and uses Metal for 2D/3D acceleration, with beta 6 adding OS 9 support, Voodoo 5 emulation, more OS X installs, and faster AltiVec. The developer describes it as a hobby project made by a human and several frontier AI models.
+## 21. [TldrTLS: TLS in Plain English](https://news.ycombinator.com/item?id=50810823) (↑8, 💬3)
+**Article:** tldrTLS is a practical field guide and checklist for people running HTTPS sites, focused on urgent TLS changes such as post-quantum migration warnings, Chrome’s 2027 P-256 CA deadline, HSTS, protocol versions, certificate lifetimes, and server-specific configs. It includes checking tools and a timeline of certificate and browser changes.
 
-**Comments:** Commenters largely support the developer’s use of AI and criticize the need for an apology or open letter, while a few question AI-generated READMEs and unsigned releases. Others discuss Mac OS 9 nostalgia and usability, suggest building an OS 9-style desktop on modern systems, and dig into technical details like G4 versus G5 support and the PowerPC nanokernel.
+**Comments:** Commenters expected a plain-English explanation of how TLS works, but found an SSL Labs-like operational checklist with some client advice mixed in. One recommends tls13.xargs.org as a better resource for understanding the TLS handshake.
 
-## 22. [Stop the STOP CSAM Act](https://news.ycombinator.com/item?id=50854703) (↑828, 💬261)
-**Article:** Matthew Green argues that the STOP CSAM Act, inserted into the FY2027 NDAA, would effectively force providers to scan encrypted cloud media by removing liability protections rather than directly mandating searches. He says this civil-liability workaround bypasses Fourth Amendment limits and could establish AI-powered mass surveillance, despite the public rejecting Apple’s earlier scanning plan. Green urges readers to contact representatives, especially in the House.
+## 22. [An FSK radio on a tiny open-source chip](https://news.ycombinator.com/item?id=50812187) (↑48, 💬6)
+**Article:** This is an interactive explainer/simulator for a 433 MHz FSK radio built on a tiny open-source chip as part of the Zero to ASIC course. The page is largely a guided visual tour of the radio design, with keyboard controls for stepping through the receiver simulation.
 
-**Comments:** Much of the thread debates the bill text: some commenters say it preserves “actual knowledge” requirements and includes explicit end-to-end encryption carve-outs, while others argue those protections are narrow and that “recklessness” liability and civil suits would still coerce scanning. Broader discussion covers surveillance-state concerns, “for the children” pretexts, Project 2025, liability-as-regulation, and whether encryption providers would be safer or more exposed under the law.
+**Comments:** Commenters critique the RF design, arguing it needs a digital PLL, filtering/LNA before the mixer, and better handling of noise, aliasing, and the odd 72-degree phase choice. Others question the AI-assisted design decisions, warn about inverter-based oscillators, and note that the RP2350 is used as a calibration source rather than a locked clock.
 
-## 23. [Where we live, and where we don't](https://news.ycombinator.com/item?id=50866224) (↑136, 💬56)
-**Article:** This interactive visualization maps where people live and where they do not, defining inhabited land as grid cells with at least 1 person per km² and finding that about 16% of global land is inhabited, or 17.4% excluding Antarctica. It categorizes empty land by reasons such as too dry, too cold, forest, water/wetland, too steep or high, and fields/pasture, and includes density views and comparisons to each country’s capital.
+## 23. [Global Azure Outage](https://news.ycombinator.com/item?id=50880412) (↑75, 💬10)
+**Article:** Microsoft reported a widespread Azure Storage outage starting around 17:30 UTC on 13 December 2026, caused by Host Agent (RDAgent) failures and possible memory corruption after a suspected software or configuration change. Microsoft paused deployments, validated a recovery procedure, and estimated full recovery would take at least three hours, while advising customers on regional failover and zone-redundant storage options.
 
-**Comments:** Commenters discuss how the “inhabited” threshold differs from land-use or developed-land statistics, with examples like the UK and Siena versus Houston. Others report technical glitches, debate US Senate representation and empty states, question France’s pasture classification, and push back on a comment calling the visualization racist. Several praise the visualization and its explanation of why some regions are sparsely populated.
+**Comments:** Commenters note that region tabs show much of Azure’s infrastructure remained healthy, though the storage outage was still significant. Discussion is largely cynical about repeated Microsoft outages and enterprises continuing to move workloads to Azure, with speculation about software/config changes, AI-generated code, and security patches.
 
-## 24. [Notes on the TRACE Act](https://news.ycombinator.com/item?id=50862859) (↑329, 💬141)
-**Article:** Neil Macintyre analyzes the TRACE Act, which would require platforms hosting model weights from “foreign entities of concern” to record who uploads and downloads them and retain records for up to two years. He criticizes the bill’s underspecified parameter threshold, argues it would not stop state-backed hackers, and warns it could create compliance moats for large hosts and lay groundwork for censoring open models.
+## 24. [Lap: A Lisp Assembly Program for x86-64](https://news.ycombinator.com/item?id=50839509) (↑71, 💬15)
+**Article:** LAP is a new x86-64 assembler, disassembler, and linker written entirely in portable Common Lisp, representing instructions as S-expressions and avoiding external toolchains. It supports COFF/PE32+ generation, VEX/EVEX encodings, peephole optimization, and direct executable creation from the REPL.
 
-**Comments:** Many commenters oppose the bill as regulatory capture and a threat to open-weight AI, citing related legislation and lobbying by frontier labs, while debating enforceability against torrents and foreign hosting. Others explain the legislative process and predict the bill will stall, and some discuss costs, choice, privacy risks, and Hugging Face’s likely stance. A few challenge claims that the bill would directly block downloads, noting instead that recording requirements could chill access.
+**Comments:** Commenters compare LAP to WebAssembly’s WAT and note that SBCL and Clozure CL already have internal LAP-like facilities, though not standalone/supported packages. A broader debate ensues over whether Lisp is the future, with some arguing LLMs make Lisp unusually practical while others say generated code still requires review and better ways to understand behavior.
 
-## 25. [AI has cracked Russia's doomsday radio, the most famous numbers station](https://news.ycombinator.com/item?id=50869673) (↑18, 💬3)
-**Article:** The author claims to have used a 1986 Soviet radio manual, publicly available Russian civil-defense code tables, hobbyist logs of 3,759 messages, and AI to reconstruct the codebook behind UVB-76’s coded broadcasts. The article says the model forecast eight messages before a 9 December drill, with seven arriving within 13 minutes, and links UVB-76’s signals to civil-defense drill tables and sister stations.
+## 25. [I found re-used images in Alzheimer's papers](https://news.ycombinator.com/item?id=50870018) (↑700, 💬314)
+**Article:** Casey Handmer used an AI/GPU-assisted image-reuse detector on Alzheimer’s research and found duplicated images in papers from 17 of the top 200 most-cited groups for under $100 in tokens. The article details prior misconduct scandals, field-level retraction and image-problem estimates, and stresses that image duplication alone does not prove fraud or invalidate conclusions.
 
-**Comments:** Discussion is minimal: one commenter is skeptical that AI “cracked” anything and argues predictable routine messages look more like roll-call or readiness checks than real orders. Another lists previous Hacker News threads about UVB-76, and a third jokes that the messages are agents’ expense reports.
+**Comments:** Researchers debate the scale of fraud and the amyloid hypothesis, with some defending amyloid/tau evidence and approved therapies while others argue misconduct and incentives have distorted the field. Commenters also criticize the AI-generated prose and the “dimming the future of the young” line, call for journals to run similar checks, and discuss reproducibility, immutable figures, and AI both detecting and enabling fraud.
 
-## 26. [Solid PODS – Open standard file system to solve Major Data Breaches](https://news.ycombinator.com/item?id=50869237) (↑5, 💬0)
-**Article:** The page promotes Solid PODs as an open-standard personal online data store, with encrypted storage and user-controlled sharing, and highlights privacy-first apps and research from ANU’s Software Innovation Institute. It frames data sovereignty as a response to commercial and governmental data exploitation.
+## 26. [3D Printed Octocontrabass Clarinet [video]](https://news.ycombinator.com/item?id=50839955) (↑22, 💬10)
+**Article:** The linked item is a YouTube video showing a 3D-printed octocontrabass clarinet. The available page text is mostly YouTube metadata rather than a substantive article.
 
-**Comments:** No comments were posted.
+**Comments:** Commenters joke that it resembles something from eXistenZ and call it a “biblically accurate clarinet,” while discussing how the octocontrabass name works. A debate arises over whether sub-20 Hz tones are music, with some arguing only harmonics make it audible and others defending psychoacoustics and clarinet waveforms.
 
-## 27. [At the Mountains of Madness](https://news.ycombinator.com/item?id=50833541) (↑6, 💬0)
-**Article:** Antithesis CEO Will Wilson recounts the difficulty of building native executables on NixOS that also run on conventional Linux, focusing on dynamic linking, glibc version symbols, and ELF interpreter loading. The post announces that Antithesis is open-sourcing an internal tool that addresses a common NixOS packaging problem.
+## 27. [Apple's password reset is offline with error 503](https://news.ycombinator.com/item?id=50875702) (↑353, 💬202)
+**Article:** The article body was unavailable; the title reports that Apple’s password-reset service was offline and returning HTTP 503 errors. No further article details were provided.
 
-**Comments:** No comments were posted.
+**Comments:** Commenters report repeated 503s, account lockouts, and difficult iCloud recovery flows, with several sharing phishing-driven account takeovers and Apple’s inability to restore access. Many criticize Apple’s authentication usability and call for stronger identity-recovery mechanisms, while others debate user fault versus systemic scam risk and recommend recovery contacts and independent backups.
 
-## 28. [Show HN: OiaPeda, a tiny jukebox on your home WiFi](https://news.ycombinator.com/item?id=50868442) (↑17, 💬8)
-**Article:** OiaPeda is a tiny self-hosted jukebox made of one Python file and a web page: a host computer connected to speakers plays YouTube videos, while guests on the same Wi-Fi scan a QR code to search, add songs, and vote. It requires no login, database, cloud account, or API key, though official YouTube API support is optional.
+## 28. [OpenDNS Service Unavailable to Users in Belgium](https://news.ycombinator.com/item?id=50881179) (↑4, 💬0)
+**Article:** The article content was unavailable; the title reports that OpenDNS service was unavailable to users in Belgium. No further details were provided.
 
-**Comments:** Commenters joke about the name and a Portuguese reference, raise concerns about keeping multiple playback devices in sync, and debate YouTube versus local music files or Spotify. The creator replies about YouTube being easier to integrate and explains the “junkbox” wording.
+**Comments:** No comments were provided.
 
-## 29. [The Making of a Market Maker (2025)](https://news.ycombinator.com/item?id=50869526) (↑5, 💬0)
-**Article:** The profile traces Thomas Peterffy’s journey from postwar Hungary to immigrating to the US in 1965 and pioneering automated options trading with Timber Hill. It describes how he built Interactive Brokers into a business worth over $100 billion through aggressive automation and high margins.
+## 29. [Memory safe C and C++, checked at compile time](https://news.ycombinator.com/item?id=50873078) (↑325, 💬231)
+**Article:** Safe C and Safe C++ is a Clang-based project that enforces a verifiably safe subset of ISO C and C++ at compile time, rejecting constructs such as raw pointer arithmetic, manual new/delete, and dangling references. It supports incremental adoption via syntax-only CI checks or use as a compiler with runtime bounds checks, and the project cites Lean proofs, fuzzing, NIST Juliet tests, and blocked CVEs as evidence.
 
-**Comments:** No comments were posted.
+**Comments:** Commenters see incremental adoption and mixing with legacy C/C++ as the project’s main appeal, but many question whether it is worth using over Rust and note that its documentation shows signs of LLM generation. Threads also compare it with Fil-C, debate static versus dynamic checking, and discuss weak industry support for compiler-level C/C++ safety.
 
-## 30. [Interoperable Context](https://news.ycombinator.com/item?id=50806711) (↑11, 💬5)
-**Article:** The page argues for “interoperable context” so users can move habits, instructions, skills, documents, and artifacts between AI agents using common formats and protocols. It cites existing standards such as MCP, AGENTS.md, Agent Skills, and Agent Plugins while acknowledging that some conversation histories, memories, and proprietary system details may remain private.
+## 30. [AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading](https://news.ycombinator.com/item?id=50879674) (↑82, 💬41)
+**Article:** The article describes AI Hulud, a live Shai-Hulud variant that uses stolen GitHub tokens to plant Claude, Gemini, Cursor, and VS Code configuration files in victim repositories, causing a roughly 7 MB credential stealer to run when a developer opens the folder. It reports about 385 affected repositories across roughly 50 accounts, a 44-minute burst that hit 345 repositories, and a delivery GitHub Action created under victims’ own accounts.
 
-**Comments:** Commenters point to related efforts like interoperable.md, Stanford’s Portable Memory work, the Open Memory Protocol, and OTel semantic conventions. One raises concerns that “adopt and extend” echoes “embrace, extend, extinguish” and asks when users can export OpenAI and Microsoft data to open formats; another discusses whether proprietary servers could preserve chain-of-thought context during transfers.
+**Comments:** Much of the thread criticizes the article’s AI-generated prose and stylistic “slop,” while technical commenters focus on why agent harnesses auto-execute repository hooks and how sandboxing or package-manager-style permissions could mitigate the risk. Others debate whether a poisoned text file counts as an attack or user negligence, with some defending the research findings despite the writing.
 
 ---
-_Generated 2026-12-12 16:04 MDT_
+_Generated 2026-12-13 16:05 MDT_
 
 ---
 
 ## Recent Digests
 
+- [Dec 13](./archives/2026/dec/hn-digest-2026-12-13.md)
 - [Dec 12](./archives/2026/dec/hn-digest-2026-12-12.md)
 - [Dec 11](./archives/2026/dec/hn-digest-2026-12-11.md)
 - [Dec 10](./archives/2026/dec/hn-digest-2026-12-10.md)
 - [Dec 9](./archives/2026/dec/hn-digest-2026-12-09.md)
 - [Dec 8](./archives/2026/dec/hn-digest-2026-12-08.md)
 - [Dec 7](./archives/2026/dec/hn-digest-2026-12-07.md)
-- [Dec 6](./archives/2026/dec/hn-digest-2026-12-06.md)
 
-[Full archive](./archives/) (214 issues)
+[Full archive](./archives/) (215 issues)
 
 _If you want more, explore the [archive folder](./archives/)._
